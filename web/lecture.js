@@ -275,10 +275,17 @@
       // כסאי » (Choul'han Aroukh O.H. 425:2).
       if (nusah === 'edot' && cle === 'Shabbat Rosh Chodesh' && d === 30) haftara = [...haftara, ...entree(donnees, 'Ajout Machar Chodesh', nusah).haftara];
     }
-    // Edot : Chabbat Chekalim la veille d'un Roch 'Hodech dimanche, de même (Kitsour Yalkout Yossef, שקלים § 2).
-    if (nusah === 'edot' && haftaraSpeciale === 'Shabbat Shekalim') {
+    // Edot : Chabbat Chekalim la veille d'un Roch 'Hodech dimanche, de même (Kitsour Yalkout Yossef, שקלים § 2) ;
+    // Chabbat ha'Hodech la veille d'un Roch 'Hodech dimanche aussi (décision du propriétaire, 01/12/2026).
+    if (nusah === 'edot' && (haftaraSpeciale === 'Shabbat Shekalim' || haftaraSpeciale === 'Shabbat HaChodesh')) {
       const demain = cal(ajouteJours(iso, 1), il, false).getJewishDayOfMonth();
       if (demain === 30 || demain === 1) haftara = [...haftara, ...entree(donnees, 'Ajout Machar Chodesh', nusah).haftara];
+    }
+    // Edot : Chabbat de 'Hanouka et de Roch 'Hodech le 30 Kislev, quand le dimanche est aussi Roch 'Hodech :
+    // après « השמים כסאי » (dans les données), le premier et le dernier verset de « מחר חדש » (décision du
+    // propriétaire, 01/12/2026).
+    if (nusah === 'edot' && haftaraSpeciale === 'Shabbat Rosh Chodesh Chanukah' && d === 30) {
+      haftara = [...haftara, ...entree(donnees, 'Ajout Machar Chodesh', nusah).haftara];
     }
     const raisons = appliquees.map((c) => donnees.lectures[c].titre).filter(Boolean);
     return lecture(donnees, `parasha:${p}${appliquees.length ? `+${appliquees.join('+')}` : ''}`, e.titre, alyot, haftara, raisons, haftaraDe);

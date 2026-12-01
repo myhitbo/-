@@ -147,6 +147,31 @@
     }
     memo = { stamp, list }; return list;
   }
+
+  /* Vézot haBérakha n'est la paracha d'aucun Chabbat : elle se lit en Chnayim mikra le jour de Hochaana Rabba
+     (halakhot 68, 74 et 75). Décision du propriétaire (01/12/2026) : l'accueil la propose ce jour-là et la veille
+     au soir. Sa « semaine » porte la date de Sim'hat Torah, qui n'est jamais celle d'un Chabbat à paracha. */
+  const TICHRI = 7;
+  let memoVezot = null;
+  function vezotWeek(stIso) {
+    const d = lue('lecture'); if (!d || !L) return null;
+    const o = options(), stamp = [stIso, o.enIsrael, o.nusah, get('lang')].join('|');
+    if (memoVezot && memoVezot.stamp === stamp) return memoVezot.w;
+    const jc = L.calendrier(stIso, o.enIsrael, false, false);
+    if (jc.getJewishMonth() !== TICHRI || jc.getJewishDayOfMonth() !== (o.enIsrael ? 22 : 23)) return null;
+    const P = d.parachiot.VZOS_HABERACHA, h = P['haftara_' + o.nusah] || P.haftara || [];
+    const w = week(d, { date: stIso, paracha: 'VZOS_HABERACHA', lecture: { cle: 'parasha:VZOS_HABERACHA', titre: P.titre, montees: [],
+      haftara: h.map(x => ({ livre: x[0], debut: x[1], fin: x[2] })), raisons: [], haftaraDe: 'VZOS_HABERACHA' } }, o);
+    w.vezot = true; memoVezot = { stamp, w }; return w;
+  }
+  /* Hochaana Rabba : du coucher du soleil du 20 Tichri à celui du 21 (le jour juif commence la veille au soir).
+     Rend la date de Sim'hat Torah de cette année-là, ou null. */
+  function hochaanaRabba() {
+    if (!L) return null; const c = city(), t = now(), iso = localISO(t, c.tz);
+    const jour = t >= sunset(iso, c) ? addDays(iso, 1) : iso, il = isIL();
+    const jc = L.calendrier(jour, il, false, false);
+    return jc.getJewishMonth() === TICHRI && jc.getJewishDayOfMonth() === 21 ? addDays(jour, il ? 1 : 2) : null;
+  }
   /* Le contexte d'une haftara (data/contexte_haftarot.json) : celui qui nomme son origine et son premier passage.
      Phrases en français (aussi pour le tunisien et le marocain) ou en anglais ; chaque source avec son lien. */
   function contexte(h) {
@@ -187,7 +212,7 @@
   /* Semaine affichée par le lecteur : par = 0 (en cours), 1..3 (suivantes), -1 (précédente) ou date ISO */
   function weekFor(par) {
     const s = state();
-    if (typeof par === 'string' && par.indexOf('-') > 0 && par.length === 10) return weeks().find(w => w.shabbatISO === par) || s.cur;
+    if (typeof par === 'string' && par.indexOf('-') > 0 && par.length === 10) return weeks().find(w => w.shabbatISO === par) || vezotWeek(par) || s.cur;
     const k = Number(par) || 0; return s.W[s.ci + k] || s.cur;
   }
   function alyaIndex() { const a = get('alya'); return (a === undefined || a === null) ? Math.min(6, progN(state().cur)) : a; }
@@ -211,6 +236,12 @@
     out.haftara = hf ? { ref: hf.ref, rite: hf.rite, min: hf.min, done: progH(s.cur), todo: !progH(s.cur), href: 'V2-Lecteur.dc.html?par=0&alya=7',
       reason: hf.reasons.join(' · '), hasReason: hf.reasons.length > 0, extra: hf.extraRef, hasExtra: hf.extra.length > 0 } : null;
     if (hf) { const cx = contexte(hf); out.haftara.contexte = cx || []; out.haftara.hasContexte = !!cx; }
+    /* Hochaana Rabba : Vézot haBérakha à lire aujourd'hui, deux fois avec le Targoum */
+    const VW = (() => { const st = hochaanaRabba(); return st ? vezotWeek(st) : null; })();
+    out.hasVezot = !!(VW && VW.alyot);
+    if (out.hasVezot) { const n = progN(VW), min = VW.alyot.reduce((a, x) => a + x.min, 0);
+      out.vezot = { name: VW.parasha, he: VW.parashaHe, ref: VW.parashaRef, n, done: n >= 7, label: n >= 7 ? 'lue' : n ? n + '/7 alyot lues' : '7 alyot, ' + min + ' min',
+        href: 'V2-Lecteur.dc.html?par=' + VW.shabbatISO + '&alya=' + Math.min(6, n) }; }
     /* Allumage et compte à rebours */
     if (s.cur) {
       const cl = candle(s.cur.shabbatISO, c), left = cl - s.t, n = progN(s.cur);

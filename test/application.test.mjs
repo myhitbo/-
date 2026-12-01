@@ -90,6 +90,36 @@ test('jamais une lecture de Yom tov : la semaine de Souccot mène à Berèchit, 
   }
 });
 
+test('Hochaana Rabba : Vézot haBérakha est proposée ce jour-là et la veille au soir, et se lit avec ses 7 alyot', () => {
+  // Décision du propriétaire (01/12/2026). Hochaana Rabba 5788 : vendredi 22/10/2027.
+  const a = application({}, '2027-10-21');
+  const a_ = (instant) => { a.w.SM_NOW = Date.parse(instant); return a.w.SM_G(); };
+  assert.equal(a_('2027-10-21T11:00:00Z').hasVezot, false); // la veille, à midi
+  const soir = a_('2027-10-21T20:00:00Z'); // la veille au soir, après le coucher du soleil
+  assert.equal(soir.hasVezot, true);
+  const jour = a_('2027-10-22T11:00:00Z');
+  assert.equal(jour.hasVezot, true);
+  assert.equal(jour.parasha, 'Berèchit'); // la semaine en cours reste celle de Berèchit
+  assert.deepEqual([jour.vezot.name, jour.vezot.he, jour.vezot.n, jour.vezot.done], ['Vézot haBérakha', 'וזאת הברכה', 0, false]);
+  // Sa « semaine » porte la date de Sim'hat Torah : le 23 Tichri en diaspora, le 22 en Israël.
+  assert.equal(jour.vezot.href, 'V2-Lecteur.dc.html?par=2027-10-24&alya=0');
+  const W = a.w.SM_WEEK('2027-10-24');
+  assert.equal(W.parasha, 'Vézot haBérakha');
+  assert.deepEqual(Array.from(W.alyot, (x) => x.ref), ['Deuteronomy 33:1-33:7', 'Deuteronomy 33:8-33:12', 'Deuteronomy 33:13-33:17',
+    'Deuteronomy 33:18-33:21', 'Deuteronomy 33:22-33:26', 'Deuteronomy 33:27-33:29', 'Deuteronomy 34:1-34:12']);
+  assert.equal(refs(W.haftara), 'Yehochoua 1:1–9'); // Edot ; Ashkenaz et Sfard vont jusqu'à 1:18
+  // La lire ne compte pas dans la paracha de la semaine.
+  a.etat.par = '2027-10-24'; a.etat.alya = 0; a.w.SM_MARK();
+  assert.equal(a.w.SM_G().vezot.n, 1);
+  assert.equal(a.w.SM_DONE.get(), 0);
+  a.etat.par = 0; a.etat.alya = null;
+  // Après le coucher du soleil, c'est Chemini Atseret : la carte disparaît.
+  assert.equal(a_('2027-10-22T20:00:00Z').hasVezot, false);
+  const israel = application({ place: 0, city: 'jerusalem', rite: 'ashkenaz' }, '2027-10-22');
+  assert.equal(israel.w.SM_G().vezot.href, 'V2-Lecteur.dc.html?par=2027-10-23&alya=0');
+  assert.equal(refs(israel.w.SM_WEEK('2027-10-23').haftara), 'Yehochoua 1:1–18');
+});
+
 test('Israël et la diaspora : après Pessa\'h 5789, deux parachiot différentes', () => {
   const il = application({ place: 0, city: 'telaviv', rite: 'ashkenaz' }, '2029-04-04').w, dia = application({ rite: 'ashkenaz' }, '2029-04-04').w;
   assert.deepEqual([il.SM_WEEK(0).shabbatISO, il.SM_WEEK(0).key], ['2029-04-07', 'SHMINI']);

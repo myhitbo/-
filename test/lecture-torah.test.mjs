@@ -54,13 +54,16 @@ const pessahJeudi = (iso) => {
  *  - pessah_jeudi_israel : Pessa'h un jeudi, en Israël, קדש et בכספא le dimanche et le lundi (Kitsour
  *    Yalkout Yossef 488:12 ; hebcal relit פסל, lu le Chabbat) ;
  *  - chouchan_pourim_hors_jerusalem : le 15 Adar n'est Pourim qu'à Jérusalem (Choul'han Aroukh O.H. 688) ;
- *  - yom_haatsmaout : pas de lecture propre, coutume qui varie (comme CalendrierJuif, hors règles de prière).
+ *  - yom_haatsmaout : pas de lecture propre, coutume qui varie (comme CalendrierJuif, hors règles de prière) ;
+ *  - roch_hodech_av_rema : Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי » (Rema O.H. 425:1 ;
+ *    Kitsour Choul'han Aroukh 122:6 ; décision du propriétaire, 01/12/2026) ; hebcal lit « שמעו ».
  */
 function ecartAshkenaz(iso, il, h, l) {
   if (il && (l?.cle.includes('(Israel)') || l?.cle === 'Sukkot Shabbat Chol ha-Moed')) return 'souccot_israel';
   if (il && pessahJeudi(iso) && /Pesach (IV|V) \(CH''M\)/.test(h?.nom ?? '')) return 'pessah_jeudi_israel';
   if (il && h?.nom === 'Shushan Purim') return 'chouchan_pourim_hors_jerusalem';
   if (h?.nom === "Yom HaAtzma'ut") return 'yom_haatsmaout';
+  if (l?.cle.endsWith('+Masei on Shabbat Rosh Chodesh')) return 'roch_hodech_av_rema';
   return null;
 }
 
@@ -71,7 +74,10 @@ function ecartEdot(iso, il, h, l) {
   if (!il && (/^Sukkot Chol ha-Moed Day \d$/.test(c) || c === 'Sukkot Final Day (Hoshana Raba)')) return 'souccot_diaspora_edot';
   if (!il && c === 'Shmini Atzeret') return 'chemini_atseret_edot';
   if (c.startsWith('Simchat Torah')) return 'simhat_torah_edot';
+  // Les versets de « השמים כסאי » et de « מחר חדש » ajoutés par les Edot ; depuis le 01/12/2026 (décisions du
+  // propriétaire), aussi à 'Hanouka Roch 'Hodech, à Chekalim Roch 'Hodech Adar et à ha'Hodech la veille de Roch 'Hodech.
   if (/Shabbat Rosh Chodesh$|Shabbat Shekalim$|HaChodesh \(on Rosh Chodesh\)|Re'eh on Shabbat|Ki Teitzei with 3rd/.test(c)) return 'haftara_ajouts_edot';
+  if (/Shabbat Rosh Chodesh Chanukah$|Shabbat Shekalim \(on Rosh Chodesh\)$|Shabbat HaChodesh$/.test(c)) return 'haftara_ajouts_edot';
   return null;
 }
 
@@ -250,12 +256,39 @@ test('Chabbat Roch \'Hodech Tévèt : trois Sifrei Torah, la septième à Roch \
   assert.equal(l.cle, 'parasha:MIKETZ+Shabbat Rosh Chodesh Chanukah');
   assert.deepEqual(l.montees.slice(-2).map((m) => `${m.cle}:${m.livre} ${m.debut}-${m.fin}`), ['7:Numbers 28:9-28:15', 'M:Numbers 7:42-7:47']);
   assert.equal(haft(l), 'Zechariah 2:14-4:7');
-  assert.equal(haft(une('2025-12-20', { nusah: 'edot' })), 'Zechariah 2:14-4:7');
+  // Edot : après la haftara de 'Hanouka, le premier et le dernier verset de « השמים כסאי », puis ceux de « מחר חדש »,
+  // le dimanche étant aussi Roch 'Hodech (décision du propriétaire, 01/12/2026). Ce Chabbat est toujours le 30 Kislev.
+  assert.equal(haft(une('2025-12-20', { nusah: 'edot' })), 'Zechariah 2:14-4:7; Isaiah 66:1-66:1; Isaiah 66:23-66:23; I Samuel 20:18-20:18; I Samuel 20:42-20:42');
+  assert.equal(haft(une('2025-12-20', { nusah: 'sefard' })), 'Zechariah 2:14-4:7');
   // Ce Chabbat est toujours le sixième jour de 'Hanouka (de 2000 à 2400) : le maftir fixe d'hebcal suffit.
   for (let iso = '2000-01-01'; iso < '2400-01-01'; iso = ajouteJours(iso, 1)) {
     const jc = calendrier(iso, false, false, false);
-    if (jc.getDayOfWeek() === 7 && jc.isChanukah() && jc.isRoshChodesh()) assert.equal(jc.getDayOfChanukah(), 6, iso);
+    if (jc.getDayOfWeek() === 7 && jc.isChanukah() && jc.isRoshChodesh()) {
+      assert.equal(jc.getDayOfChanukah(), 6, iso);
+      assert.equal(jc.getJewishDayOfMonth(), 30, iso); // le dimanche est donc toujours le 1er Tévèt
+    }
   }
+});
+
+test('décisions du propriétaire (01/12/2026) : Chekalim à Roch \'Hodech, ha\'Hodech la veille de Roch \'Hodech, Roch \'Hodech Av', () => {
+  const de = (iso, nusah) => haft(une(iso, { nusah }));
+  // Chabbat Chekalim, Roch 'Hodech Adar (18/02/2045) : les Edot ajoutent « השמים כסאי ».
+  assert.ok(une('2045-02-18').cle.endsWith('+Shabbat Shekalim (on Rosh Chodesh)'));
+  assert.equal(de('2045-02-18', 'edot'), 'II Kings 11:17-12:17; Isaiah 66:1-66:1; Isaiah 66:23-66:23');
+  assert.equal(de('2045-02-18', 'ashkenaz'), 'II Kings 12:1-12:17');
+  // Chabbat ha'Hodech la veille de Roch 'Hodech Nissan, un dimanche (18/03/2045) : les Edot ajoutent « מחר חדש ».
+  assert.ok(une('2045-03-18').cle.endsWith('+Shabbat HaChodesh'));
+  assert.equal(de('2045-03-18', 'edot'), 'Ezekiel 45:18-46:15; I Samuel 20:18-20:18; I Samuel 20:42-20:42');
+  assert.equal(de('2045-03-18', 'ashkenaz'), 'Ezekiel 45:16-46:18');
+  // Chabbat ha'Hodech sans Roch 'Hodech le lendemain (03/04/2027) : rien d'ajouté.
+  assert.equal(de('2027-04-03', 'edot'), 'Ezekiel 45:18-46:15');
+  // Roch 'Hodech Av un Chabbat (15/07/2045) : Ashkenaz et Sfard lisent « השמים כסאי », les Edot « שמעו ».
+  assert.ok(une('2045-07-15').cle.endsWith('+Masei on Shabbat Rosh Chodesh'));
+  assert.equal(de('2045-07-15', 'ashkenaz'), 'Isaiah 66:1-66:24');
+  assert.equal(de('2045-07-15', 'sefard'), 'Isaiah 66:1-66:24');
+  assert.equal(de('2045-07-15', 'edot'), 'Jeremiah 2:4-2:28; Jeremiah 4:1-4:2; Isaiah 66:1-66:1; Isaiah 66:23-66:23');
+  // Massei sans Roch 'Hodech (31/07/2027) : « שמעו » pour tous.
+  assert.equal(de('2027-07-31', 'ashkenaz'), 'Jeremiah 2:4-2:28; Jeremiah 3:4-3:4');
 });
 
 test('\'Hanouka, jours 1 à 8 (5787), Roch \'Hodech Tévèt compris, Ashkenaz et Edot', () => {

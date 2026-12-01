@@ -10,11 +10,11 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 
 | Point | Décision | Dans l'application |
 |---|---|---|
-| 1. 'Hanouka et Roch 'Hodech | Edot : ajouter « השמים כסאי » (66:1 et 66:23), et « מחר חדש » si le dimanche est Roch 'Hodech | à faire |
-| 2. Chekalim à Roch 'Hodech Adar | Edot : ajouter « השמים כסאי » | à faire |
-| 3. Ha'Hodech la veille de Roch 'Hodech | Edot : ajouter « מחר חדש » | à faire |
+| 1. 'Hanouka et Roch 'Hodech | Edot : ajouter « השמים כסאי » (66:1 et 66:23), et « מחר חדש » si le dimanche est Roch 'Hodech | fait : ce Chabbat est toujours le 30 Kislev, donc les deux s'ajoutent toujours |
+| 2. Chekalim à Roch 'Hodech Adar | Edot : ajouter « השמים כסאי » | fait |
+| 3. Ha'Hodech la veille de Roch 'Hodech | Edot : ajouter « מחר חדש » | fait |
 | 4. Chabbat haGadol | « וערבה » chaque année, pour tous les rites | inchangé |
-| 5. Roch 'Hodech Av un Chabbat | Ashkenaz et Sfard : « השמים כסאי » (conclusion du Rema, Kitsour 122:6) ; les Edot gardent « שמעו ». Maintenu après lecture de la Michna Beroura 425:8, qui rapporte que le Gra tranche « שמעו » | à faire |
+| 5. Roch 'Hodech Av un Chabbat | Ashkenaz et Sfard : « השמים כסאי » (conclusion du Rema, Kitsour 122:6) ; les Edot gardent « שמעו ». Maintenu après lecture de la Michna Beroura 425:8, qui rapporte que le Gra tranche « שמעו » | fait ; écart voulu avec hebcal |
 | 6. Roch 'Hodech Eloul un Chabbat | La répartition actuelle est juste | inchangé |
 | 7. Chabbat Chouva | Les versets ajoutés actuels sont justes | inchangé |
 | 8. Pin'has, Matot, Massei | La règle du 17 Tamouz et les fins de « שמעו » selon les rites sont justes | inchangé |
@@ -24,7 +24,7 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 12. A'harei Mot et Kedochim | Reposé à la fin : la répartition actuelle est juste pour les trois rites | inchangé |
 | 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
 | 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | à faire |
-| 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | à faire |
+| 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | fait : une carte sur l'accueil, du coucher du soleil du 20 Tichri à celui du 21 ; le lecteur l'ouvre avec ses 7 alyot et le targoum |
 | 16. Abréviations | Les cinq lectures sont confirmées par le propriétaire : 'Olat Tamid, Beit David et Massat Binyamin, Beit Hillel, Chiyouré Knesset haGuedola, Zekhor leAvraham | inchangé |
 | 17. Coquilles du Kaf ha'Haïm numérique | Laissées telles quelles (décidé le 26/11/2026) | inchangé |
 | 18. Avis opposés rapportés | Oui, sans trancher | inchangé |

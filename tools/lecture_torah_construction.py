@@ -655,6 +655,20 @@ def construit(aliyot, fetes, numverses):
     MAHAR = [["I Samuel", "20:18", "20:18"], ["I Samuel", "20:42", "20:42"]]
     e = lectures["Shabbat HaChodesh (on Rosh Chodesh)"]
     e["haftara_edot"] = e.get("haftara_edot", e["haftara"]) + HACHAMAYIM
+    # De même, Edot, au Chabbat Chekalim de Roch 'Hodech Adar et au Chabbat de 'Hanouka qui est Roch 'Hodech
+    # Tévèt : le premier et le dernier verset de « השמים כסאי » après la haftara (décisions du propriétaire,
+    # 01/12/2026, points 1 et 2 de docs/11-points-a-trancher.md ; laissés de côté jusque-là faute de source
+    # dans le Kitsour Yalkout Yossef).
+    for c in ("Shabbat Shekalim (on Rosh Chodesh)", "Shabbat Rosh Chodesh Chanukah"):
+        e = lectures[c]
+        e["haftara_edot"] = e.get("haftara_edot", e["haftara"]) + HACHAMAYIM
+    # Roch 'Hodech Av un Chabbat (Massei ou Matot-Massei), Ashkenaz et Sfard : « השמים כסאי » (Rema O.H.
+    # 425:1, « וי"א השמים כסאי וכן עיקר במקום שאין מנהג » ; Kitsour Choul'han Aroukh 122:6). Décision du
+    # propriétaire (01/12/2026, point 5), prise en connaissance de la Michna Beroura 425:8, qui rapporte que
+    # le Gra tranche « שמעו ». hebcal lit « שמעו » : écart voulu. Les Edot gardent « שמעו ».
+    e = lectures["Masei on Shabbat Rosh Chodesh"]
+    e["haftara_edot"] = e.get("haftara_edot", e["haftara"])
+    e["haftara"] = [["Isaiah", "66:1", "66:24"]]
     # Ré'é le Chabbat de Roch 'Hodech Elloul, Edot : « עניה סוערה » et le premier et le dernier verset
     # de « השמים כסאי » (Kitsour Yalkout Yossef, Elloul § 7 ; Yé'havé Daat 3:45 ; Choul'han Aroukh O.H.
     # 425:1) ; Ki tétsé garde alors sa propre haftara (rien à rattraper).
@@ -667,7 +681,10 @@ def construit(aliyot, fetes, numverses):
     #  - Roch 'Hodech sur deux jours, Chabbat et dimanche : après « השמים כסאי », le premier et le dernier
     #    verset de « מחר חדש » (Choul'han Aroukh O.H. 425:2) ;
     #  - Chabbat Chekalim la veille d'un Roch 'Hodech qui tombe dimanche : de même (Kitsour Yalkout
-    #    Yossef 685, שקלים § 2).
+    #    Yossef 685, שקלים § 2) ;
+    #  - Chabbat ha'Hodech la veille d'un Roch 'Hodech qui tombe dimanche, et Chabbat de 'Hanouka et de Roch
+    #    'Hodech quand le dimanche est aussi Roch 'Hodech : de même (décisions du propriétaire, 01/12/2026,
+    #    points 1 et 3).
     lectures["Ajout Machar Chodesh"] = {"haftara_edot": MAHAR}
 
     # Contrôles : chaque passage existe, dans l'ordre, dans la numérotation d'hebcal.

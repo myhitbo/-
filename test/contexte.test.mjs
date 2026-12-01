@@ -18,7 +18,9 @@ const fichier = lis('contexte_haftarot.json');
 test('chaque contexte écrit respecte la forme, les sources acceptées et les noms hébreux', () => {
   const { erreurs, manquantes, couvertes, total } = controle(fichier, donnees);
   assert.deepEqual(erreurs, []);
-  assert.equal(total, 105); // les haftarot que l'application peut afficher : origine et premier passage, tous rites
+  // Les haftarot que l'application peut afficher : origine et premier passage, tous rites. 106 depuis le 01/12/2026 :
+  // à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי » (décision du propriétaire).
+  assert.equal(total, 106);
   assert.equal(couvertes + manquantes.length, total);
   // Tant que la rédaction est en cours, des haftarot restent sans contexte : l'encadré ne s'affiche pas pour elles.
   if (fichier._meta.etat === 'complet') assert.deepEqual(manquantes, []);

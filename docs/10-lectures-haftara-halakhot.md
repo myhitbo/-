@@ -14,6 +14,8 @@
 - **Écran « Halakhot »** : les 83 halakhot en 8 chapitres, filtrées par rite. Depuis le 01/12/2026 : une carte par halakha (numéro, rite, titre, aperçu avec « Lire la suite », références en pastilles), des pastilles de chapitre qui restent en haut de l'écran, une introduction courte avec « Sources et licences » repliées, et les sources en hébreu en un bloc par citation.
 - **Encadré « Contexte de la haftara »** : phrases numérotées ; sous chacune, une pastille « N sources » déplie ses citations. Tout est replié par défaut.
 - **Sources et licences** en bas des Réglages.
+- **Vézot haBérakha à Hochaana Rabba** (01/12/2026) : elle n'est la paracha d'aucun Chabbat. Du coucher du soleil du 20 Tichri à celui du 21, une carte de l'accueil la propose, et le lecteur l'ouvre avec ses 7 alyot, le targoum et la haftara de Yehochoua. Sa progression ne compte pas dans la paracha de la semaine.
+- **Haftarot, décisions du propriétaire** (01/12/2026) : chez les Edot hamizra'h, les versets de « השמים כסאי » et de « מחר חדש » s'ajoutent aussi à 'Hanouka Roch 'Hodech, « השמים כסאי » à Chekalim Roch 'Hodech Adar, « מחר חדש » à ha'Hodech la veille de Roch 'Hodech ; à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי ». Le jumeau Kotlin de My Hitbodedut ne suit plus ces quatre cas : les vecteurs de parité ont changé.
 
 Corrigé au passage dans le lecteur : une alya était comptée comme lue dès le démarrage du défilement automatique, et jamais quand on lisait à la main. Elle est maintenant comptée quand on arrive au bout, dans les deux cas.
 
