@@ -49,6 +49,11 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | à faire |
 | 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
 | 40. Kedochim chez les Edot | Dire ce que lit chaque rite, une fois le point 12 tranché | en attente du point 12 |
+| 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | inchangé |
+| 42. Behar | Garder le rapprochement du Séder Olam | inchangé |
+| 43. Bamidbar | Laisser de côté l'épisode de la femme de Hochéa | inchangé |
+| 44. Nasso | Retirer le compte des vingt ans « aux jours de Yifta'h » | à faire |
+| 45. Kora'h | Garder « Kora'h et les siens » | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
