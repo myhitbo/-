@@ -11,7 +11,8 @@
 - **Réglage « Rite »** (Réglages) : Edot hamizra'h (par défaut), Sfard, Ashkenaz.
 - **Réglage « Hébreu affiché ×2 / ×1 »** (panneau « Aa » du lecteur) : en ×1, chaque verset n'est affiché qu'une fois, avec le rappel « à lire 2 fois ».
 - **Noms hébreux** des livres et des parachiot, écrits selon la langue : Berèchit / Bereshit / בראשית, Ovadia / Ovadia / עובדיה. L'espagnol suit l'anglais ; le tunisien et le marocain suivent le français.
-- **Écran « Halakhot »** : les 83 halakhot en 8 chapitres, filtrées par rite, avec les sources en hébreu repliées sous chaque halakha.
+- **Écran « Halakhot »** : les 83 halakhot en 8 chapitres, filtrées par rite. Depuis le 01/12/2026 : une carte par halakha (numéro, rite, titre, aperçu avec « Lire la suite », références en pastilles), des pastilles de chapitre qui restent en haut de l'écran, une introduction courte avec « Sources et licences » repliées, et les sources en hébreu en un bloc par citation.
+- **Encadré « Contexte de la haftara »** : phrases numérotées ; sous chacune, une pastille « N sources » déplie ses citations. Tout est replié par défaut.
 - **Sources et licences** en bas des Réglages.
 
 Corrigé au passage dans le lecteur : une alya était comptée comme lue dès le démarrage du défilement automatique, et jamais quand on lisait à la main. Elle est maintenant comptée quand on arrive au bout, dans les deux cas.
