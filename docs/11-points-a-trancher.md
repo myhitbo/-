@@ -13,6 +13,10 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 1. 'Hanouka et Roch 'Hodech | Edot : ajouter « השמים כסאי » (66:1 et 66:23), et « מחר חדש » si le dimanche est Roch 'Hodech | à faire |
 | 2. Chekalim à Roch 'Hodech Adar | Edot : ajouter « השמים כסאי » | à faire |
 | 3. Ha'Hodech la veille de Roch 'Hodech | Edot : ajouter « מחר חדש » | à faire |
+| 4. Chabbat haGadol | « וערבה » chaque année, pour tous les rites | inchangé |
+| 5. Roch 'Hodech Av un Chabbat | Ashkenaz et Sfard : « השמים כסאי » (conclusion du Rema, Kitsour 122:6) ; les Edot gardent « שמעו ». Maintenu après lecture de la Michna Beroura 425:8, qui rapporte que le Gra tranche « שמעו » | à faire |
+| 6. Roch 'Hodech Eloul un Chabbat | La répartition actuelle est juste | inchangé |
+| 7. Chabbat Chouva | Les versets ajoutés actuels sont justes | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
