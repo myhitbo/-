@@ -58,6 +58,13 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 47. Vaèt'hanane | Écrire « Romulus, qui fonda Rome » | à faire |
 | 48. Reé | Rachi veut dire : « Je rendrai à David ses bontés » | à faire |
 | 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | à faire |
+| 50. Mikets | Ajouter, d'après Makot 23b, que la voix céleste est connue par tradition | à faire |
+| 51. Ouziya, 'Hizkiya | Chaque contexte suit la graphie du verset qu'il cite | inchangé |
+| 52. Yerov'am | Garder « Yerov'am » | inchangé |
+| 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | à faire |
+| 54. Éditions sous CC BY-NC | Les garder ; l'application reste non commerciale | inchangé |
+| 55. Radak et Malbim sans licence déclarée | Les garder | inchangé |
+| 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes | à essayer |
 
 ## A. Usages : ce que l'application affiche
 
