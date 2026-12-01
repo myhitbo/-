@@ -204,11 +204,13 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 
 ## Contexte des haftarot
 
-- **Socle** : `data/contexte_haftarot.json`, le contrôle `tools/contexte_haftarot.mjs` (`--sources` relit chaque citation sur Sefaria), l'encadré « Contexte de la haftara » replié sous la haftara de l'accueil.
-- **Portée** : l'application peut afficher 105 haftarot (origine et premier passage, tous rites confondus), soit environ 70 contextes à écrire.
-- **État au 26/11/2026** : 7 contextes écrits (Vayichla'h, les deux Chabbat de 'Hanouka, Vayigach, Vaye'hi, Chemot selon chaque rite). Ils couvrent 12 des 105 haftarot affichées ; 93 restent sans contexte.
-- **Relecture indépendante** : un relecteur automatique a relu les 42 phrases contre leurs sources. 29 étaient conformes, 13 ont été corrigées. Aucun rav ne les a relues.
-- **Éditions** : les versets viennent de « Tanach with Ta'amei Hamikra » (domaine public). Le Talmud est cité dans l'édition William Davidson et Beréchit Rabba dans celle de Torat Emet, toutes deux sous CC BY-NC : usage non commercial, comme pour les halakhot. Pour le Radak (trois courtes citations), Sefaria ne déclare pas de licence.
+- **Socle** : `data/contexte_haftarot.json`, le contrôle `tools/contexte_haftarot.mjs` (`--sources` relit chaque citation sur Sefaria ; `--fichier` contrôle un lot en cours de rédaction), l'encadré « Contexte de la haftara » replié sous la haftara de l'accueil.
+- **Portée** : l'application peut afficher 105 haftarot (origine et premier passage, tous rites confondus). Regroupées par haftara et par occasion, elles demandent 64 contextes.
+- **Méthode** (décision du propriétaire, 26/11/2026) : plusieurs agents, par lots de 5 à 7 contextes. Un rédacteur écrit le lot d'après les sources classiques lues sur Sefaria ; un relecteur indépendant relit chaque source en entier, corrige le lot et rend un rapport. Chaque lot est ensuite fusionné, et toutes ses citations sont relues sur Sefaria par l'outil.
+- **État au 01/12/2026** : 32 contextes dans l'application – les 7 premiers et les lots 1 à 4 (de Vaéra à Kedochim, et les Chabbatot particuliers). Ils couvrent 60 des 105 haftarot affichées. Les lots 5 à 10 (32 contextes, d'Emor à Mikets) sont rédigés ; leur relecture est en cours.
+- **Relecture indépendante** : 7 premiers contextes, 29 phrases conformes sur 42, 13 corrigées. Lots 1 à 4 : 150 phrases, 125 conformes, 25 corrigées, aucune retirée. Aucun rav ne les a relues.
+- **Dernier contrôle** : 549 citations relues sur Sefaria, toutes trouvées.
+- **Éditions** : les versets viennent de « Tanach with Ta'amei Hamikra » (domaine public). Le Talmud est cité dans l'édition William Davidson, le Rambam et Beréchit Rabba dans celles de Torat Emet, la Mekhilta dans l'édition Beeri : toutes sous CC BY-NC, usage non commercial comme pour les halakhot. Pour le Radak, Sefaria ne déclare pas de licence : les citations restent courtes.
 
 ## Prochaines étapes (cahier, section 8)
 

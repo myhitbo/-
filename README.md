@@ -48,7 +48,7 @@ Reprises de la section 8 du [cahier de reprise](docs/09-cahier-de-reprise.md).
 - [x] Licence du Kitsour Yalkout Yossef : CC BY-NC-SA 2.5, sans autorisation à demander ; le propriétaire a indiqué qu'elle avait déjà été vérifiée dans My Hitbodedut. Elle demande de rester non commercial.
 - [ ] « Halakha Beroura » du Rav David Yossef : le siman 285 est au volume 17, qui ne se lit pas en ligne et que le propriétaire n'a pas. Rien n'en est cité ; ses cours hebdomadaires sont repris à la place. À ajouter si le volume devient disponible.
 - [x] Halacha Yomit, que le propriétaire n'avait pas nommé : il a décidé de le garder (12 halakhot le citent).
-- [ ] Rédiger le contexte des haftarot (cahier, section 6), puis le faire vérifier : 7 contextes écrits et relus sur environ 70.
+- [ ] Rédiger le contexte des haftarot (cahier, section 6), puis le faire vérifier : 32 contextes sur 64 sont dans l'application ; les 32 autres sont rédigés, leur relecture est en cours.
 - [ ] Trancher, avec un rav, les usages séfarades laissés de côté faute de source dans le Kitsour Yalkout Yossef. Ils changent la haftara affichée ici :
   - « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech ;
   - Chekalim à Roch 'Hodech Adar ;
