@@ -32,6 +32,13 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 20. Ouvrages cités de seconde main | Les laisser ainsi | inchangé |
 | 21. Kitsour Yalkout Yossef | La copie Torat Emet suffit | inchangé |
 | 22. Cours du Rav David Yossef | On s'appuie sur la traduction anglaise | inchangé |
+| 23. Deux commentateurs qui divergent | Donner les deux explications, chacune avec son auteur (huit contextes à compléter) | à faire |
+| 24. Les deux lectures déjà données | Les garder, selon la règle du point 23 | inchangé |
+| 25. Rachi qui reprend une baraita | Citer Rachi, comme aujourd'hui | inchangé |
+| 26 et 27. Le rapprochement sans source | Garder le constat, sans dire que c'est la raison du choix | inchangé |
+| 28. Balak | Chercher une source séfarade pour la règle des parachiot jointes | à faire |
+| 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou » | inchangé |
+| 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | à faire |
 
 ## A. Usages : ce que l'application affiche
 
