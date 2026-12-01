@@ -17,6 +17,12 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 5. Roch 'Hodech Av un Chabbat | Ashkenaz et Sfard : « השמים כסאי » (conclusion du Rema, Kitsour 122:6) ; les Edot gardent « שמעו ». Maintenu après lecture de la Michna Beroura 425:8, qui rapporte que le Gra tranche « שמעו » | à faire |
 | 6. Roch 'Hodech Eloul un Chabbat | La répartition actuelle est juste | inchangé |
 | 7. Chabbat Chouva | Les versets ajoutés actuels sont justes | inchangé |
+| 8. Pin'has, Matot, Massei | La règle du 17 Tamouz et les fins de « שמעו » selon les rites sont justes | inchangé |
+| 9. Vayétsé | Les Edot s'arrêtent en 12:12 | inchangé |
+| 10. Tsav | 7:21–8:3 puis 9:22-23 pour les trois rites | inchangé |
+| 11. Zakhor | Edot à partir de 15:1, Ashkenaz et Sfard à partir de 15:2 | inchangé |
+| 12. A'harei Mot et Kedochim | Une haftara est à corriger ; le propriétaire dira laquelle à la fin | en attente |
+| 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
