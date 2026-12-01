@@ -21,7 +21,7 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 9. Vayétsé | Les Edot s'arrêtent en 12:12 | inchangé |
 | 10. Tsav | 7:21–8:3 puis 9:22-23 pour les trois rites | inchangé |
 | 11. Zakhor | Edot à partir de 15:1, Ashkenaz et Sfard à partir de 15:2 | inchangé |
-| 12. A'harei Mot et Kedochim | Une haftara est à corriger ; le propriétaire dira laquelle à la fin | en attente |
+| 12. A'harei Mot et Kedochim | Reposé à la fin : la répartition actuelle est juste pour les trois rites | inchangé |
 | 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
 | 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | à faire |
 | 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | à faire |
@@ -48,7 +48,7 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 37. Vaéra | Garder la phrase sur les 42 années de famine | inchangé |
 | 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | à faire |
 | 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
-| 40. Kedochim chez les Edot | Dire ce que lit chaque rite, une fois le point 12 tranché | en attente du point 12 |
+| 40. Kedochim chez les Edot | Dire ce que lit chaque rite | à faire |
 | 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | inchangé |
 | 42. Behar | Garder le rapprochement du Séder Olam | inchangé |
 | 43. Bamidbar | Laisser de côté l'épisode de la femme de Hochéa | inchangé |
