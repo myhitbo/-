@@ -39,6 +39,11 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 28. Balak | Chercher une source séfarade pour la règle des parachiot jointes | à faire |
 | 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou » | inchangé |
 | 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | à faire |
+| 31. Ki Tissa | Dire, avec Rachi, que c'est l'érev rav qui a fait le veau | à faire |
+| 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | à faire |
+| 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | à faire |
+| 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | à faire |
+| 35. Metsora | Garder la phrase telle quelle | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
