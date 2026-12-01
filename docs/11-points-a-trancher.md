@@ -44,6 +44,11 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | à faire |
 | 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | à faire |
 | 35. Metsora | Garder la phrase telle quelle | inchangé |
+| 36. Terouma | Ne pas ajouter « גרים גרורים » | inchangé |
+| 37. Vaéra | Garder la phrase sur les 42 années de famine | inchangé |
+| 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | à faire |
+| 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
+| 40. Kedochim chez les Edot | Dire ce que lit chaque rite, une fois le point 12 tranché | en attente du point 12 |
 
 ## A. Usages : ce que l'application affiche
 
