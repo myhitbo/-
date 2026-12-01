@@ -23,6 +23,8 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 11. Zakhor | Edot à partir de 15:1, Ashkenaz et Sfard à partir de 15:2 | inchangé |
 | 12. A'harei Mot et Kedochim | Une haftara est à corriger ; le propriétaire dira laquelle à la fin | en attente |
 | 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
+| 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | à faire |
+| 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | à faire |
 
 ## A. Usages : ce que l'application affiche
 
