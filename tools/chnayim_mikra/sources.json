@@ -183,7 +183,7 @@
   "non_retenus": [
    "« Halakha Beroura » du Rav David Yossef (demande du propriétaire, 26/11/2026) : le siman 285 est paru au volume 17 (simanim 275-286, Makhon Ye'havé Daat ; trois libraires concordent), mais son texte ne se lit pas en ligne (Otzar HaHochma sur abonnement ; rien sur le site de l'éditeur ni sur HebrewBooks). Rien n'en est cité. Sont repris à la place : ses cours hebdomadaires (traduction anglaise publiée par Halacha Yomit), dont le n° 323 où il dit lui-même ce qu'il a écrit dans le livre sur la fin du temps de lecture ; et les articles de Halacha Yomit, d'après les décisions du Rav Ovadia Yossef. Le « Kitsour Choul'han Aroukh Halakha Beroura » (deux volumes, simanim 1-239) ne contient pas le siman 285.",
    "Halacha Yomit n'est pas une source que le propriétaire avait nommée : ajoutée le 26/11/2026 pour approcher Halakha Beroura ; le propriétaire a décidé le même jour de la garder (références « hy »).",
-   "Décisions du propriétaire (26/11/2026, point par point) : il n'a pas le volume 17 de Halakha Beroura ; le rite suit le contenu de la halakha et non le rite de ses sources (halakhot 5, 78 et 79 pour tous) ; la formule « Léchem yi'houd » du Kaf ha'Haïm reste pour tous, repliée sous la halakha 4 ; les réponses de Hidabroot sont attribuées au site, sans nommer leur auteur dans le texte (l'auteur reste dans cette table) ; les halakhot sans citation hébraïque restent ; les abréviations du Kaf ha'Haïm gardent leur nom développé ; les coquilles probables de l'édition numérique restent telles quelles ; « מס' האיטלייא » (Kaf ha'Haïm 285:37) se lit « בתפוצות איטלייא », dans les communautés d'Italie ; « סברא הראשונה » (Choul'han Aroukh haRav 285:8) est bien le premier avis ; « קשל\"ה » est le Kitsour Chla et « והכי נקטינן » est du Yafé laLev.",
+   "Décisions du propriétaire (26/11/2026, point par point) : il n'a pas le volume 17 de Halakha Beroura ; le rite suit le contenu de la halakha et non le rite de ses sources (halakhot 5, 78 et 79 pour tous ; puis, le 01/12/2026, halakhot 20, 62, 63, 75 et 82 pour tous, la 22 restant séfarade) ; la formule « Léchem yi'houd » du Kaf ha'Haïm reste pour tous, repliée sous la halakha 4 ; les réponses de Hidabroot sont attribuées au site, sans nommer leur auteur dans le texte (l'auteur reste dans cette table) ; les halakhot sans citation hébraïque restent ; les abréviations du Kaf ha'Haïm gardent leur nom développé ; les coquilles probables de l'édition numérique restent telles quelles ; « מס' האיטלייא » (Kaf ha'Haïm 285:37) se lit « בתפוצות איטלייא », dans les communautés d'Italie ; « סברא הראשונה » (Choul'han Aroukh haRav 285:8) est bien le premier avis ; « קשל\"ה » est le Kitsour Chla et « והכי נקטינן » est du Yafé laLev.",
    "Trois pages sans rav nommé, écartées : Hidabroot 174052 (voyageur d'Israël en diaspora quand les parachiot sont décalées), et deux pages de Kav haHalakha haSefaradi (« השבת בשבעה », l'endeuillé ; « האומר שמע שמע », le verset Chema lu deux fois). Le voyageur est traité d'après le Kaf ha'Haïm 496:62, l'endeuillé d'après le Choul'han Aroukh Y.D. 400.",
    "Sujets cherchés sans réponse écrite et signée dans les sources désignées : l'onen ; celui qui devient bar mitsva en cours d'année ; l'enregistrement audio ; lire pendant la répétition de l'officiant. Pour les enfants, seules deux mentions ont été trouvées (Rav Azoulay ; un garçon de treize ans sur Hidabroot).",
    "Rav Binyamin 'Hota : deux réponses de « הלכה ב-60 שניות » (Kikar haChabbat) dont la page donne le texte sont reprises (chapitre « Quand lire »). Les autres sont en vidéo ou en enregistrement seulement (Kikar haChabbat 2022-2023 et 13/02/2026, chaîne du kollel 'Hazon Ovadia, Kol haLachon, hm-news) : rien n'en est tiré, faute de texte à relire. Ses livres « כי בו שבת » ne sont pas en ligne.",
@@ -1645,9 +1645,11 @@
   {
    "id": "chm-20",
    "section": 2,
-   "rite": "sefarade",
+   "rite": "tous",
    "rites_app": [
-    "edot"
+    "edot",
+    "sefard",
+    "ashkenaz"
    ],
    "references": [
     {
@@ -4038,9 +4040,11 @@
   {
    "id": "chm-62",
    "section": 6,
-   "rite": "sefarade",
+   "rite": "tous",
    "rites_app": [
-    "edot"
+    "edot",
+    "sefard",
+    "ashkenaz"
    ],
    "references": [
     {
@@ -4074,9 +4078,11 @@
   {
    "id": "chm-63",
    "section": 6,
-   "rite": "sefarade",
+   "rite": "tous",
    "rites_app": [
-    "edot"
+    "edot",
+    "sefard",
+    "ashkenaz"
    ],
    "references": [
     {
@@ -4739,9 +4745,11 @@
   {
    "id": "chm-75",
    "section": 7,
-   "rite": "sefarade",
+   "rite": "tous",
    "rites_app": [
-    "edot"
+    "edot",
+    "sefard",
+    "ashkenaz"
    ],
    "references": [
     {
@@ -5116,9 +5124,11 @@
   {
    "id": "chm-82",
    "section": 8,
-   "rite": "sefarade",
+   "rite": "tous",
    "rites_app": [
-    "edot"
+    "edot",
+    "sefard",
+    "ashkenaz"
    ],
    "references": [
     {

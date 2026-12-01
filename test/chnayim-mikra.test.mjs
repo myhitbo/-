@@ -44,9 +44,12 @@ test('chaque halakha a son hébreu, son français, son anglais, ses références
   // Les 31 du cahier de reprise (13 pour tous, 10 séfarades, 8 ashkénazes) et les 52 ajoutées le 26/11/2026 :
   // 34 d'après les sources classiques (12, 11, 11), 18 d'après les réponses d'aujourd'hui (11, 7, 0).
   const compte = (r) => halakhot.filter((h) => h.rite === r).length;
-  // Le rite suit le contenu de la halakha, non le rite de ses sources (décision du propriétaire, 26/11/2026) :
-  // trois halakhot aux sources séfarades, dont le contenu vaut pour tous, sont passées de « sefarade » à « tous ».
-  assert.deepEqual([compte('tous'), compte('sefarade'), compte('ashkenaze')], [39, 25, 19]);
+  // Le rite suit le contenu de la halakha, non le rite de ses sources (décisions du propriétaire, 26/11 et 01/12/2026) :
+  // huit halakhot aux sources séfarades, dont le contenu vaut pour tous, sont passées de « sefarade » à « tous ».
+  assert.deepEqual([compte('tous'), compte('sefarade'), compte('ashkenaze')], [44, 20, 19]);
+  const rite = Object.fromEntries(halakhot.map((h) => [h.id, h.rite]));
+  for (const id of ['chm-05', 'chm-20', 'chm-62', 'chm-63', 'chm-75', 'chm-78', 'chm-79', 'chm-82']) assert.equal(rite[id], 'tous', id);
+  assert.equal(rite['chm-22'], 'sefarade');
 });
 
 test('une suite repliée a son titre et son texte dans les trois langues, et son hébreu', () => {

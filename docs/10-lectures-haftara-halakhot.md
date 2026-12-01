@@ -50,7 +50,7 @@ Corrigé au passage dans le lecteur : une alya était comptée comme lue dès le
 
 Demande du propriétaire : enrichir le recueil (« il y en a beaucoup plus que 31 »), vérifier toutes les sources, exploiter la Michna Beroura, Hidabroot et « Halakha Beroura ». Le siman 285 a été repris paragraphe par paragraphe dans chaque ouvrage ; les réponses d'aujourd'hui ont été cherchées question par question.
 
-Le recueil a maintenant **83 halakhot** en 8 chapitres : 39 pour tous les rites, 25 séfarades, 19 ashkénazes. Le chapitre « Cas particuliers » est nouveau (parachiot jumelées, Yom Tov un Chabbat ou un vendredi, 'Hok leIsraël, endeuillé, 9 Av, voyageur…).
+Le recueil a maintenant **83 halakhot** en 8 chapitres : 44 pour tous les rites, 20 séfarades, 19 ashkénazes. Le chapitre « Cas particuliers » est nouveau (parachiot jumelées, Yom Tov un Chabbat ou un vendredi, 'Hok leIsraël, endeuillé, 9 Av, voyageur…).
 
 ### Ce que le recueil exploite
 
@@ -145,7 +145,7 @@ Les corrections demandées ont été appliquées, chacune relue à la source ava
 
 Les rapports des relecteurs ne sont pas dans le dépôt. Les textes corrigés n'ont pas été relus une nouvelle fois par un relecteur : le script a relu leurs citations.
 
-### Décisions du propriétaire (26/11/2026)
+### Décisions du propriétaire (26/11 et 01/12/2026)
 
 Les points ouverts lui ont été posés un par un.
 
@@ -153,7 +153,7 @@ Les points ouverts lui ont été posés un par un.
 |---|---|
 | Halacha Yomit, qu'il n'avait pas nommé | Le garder |
 | « Halakha Beroura », volume 17 | Il ne l'a pas : le recueil garde les cours du Rav David Yossef à la place |
-| Rite d'une halakha tirée seulement de sources séfarades | Le rite suit le contenu, non le rite des sources. Les halakhot 5, 78 et 79 passent de « séfarade » à « pour tous » |
+| Rite d'une halakha tirée seulement de sources séfarades | Le rite suit le contenu, non le rite des sources. Les halakhot 5, 78 et 79 passent de « séfarade » à « pour tous » ; le 01/12/2026, les halakhot 20, 62, 63, 75 et 82 aussi. La 22 (réponses de Halacha Yomit) reste « séfarade » |
 | Formule « Léchem yi'houd » du Kaf ha'Haïm (halakha 4) | La garder pour tous, repliée : elle s'ouvre par un bouton sous la halakha |
 | Titre des auteurs de Hidabroot, signés sans titre sur les pages | Écrire « Hidabroot », sans nommer l'auteur. Son nom reste dans la table de vérification |
 | Cinq halakhot sans citation en hébreu (20, 22, 45, 62, 63) | Les garder ainsi |
@@ -162,6 +162,7 @@ Les points ouverts lui ont été posés un par un.
 | « מס' האיטלייא » (Kaf ha'Haïm 285:37, halakha 71) | Se lit « בתפוצות איטלייא » : la haftara en usage dans les communautés d'Italie |
 | « סברא הראשונה » (Choul'han Aroukh haRav 285:8, halakha 52) | C'est bien le premier avis : l'écoute de l'officiant compte pour une lecture |
 | « קשל"ה » et « והכי נקטינן » (Kaf ha'Haïm 285:31, halakha 55) | Kitsour Chla ; « c'est ainsi que nous tenons » est du Yafé laLev |
+| Le nom du Rama (halakha 82) | « Rama miPano », non « Rama de Fano » |
 
 Après ces décisions, le script a relu de nouveau les 338 références : toutes les citations sont dans leurs sources.
 
@@ -171,10 +172,9 @@ Après ces décisions, le script a relu de nouveau les 338 références : toutes
 2. **Coquilles probables de l'édition numérique du Kaf ha'Haïm**, affichées telles quelles : « כ"י כתבו » (285:14, sans doute « כי »), « פסוק אחר » (285:15, peut-être « אחד »), « תחינות » (285:39, sans doute « חתונות » ; halakha 72).
 3. **Avis opposés rapportés sans trancher** : lire toute la paracha puis tout le targoum (29) ; s'acquitter en écoutant un autre (56) ; quelle haftara lire quand la synagogue en lit une particulière (65 et 66) ; Yom Tov un vendredi (82). Le recueil dit qui tient quoi et ne décide pas.
 4. **Halakhot 2, 26 et 40, « pour tous »** : la 2 (les femmes sont dispensées) repose sur des sources séfarades et sur un renvoi de Hidabroot au Michné Halakhot 6:60, non lu ; les 26 et 40 rapportent des avis nommés de chaque rite plutôt qu'un accord.
-5. **Les halakhot restées « séfarade » d'après les seules réponses d'aujourd'hui** (20, 22, 62, 63, 75, 82) : elles rapportent des décisions ou des usages séfarades (le Rav Ovadia Yossef, le Rav David Yossef, les kabbalistes). La règle « selon le contenu » pourrait en faire passer certaines « pour tous ».
-6. **Ouvrages cités de seconde main**, non lus : Ma'assé Rav, Maté Yehouda, Kol Bo, Séder haYom, Korban Chabbat, Birké Yossef, Ma'hazik Berakha, Yafé laLev, Knesset haGuedola et ses Chiyourim, Beit David, Massat Binyamin, Maharam Mintz, Roua'h 'Haïm, Binyan Olam, Michné Halakhot, 'Hazon Ovadia, Yabia Omer, Rav Pe'alim, Chivat Tsion.
-7. **Le Kitsour Yalkout Yossef** n'a été contrôlé que contre la copie Torat Emet, pas contre l'imprimé.
-8. **Les cours du Rav David Yossef** sont lus dans leur traduction anglaise, non dans l'hébreu d'origine.
+5. **Ouvrages cités de seconde main**, non lus : Ma'assé Rav, Maté Yehouda, Kol Bo, Séder haYom, Korban Chabbat, Birké Yossef, Ma'hazik Berakha, Yafé laLev, Knesset haGuedola et ses Chiyourim, Beit David, Massat Binyamin, Maharam Mintz, Roua'h 'Haïm, Binyan Olam, Michné Halakhot, 'Hazon Ovadia, Yabia Omer, Rav Pe'alim, Chivat Tsion.
+6. **Le Kitsour Yalkout Yossef** n'a été contrôlé que contre la copie Torat Emet, pas contre l'imprimé.
+7. **Les cours du Rav David Yossef** sont lus dans leur traduction anglaise, non dans l'hébreu d'origine.
 
 ## Rav Binyamin 'Hota
 

@@ -74,11 +74,12 @@ const INTERDITS = {
     'Ézéchiel', 'Ezéchiel', 'Zacharie', 'Malachie', 'Michée', 'Aggée', 'Josué', 'Moïse', 'Salomon', 'Saül', 'Ésaü', 'Esaü', 'Jacob', 'Isaac',
     'Jéhu', 'Sédécias', 'Ézéchias', 'Josias', 'Nabuchodonosor', 'Babylone', 'Samuel', 'Genèse', 'Exode', 'Lévitique', 'Deutéronome', 'Rois',
     'Juges', 'Chroniques', 'Ancien Testament', 'Bible hébraïque', 'Yahvé', 'Jéhovah'],
-  en: ['Obadiah', 'Elijah', 'Elisha', 'Ahab', 'Jezebel', 'Jeroboam', 'Rehoboam', 'Hosea', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Zechariah', 'Micah',
+  en: ['Obadiah', 'Elijah', 'Ahab', 'Jezebel', 'Jeroboam', 'Rehoboam', 'Hosea', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Zechariah', 'Micah',
     'Haggai', 'Joshua', 'Moses', 'Solomon', 'Hiram', 'Saul', 'Esau', 'Jacob', 'Isaac', 'Jehu', 'Zedekiah', 'Hezekiah', 'Josiah', 'Nebuchadnezzar',
     'Babylon', 'Samuel', 'Genesis', 'Exodus', 'Leviticus', 'Deuteronomy', 'Kings', 'Judges', 'Chronicles', 'Old Testament', 'Hebrew Bible',
     'Yahweh', 'Jehovah'],
 };
+// « Elisha » n'est pas dans la liste anglaise : c'est aussi la transcription du nom hébreu (אלישע), comme « Elicha » en français.
 // Le 'het : le français du projet le marque d'une apostrophe en tête de mot ('Hazal, 'Hanouka, 'Hiram). Ces noms-ci ne sont
 // interdits que sans elle : « Hiram » et « d'Hiram » sont refusés, « 'Hiram » est la forme attendue. (En anglais : « Chiram ».)
 const SANS_HET = { fr: ['Hiram'], en: [] };

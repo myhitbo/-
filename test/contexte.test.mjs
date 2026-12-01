@@ -30,6 +30,9 @@ test('les règles du contrôle : sources, noms, liens', () => {
   for (const ref of ['Wikipedia', 'JPS 1985 Footnotes, Obadiah 1', 'The Koren Jerusalem Bible', 'Steinsaltz on Obadiah 1:1', 'Daat Mikra on Obadiah']) assert.ok(!classiqueAcceptee(ref), ref);
   assert.deepEqual(nomsInterdits('Le prophète Abdias vivait au temps d’Achab et de Jézabel.', 'fr'), ['Abdias', 'Achab', 'Jézabel']);
   assert.deepEqual(nomsInterdits("Ovadia vivait au temps d'A'hav et d'Izével ; Eliyahou, Elicha, Éliézer, les rois de Yehouda.", 'fr'), []);
+  // « Elisha » est la transcription anglaise du nom hébreu : accepté ; « Elijah » ne l'est pas.
+  assert.deepEqual(nomsInterdits('Eliyahu and Elisha, in the days of Achav.', 'en'), []);
+  assert.deepEqual(nomsInterdits('Elijah and Elisha', 'en'), ['Elijah']);
   assert.deepEqual(nomsInterdits('Obadiah lived in the days of Ahab.', 'en'), ['Obadiah', 'Ahab']);
   assert.deepEqual(nomsInterdits('Ovadia lived in the days of Achav; Eliyahu, the kings of Yehuda.', 'en'), []);
   // Le 'het porte son apostrophe : « 'Hiram ». « Hiram » seul, ou « d'Hiram », est la forme des Bibles françaises ; en anglais, « Chiram ».
