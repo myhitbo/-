@@ -54,6 +54,10 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 43. Bamidbar | Laisser de côté l'épisode de la femme de Hochéa | inchangé |
 | 44. Nasso | Retirer le compte des vingt ans « aux jours de Yifta'h » | à faire |
 | 45. Kora'h | Garder « Kora'h et les siens » | inchangé |
+| 46. Massei | Donner les deux : Ta'anit 5b, puis Rachi sur Yirmeyahou 2:10 | à faire |
+| 47. Vaèt'hanane | Écrire « Romulus, qui fonda Rome » | à faire |
+| 48. Reé | Rachi veut dire : « Je rendrai à David ses bontés » | à faire |
+| 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | à faire |
 
 ## A. Usages : ce que l'application affiche
 
