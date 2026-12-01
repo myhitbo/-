@@ -4,6 +4,16 @@
 
 La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les halakhot, 31 sur le texte des contextes de haftarot, 3 sur les licences et la forme.
 
+## Décisions prises (à partir du 01/12/2026)
+
+Le propriétaire répond point par point. Chaque décision est notée ici, puis portée dans l'application.
+
+| Point | Décision | Dans l'application |
+|---|---|---|
+| 1. 'Hanouka et Roch 'Hodech | Edot : ajouter « השמים כסאי » (66:1 et 66:23), et « מחר חדש » si le dimanche est Roch 'Hodech | à faire |
+| 2. Chekalim à Roch 'Hodech Adar | Edot : ajouter « השמים כסאי » | à faire |
+| 3. Ha'Hodech la veille de Roch 'Hodech | Edot : ajouter « מחר חדש » | à faire |
+
 ## A. Usages : ce que l'application affiche
 
 Ces points changent une haftara ou une lecture affichée, ou demandent de la confirmer.
