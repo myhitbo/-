@@ -28,6 +28,10 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 16. Abréviations | Les cinq lectures sont confirmées par le propriétaire : 'Olat Tamid, Beit David et Massat Binyamin, Beit Hillel, Chiyouré Knesset haGuedola, Zekhor leAvraham | inchangé |
 | 17. Coquilles du Kaf ha'Haïm numérique | Laissées telles quelles (décidé le 26/11/2026) | inchangé |
 | 18. Avis opposés rapportés | Oui, sans trancher | inchangé |
+| 19. Halakhot 2, 26 et 40 | Elles restent « pour tous » | inchangé |
+| 20. Ouvrages cités de seconde main | Les laisser ainsi | inchangé |
+| 21. Kitsour Yalkout Yossef | La copie Torat Emet suffit | inchangé |
+| 22. Cours du Rav David Yossef | On s'appuie sur la traduction anglaise | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
