@@ -25,6 +25,9 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
 | 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | à faire |
 | 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | à faire |
+| 16. Abréviations | Les cinq lectures sont confirmées par le propriétaire : 'Olat Tamid, Beit David et Massat Binyamin, Beit Hillel, Chiyouré Knesset haGuedola, Zekhor leAvraham | inchangé |
+| 17. Coquilles du Kaf ha'Haïm numérique | Laissées telles quelles (décidé le 26/11/2026) | inchangé |
+| 18. Avis opposés rapportés | Oui, sans trancher | inchangé |
 
 ## A. Usages : ce que l'application affiche
 
