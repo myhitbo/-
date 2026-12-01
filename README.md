@@ -34,6 +34,7 @@ L'APK de test est compilé par GitHub Actions à chaque fusion dans `main` et pu
 | 8 | [Valeur pratique](docs/08-valeur-pratique.md) | Dans l'app |
 | 9 | [Cahier de reprise (venu de My Hitbodedut)](docs/09-cahier-de-reprise.md) | Référence |
 | 10 | [Lectures, haftara et halakhot repris ici](docs/10-lectures-haftara-halakhot.md) | Dans l'app |
+| 11 | [Points à trancher](docs/11-points-a-trancher.md) | À décider |
 
 Les maquettes visuelles (canevas de design) sont tenues à part, hors de ce dépôt.
 
