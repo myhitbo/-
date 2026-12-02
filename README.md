@@ -1,12 +1,12 @@
 # Shnayim Mikra — שניים מקרא
 
-Application (et bot) pour encourager à faire **Shnayim Mikra ve'Ehad Targoum** chaque semaine : lire la paracha deux fois et une fois le Targoum Onkelos.
+Application (et bot) pour encourager à faire **Shnayim Mikra ve'Ehad Targoum** chaque semaine : lire la Paracha deux fois et une fois le Targoum Onkelos.
 
-> « Celui qui termine ses parachiyot avec la communauté, ses jours et ses années sont prolongés. » — d'après Berakhot 8a
+> « Celui qui termine ses Parachiyot avec la communauté, ses jours et ses années sont prolongés. » — d'après Berakhot 8a
 
 ## Statut
 
-Version de test : une application web (`web/`) embarquée dans un APK Android. Depuis le 26/11/2026, elle contient hors connexion toute la Torah, le Targoum Onkelos, les haftarot selon le rite avec leur contexte, un recueil de 83 halakhot et, depuis le 02/12/2026, les cinq Meguilot ([détail](docs/10-lectures-haftara-halakhot.md)).
+Version de test : une application web (`web/`) embarquée dans un APK Android. Depuis le 26/11/2026, elle contient hors connexion toute la Torah, le Targoum Onkelos, les Haftarot selon le rite avec leur contexte, un recueil de 83 Halakhot et, depuis le 02/12/2026, les cinq Meguilot ([détail](docs/10-lectures-haftara-halakhot.md)).
 
 ## Lancer et tester
 
@@ -33,7 +33,7 @@ L'APK de test est compilé par GitHub Actions à chaque fusion dans `main` et pu
 | 7 | [Mise en place de 21st.dev UI Build](docs/07-setup-21st-dev.md) | Guide |
 | 8 | [Valeur pratique](docs/08-valeur-pratique.md) | Dans l'app |
 | 9 | [Cahier de reprise (venu de My Hitbodedut)](docs/09-cahier-de-reprise.md) | Référence |
-| 10 | [Lectures, haftara et halakhot repris ici](docs/10-lectures-haftara-halakhot.md) | Dans l'app |
+| 10 | [Lectures, Haftara et Halakhot repris ici](docs/10-lectures-haftara-halakhot.md) | Dans l'app |
 | 11 | [Points à trancher](docs/11-points-a-trancher.md) | Tranchés (01 et 02/12/2026) |
 
 Les maquettes visuelles (canevas de design) sont tenues à part, hors de ce dépôt.
@@ -43,22 +43,22 @@ Les maquettes visuelles (canevas de design) sont tenues à part, hors de ce dép
 Reprises de la section 8 du [cahier de reprise](docs/09-cahier-de-reprise.md).
 
 - [x] Dépôt et plateformes : ce dépôt, application web et APK Android. Rien sur iPhone pour l'instant.
-- [x] Enrichir le recueil des halakhot : de 31 à 83, d'après tout le siman 285 (Michna Beroura, Kaf ha'Haïm, Kitsour Yalkout Yossef, Aroukh haChoul'han…) et 47 réponses d'aujourd'hui, 3 articles de Halacha Yomit et 3 cours du Rav David Yossef ([détail](docs/10-lectures-haftara-halakhot.md#halakhot--de-31-à-83-26112026)).
-- [x] Relecture indépendante des 83 halakhot, citation par citation : faite par neuf relecteurs automatiques ; aucune citation fausse ; 15 halakhot corrigées à la première relecture, 30 à la seconde. Le propriétaire a tranché douze points les 26/11 et 01/12/2026 ([décisions](docs/10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026)) ; sept restent à montrer à un rav ([liste](docs/10-lectures-haftara-halakhot.md#ce-qui-reste-à-montrer-à-un-rav)).
-- [x] Réponses du Rav Binyamin 'Hota : deux réponses écrites ajoutées (halakhot 10 et 11) ; les autres sont en vidéo seulement.
+- [x] Enrichir le recueil des Halakhot : de 31 à 83, d'après tout le Siman 285 (Michna Beroura, Kaf ha'Haïm, Kitsour Yalkout Yossef, Aroukh haChoul'han…) et 47 réponses d'aujourd'hui, 3 articles de Halacha Yomit et 3 cours du Rav David Yossef ([détail](docs/10-lectures-haftara-halakhot.md#halakhot--de-31-à-83-26112026)).
+- [x] Relecture indépendante des 83 Halakhot, citation par citation : faite par neuf relecteurs automatiques ; aucune citation fausse ; 15 Halakhot corrigées à la première relecture, 30 à la seconde. Le propriétaire a tranché douze points les 26/11 et 01/12/2026 ([décisions](docs/10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026)) ; sept restent à montrer à un Rav ([liste](docs/10-lectures-haftara-halakhot.md#ce-qui-reste-à-montrer-à-un-rav)).
+- [x] Réponses du Rav Binyamin 'Hota : deux réponses écrites ajoutées (Halakhot 10 et 11) ; les autres sont en vidéo seulement.
 - [x] Licence du Kitsour Yalkout Yossef : CC BY-NC-SA 2.5, sans autorisation à demander ; le propriétaire a indiqué qu'elle avait déjà été vérifiée dans My Hitbodedut. Elle demande de rester non commercial.
-- [ ] « Halakha Beroura » du Rav David Yossef : le siman 285 est au volume 17, qui ne se lit pas en ligne et que le propriétaire n'a pas. Rien n'en est cité ; ses cours hebdomadaires sont repris à la place. À ajouter si le volume devient disponible.
-- [x] Halacha Yomit, que le propriétaire n'avait pas nommé : il a décidé de le garder (12 halakhot le citent).
-- [x] Rédiger le contexte des haftarot (cahier, section 6), puis le faire vérifier : 64 contextes, qui couvrent les 110 haftarot affichées ; chacun relu par un relecteur automatique indépendant, 1 116 citations relues sur Sefaria. Aucun rav ne les a relus.
+- [ ] « Halakha Beroura » du Rav David Yossef : le Siman 285 est au volume 17, qui ne se lit pas en ligne et que le propriétaire n'a pas. Rien n'en est cité ; ses cours hebdomadaires sont repris à la place. À ajouter si le volume devient disponible.
+- [x] Halacha Yomit, que le propriétaire n'avait pas nommé : il a décidé de le garder (12 Halakhot le citent).
+- [x] Rédiger le contexte des Haftarot (cahier, section 6), puis le faire vérifier : 64 contextes, qui couvrent les 110 Haftarot affichées ; chacun relu par un relecteur automatique indépendant, 1 116 citations relues sur Sefaria. Aucun Rav ne les a relus.
 - [x] Trancher les 56 points ouverts : le propriétaire les a tranchés un par un les 01 et 02/12/2026 ; chaque décision et son état sont dans la [liste](docs/11-points-a-trancher.md).
-- [x] Usages séfarades laissés de côté faute de source dans le Kitsour Yalkout Yossef : le propriétaire a décidé de les suivre (01/12/2026), le moteur les applique. Aucun rav ne les a confirmés :
+- [x] Usages séfarades laissés de côté faute de source dans le Kitsour Yalkout Yossef : le propriétaire a décidé de les suivre (01/12/2026), le moteur les applique. Aucun Rav ne les a confirmés :
   - « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech ;
   - Chekalim à Roch 'Hodech Adar ;
   - ha'Hodech la veille d'un Roch 'Hodech dimanche.
-- [x] Rite 'Habad : un quatrième rite, les lectures d'Ashkenaz sauf trois haftarot (02/12/2026).
+- [x] Rite 'Habad : un quatrième rite, les lectures d'Ashkenaz sauf trois Haftarot (02/12/2026).
 - [x] Les cinq Meguilot : une carte sur l'accueil à leur date, le texte entier en hébreu, lu une fois (02/12/2026, [détail](docs/10-lectures-haftara-halakhot.md#les-cinq-meguilot-02122026)).
-- [x] Essayer, sur trois contextes de haftarot, les sources en notes au lieu de les nommer dans la phrase (point 56) : [résultat](docs/essai-notes/README.md), 11 % de mots en moins.
+- [x] Essayer, sur trois contextes de Haftarot, les sources en notes au lieu de les nommer dans la phrase (point 56) : [résultat](docs/essai-notes/README.md), 11 % de mots en moins.
 - [ ] Décider d'étendre ou non les notes aux 64 contextes.
-- [x] Vézot haBérakha en Chnayim mikra à Hochaana Rabba (halakhot 68, 74 et 75) : une carte de l'accueil la propose ce jour-là (01/12/2026).
+- [x] Vézot haBérakha en Chnayim Mikra à Hochaana Rabba (Halakhot 68, 74 et 75) : une carte de l'accueil la propose ce jour-là (01/12/2026).
 
-Trois questions du cahier ne concernent que la lecture du jour, restée dans My Hitbodedut : Mikha 7:18-20 au 9 Av à Min'ha, l'usage nord-africain de 'Hol hamoed en diaspora, la lecture du soir de Sim'hat Torah.
+Trois questions du cahier ne concernent que la lecture du jour, restée dans My Hitbodedut : Mikha 7:18-20 au 9 Av à Min'ha, l'usage nord-africain de 'Hol haMoed en diaspora, la lecture du soir de Sim'hat Torah.

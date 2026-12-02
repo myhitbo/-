@@ -29,7 +29,8 @@
     "ourééna": "Ourééna", "talith": "Talith", "ta'am": "Ta'am", "ta'hton": "Ta'hton", "'elyon": "'Elyon",
     "tefilines": "Tefilines", "te'amim": "Te'amim", "téva": "Téva", "yeviakha": "Yeviakha", "yi'houd": "Yi'houd",
     "'hassidim": "'Hassidim", "'hatsot": "'Hatsot", "'hazan": "'Hazan", "'hidouchim": "'Hidouchim", "ki": "Ki",
-    "chir": "Chir", "chemot": "Chemot", "naï": "Naï"
+    "chir": "Chir", "chemot": "Chemot", "naï": "Naï",
+    "minhag": "Minhag", "minhaguim": "Minhaguim", "psak": "Psak"
   },
   "en": {
     "haftara": "Haftara", "haftarah": "Haftarah", "haftarot": "Haftarot", "parasha": "Parasha", "parashat": "Parashat",
@@ -56,6 +57,7 @@
     "tachton": "Tachton", "tefillin": "Tefillin", "te'amim": "Te'amim", "tevah": "Tevah", "yevi'acha": "Yevi'acha",
     "yichud": "Yichud", "elyon": "Elyon", "chassidim": "Chassidim", "chatzot": "Chatzot", "chazan": "Chazan",
     "chiddushim": "Chiddushim", "shiur": "Shiur", "shiurim": "Shiurim", "shir": "Shir", "shemot": "Shemot", "ki": "Ki",
-    "yom tov": "Yom Tov", "chol": "Chol", "hamoed": "HaMoed"
+    "yom tov": "Yom Tov", "chol": "Chol", "hamoed": "HaMoed",
+    "minhag": "Minhag", "minhagim": "Minhagim", "psak": "Psak"
   }
 }

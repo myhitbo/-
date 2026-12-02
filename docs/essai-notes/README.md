@@ -1,6 +1,6 @@
 # Essai : les sources en notes (point 56)
 
-*2 décembre 2026.* Le point 56 du [document 11](../11-points-a-trancher.md) : les phrases des contextes de haftarot sont longues. Décision du propriétaire : « Essaie en retirant les sources et en les mettant en annotation foot note ». Voici l'essai, sur trois contextes. **Rien n'a changé dans l'application** : elle lit toujours les 64 contextes d'origine ; les trois contextes récrits sont dans [`contextes.json`](contextes.json), à côté.
+*2 décembre 2026.* Le point 56 du [document 11](../11-points-a-trancher.md) : les phrases des contextes de Haftarot sont longues. Décision du propriétaire : « Essaie en retirant les sources et en les mettant en annotation foot note ». Voici l'essai, sur trois contextes. **Rien n'a changé dans l'application** : elle lit toujours les 64 contextes d'origine ; les trois contextes récrits sont dans [`contextes.json`](contextes.json), à côté.
 
 ## Ce qui a été fait
 

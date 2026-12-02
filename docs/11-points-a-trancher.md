@@ -1,8 +1,8 @@
 # 11. Points à trancher
 
-*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Il reste à décider la suite de l'essai du point 56 (les sources en notes). Aucun rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
+*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Il reste à décider la suite de l'essai du point 56 (les sources en notes). Aucun Rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un Rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
 
-La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les halakhot, 31 sur le texte des contextes de haftarot, 3 sur les licences et la forme.
+La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les Halakhot, 31 sur le texte des contextes de Haftarot, 3 sur les licences et la forme.
 
 ## Décisions prises (à partir du 01/12/2026)
 
@@ -22,15 +22,15 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 10. Tsav | 7:21–8:3 puis 9:22-23 pour les trois rites | inchangé |
 | 11. Zakhor | Edot à partir de 15:1, Ashkenaz et Sfard à partir de 15:2 | inchangé |
 | 12. A'harei Mot et Kedochim | Reposé à la fin : la répartition actuelle est juste pour les trois rites | inchangé |
-| 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
+| 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une Haftara suit le Minhag, non l'Aboudarham | inchangé |
 | 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | fait ; choix du 02/12/2026 ci-dessous |
-| 14a. Rite 'Habad, les lectures | Comme Ashkenaz, sauf les trois haftarot propres à 'Habad dans les données d'hebcal : Tsav (Yirmeyahou 7:21-28 puis 9:22-23), Behar (32:6-22), ha'Hodech (Ye'hezkel 45:18–46:16) | fait |
-| 14b. Rite 'Habad, les halakhot | Celles d'Ashkenaz et Sfard ; l'étiquette devient « Ashkenaz, Sfard et 'Habad » | fait |
+| 14a. Rite 'Habad, les lectures | Comme Ashkenaz, sauf les trois Haftarot propres à 'Habad dans les données d'hebcal : Tsav (Yirmeyahou 7:21-28 puis 9:22-23), Behar (32:6-22), ha'Hodech (Ye'hezkel 45:18–46:16) | fait |
+| 14b. Rite 'Habad, les Halakhot | Celles d'Ashkenaz et Sfard ; l'étiquette devient « Ashkenaz, Sfard et 'Habad » | fait |
 | 14c. Meguilot, la place | Seulement à la date : une carte sur l'accueil, pas d'écran à part | fait |
-| 14d. Meguilot, les dates | Le calendrier d'hebcal pour tous les rites : Esther à Pourim, Eikha le 9 Av, Chir haChirim le Chabbat de 'Hol hamoed Pessa'h (ou le dernier jour un Chabbat), Ruth à Chavouot (second jour en diaspora), Kohélet le Chabbat de 'Hol hamoed Souccot (ou Chemini Atseret un Chabbat) | fait ; Jérusalem lit Esther le 15 Adar |
-| 14e. Meguilot, la forme | Hébreu seul avec les te'amim, une fois, comme la haftara | fait ; Eikha et Kohélet redisent l'avant-dernier verset (Rachi sur Eikha 5:22) |
-| 14f. Meguilot lues un Chabbat ou un Yom Tov | Chir haChirim, Ruth et Kohélet s'affichent dès la veille | fait ; quand la veille est Chabbat ou Yom tov, dès le dernier jour de semaine d'avant |
-| 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | fait : une carte sur l'accueil, du coucher du soleil du 20 Tichri à celui du 21 ; le lecteur l'ouvre avec ses 7 alyot et le targoum |
+| 14d. Meguilot, les dates | Le calendrier d'hebcal pour tous les rites : Esther à Pourim, Eikha le 9 Av, Chir haChirim le Chabbat de 'Hol haMoed Pessa'h (ou le dernier jour un Chabbat), Ruth à Chavouot (second jour en diaspora), Kohélet le Chabbat de 'Hol haMoed Souccot (ou Chemini Atseret un Chabbat) | fait ; Jérusalem lit Esther le 15 Adar |
+| 14e. Meguilot, la forme | Hébreu seul avec les Te'amim, une fois, comme la Haftara | fait ; Eikha et Kohélet redisent l'avant-dernier verset (Rachi sur Eikha 5:22) |
+| 14f. Meguilot lues un Chabbat ou un Yom Tov | Chir haChirim, Ruth et Kohélet s'affichent dès la veille | fait ; quand la veille est Chabbat ou Yom Tov, dès le dernier jour de semaine d'avant |
+| 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | fait : une carte sur l'accueil, du coucher du soleil du 20 Tichri à celui du 21 ; le lecteur l'ouvre avec ses 7 Alyot et le Targoum |
 | 16. Abréviations | Les cinq lectures sont confirmées par le propriétaire : 'Olat Tamid, Beit David et Massat Binyamin, Beit Hillel, Chiyouré Knesset haGuedola, Zekhor leAvraham | inchangé |
 | 17. Coquilles du Kaf ha'Haïm numérique | Laissées telles quelles (décidé le 26/11/2026) | inchangé |
 | 18. Avis opposés rapportés | Oui, sans trancher | inchangé |
@@ -42,17 +42,17 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 24. Les deux lectures déjà données | Les garder, selon la règle du point 23 | inchangé |
 | 25. Rachi qui reprend une baraita | Citer Rachi, comme aujourd'hui | inchangé |
 | 26 et 27. Le rapprochement sans source | Garder le constat, sans dire que c'est la raison du choix | inchangé |
-| 28. Balak | Chercher une source séfarade pour la règle des parachiot jointes | fait : le Choul'han Aroukh lui-même, O.H. 284:7 |
+| 28. Balak | Chercher une source séfarade pour la règle des Parachiot jointes | fait : le Choul'han Aroukh lui-même, O.H. 284:7 |
 | 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou » | inchangé |
 | 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | fait |
-| 31. Ki Tissa | Dire, avec Rachi, que c'est l'érev rav qui a fait le veau | fait |
+| 31. Ki Tissa | Dire, avec Rachi, que c'est l'Érev Rav qui a fait le veau | fait |
 | 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | fait |
 | 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | fait |
 | 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | fait |
 | 35. Metsora | Garder la phrase telle quelle | inchangé |
 | 36. Terouma | Ne pas ajouter « גרים גרורים » | inchangé |
 | 37. Vaéra | Garder la phrase sur les 42 années de famine | inchangé |
-| 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | déjà écrit ainsi |
+| 38. Tazria | Dire « selon le Midrach » pour « Naaman a tué A'hav » | déjà écrit ainsi |
 | 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
 | 40. Kedochim chez les Edot | Dire ce que lit chaque rite | fait |
 | 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | inchangé |
@@ -74,35 +74,35 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 
 ## A. Usages : ce que l'application affiche
 
-Ces points changent une haftara ou une lecture affichée, ou demandent de la confirmer.
+Ces points changent une Haftara ou une lecture affichée, ou demandent de la confirmer.
 
-1. **Chabbat 'Hanouka qui est aussi Roch 'Hodech** (prochain : 17/12/2039). Chez les Edot hamizra'h, l'application n'affiche que Zekharia 2:14–4:7. Faut-il ajouter le premier et le dernier verset de « השמים כסאי » (Yecha'yahou 66:1 et 66:23), et ceux de « מחר חדש » quand le dimanche est aussi Roch 'Hodech ? Laissé de côté faute de source dans le Kitsour Yalkout Yossef.
+1. **Chabbat 'Hanouka qui est aussi Roch 'Hodech** (prochain : 17/12/2039). Chez les Edot haMizra'h, l'application n'affiche que Zekharia 2:14–4:7. Faut-il ajouter le premier et le dernier verset de « השמים כסאי » (Yecha'yahou 66:1 et 66:23), et ceux de « מחר חדש » quand le dimanche est aussi Roch 'Hodech ? Laissé de côté faute de source dans le Kitsour Yalkout Yossef.
 2. **Chabbat Chekalim à Roch 'Hodech Adar** (prochain : 18/02/2045). Chez les Edot, seulement Melakhim II 11:17–12:17. Ajouter « השמים כסאי » ? Dans les autres cas (ha'Hodech, Reé ou Massei à Roch 'Hodech), l'application l'ajoute déjà.
 3. **Chabbat ha'Hodech la veille d'un Roch 'Hodech dimanche** (prochain : 18/03/2045). Chez les Edot, ajouter « מחר חדש » (Chemouel I 20:18 et 20:42) ? L'application l'ajoute pour Chekalim et pour Chabbat Roch 'Hodech, pas ici.
 4. **Chabbat haGadol.** L'application affiche « וערבה » (Malakhi 3:4-24) chaque année, pour tous les rites. Le Kaf ha'Haïm 430:3 rapporte deux usages ; selon le Chomer Emet qu'il cite, l'usage en Terre sainte est de ne la lire que si Chabbat haGadol tombe la veille de Pessa'h. Garder l'affichage tel quel ?
 5. **Roch 'Hodech Av un Chabbat** (Massei). L'application lit « שמעו » (Yirmeyahou 2:4-28) dans les trois rites, comme Tossafot et le Kaf ha'Haïm. Le Rema 425:1 (« וכן עיקר במקום שאין מנהג ») et le Kitsour Choul'han Aroukh 122:6 donnent « השמים כסאי ». Garder ?
 6. **Roch 'Hodech Eloul un Chabbat** (Reé). Edot : Yecha'yahou 54:11–55:5, avec 66:1 et 66:23 ajoutés. Ashkenaz et Sfard : Yecha'yahou 66, et « עניה סוערה » ajoutée à Ki Tétsé (Michna Beroura 425:7). Le Kaf ha'Haïm 425:13 rattache l'usage du Rema aux pays ashkénazes ; aucune source lue ne parle du rite Sfard. À confirmer.
 7. **Chabbat Chouva.** Les versets ajoutés à Hochéa 14:2-10 (Mikha chez les Edot ; l'usage du Dagoul meRevava pour Ashkenaz et Sfard) viennent des données de l'application ; aucune source acceptée lue ne le dit expressément pour les Edot. À confirmer.
-8. **Pin'has, Matot et Massei.** « La haftara d'Eliyahou quand Pin'has tombe avant le 17 Tamouz, sinon la première des trois de malheur » : la règle se déduit du Tour 428 et du Kitsour 122:6, aucune source acceptée ne l'écrit en ces termes. Les fins de haftara de Massei selon les rites (3:4 pour Ashkenaz et Sfard ; 4:1-2 puis Yecha'yahou 66:1 et 66:23 pour les Edot) ne reposent que sur les données de l'application. À confirmer.
-9. **Vayétsé.** Les Edot lisent Hochéa 11:7–12:12 dans l'application ; l'Aboudarham va jusqu'à 13:5. À confirmer par une source des Edot hamizra'h.
+8. **Pin'has, Matot et Massei.** « La Haftara d'Eliyahou quand Pin'has tombe avant le 17 Tamouz, sinon la première des trois de malheur » : la règle se déduit du Tour 428 et du Kitsour 122:6, aucune source acceptée ne l'écrit en ces termes. Les fins de Haftara de Massei selon les rites (3:4 pour Ashkenaz et Sfard ; 4:1-2 puis Yecha'yahou 66:1 et 66:23 pour les Edot) ne reposent que sur les données de l'application. À confirmer.
+9. **Vayétsé.** Les Edot lisent Hochéa 11:7–12:12 dans l'application ; l'Aboudarham va jusqu'à 13:5. À confirmer par une source des Edot haMizra'h.
 10. **Tsav.** L'application affiche Yirmeyahou 7:21–8:3, puis 9:22-23, pour les trois rites. L'Aboudarham arrête la première partie en 7:28. À confirmer pour chaque rite.
 11. **Zakhor.** Les Edot commencent en Chemouel I 15:1, Ashkenaz et Sfard en 15:2. À confirmer.
-12. **A'harei Mot et Kedochim.** Edot : Ye'hezkel 22:1-16 pour A'harei Mot ; Ye'hezkel 20:2-20 pour Kedochim et pour les deux parachiot jointes. Ashkenaz et Sfard : Amos 9:7-15 pour A'harei Mot et pour les deux jointes ; Ye'hezkel 22:1-19 pour Kedochim seule. À confirmer.
-13. **'Hayé Sarah.** L'Aboudarham (Lisbonne 1489) fait finir la haftara à « ותכון מלכותו מאד » (Melakhim I 2:12), la même fin que pour Vaye'hi ; l'application lit 1:1-31. Faute d'impression, ou autre usage ?
+12. **A'harei Mot et Kedochim.** Edot : Ye'hezkel 22:1-16 pour A'harei Mot ; Ye'hezkel 20:2-20 pour Kedochim et pour les deux Parachiot jointes. Ashkenaz et Sfard : Amos 9:7-15 pour A'harei Mot et pour les deux jointes ; Ye'hezkel 22:1-19 pour Kedochim seule. À confirmer.
+13. **'Hayé Sarah.** L'Aboudarham (Lisbonne 1489) fait finir la Haftara à « ותכון מלכותו מאד » (Melakhim I 2:12), la même fin que pour Vaye'hi ; l'application lit 1:1-31. Faute d'impression, ou autre usage ?
 14. **Variantes 'Habad et Meguilot.** Elles ne sont pas reprises. Les veut-on ?
-15. **Vézot haBérakha.** Aucune semaine ne la propose en Chnayim mikra. Faut-il l'afficher la semaine de Hochaana Rabba (halakhot 68, 74 et 75) ?
+15. **Vézot haBérakha.** Aucune semaine ne la propose en Chnayim Mikra. Faut-il l'afficher la semaine de Hochaana Rabba (Halakhot 68, 74 et 75) ?
 
-## B. Halakhot : à montrer à un rav
+## B. Halakhot : à montrer à un Rav
 
-16. **Abréviations développées sans avoir ouvert l'ouvrage cité** : « עו"ת » lu « 'Olat Tamid » (halakhot 42 et 58 ; le même auteur a écrit « 'Olat Chabbat » pour les lois du Chabbat) ; « ב"ד סי' קי"א » lu « Beit David, siman 111 » et « מ"ב » lu « Massat Binyamin » (31) ; « בה"י » lu « Beit Hillel » (76) ; « וש"ך » de l'Eliya Rabba 139:1 lu « Chiyouré Knesset haGuedola » (61) ; « זכ"ל » lu « Zekhor leAvraham » (77).
-17. **Coquilles probables de l'édition numérique du Kaf ha'Haïm**, laissées telles quelles : « כ"י כתבו » (285:14, sans doute « כי »), « פסוק אחר » (285:15, peut-être « אחד »), « תחינות » (285:39, sans doute « חתונות » ; halakha 72).
-18. **Avis opposés rapportés sans trancher** : lire toute la paracha puis tout le targoum (29) ; s'acquitter en écoutant un autre (56) ; quelle haftara lire quand la synagogue en lit une particulière (65 et 66) ; Yom Tov un vendredi (82). Est-ce la bonne présentation ?
+16. **Abréviations développées sans avoir ouvert l'ouvrage cité** : « עו"ת » lu « 'Olat Tamid » (Halakhot 42 et 58 ; le même auteur a écrit « 'Olat Chabbat » pour les lois du Chabbat) ; « ב"ד סי' קי"א » lu « Beit David, Siman 111 » et « מ"ב » lu « Massat Binyamin » (31) ; « בה"י » lu « Beit Hillel » (76) ; « וש"ך » de l'Eliya Rabba 139:1 lu « Chiyouré Knesset haGuedola » (61) ; « זכ"ל » lu « Zekhor leAvraham » (77).
+17. **Coquilles probables de l'édition numérique du Kaf ha'Haïm**, laissées telles quelles : « כ"י כתבו » (285:14, sans doute « כי »), « פסוק אחר » (285:15, peut-être « אחד »), « תחינות » (285:39, sans doute « חתונות » ; Halakha 72).
+18. **Avis opposés rapportés sans trancher** : lire toute la Paracha puis tout le Targoum (29) ; s'acquitter en écoutant un autre (56) ; quelle Haftara lire quand la synagogue en lit une particulière (65 et 66) ; Yom Tov un vendredi (82). Est-ce la bonne présentation ?
 19. **Halakhot 2, 26 et 40, « pour tous ».** La 2 (les femmes sont dispensées) repose sur des sources séfarades et sur un renvoi de Hidabroot au Michné Halakhot 6:60, non lu. Les 26 et 40 rapportent des avis nommés de chaque rite plutôt qu'un accord.
 20. **Ouvrages cités de seconde main**, non lus : Ma'assé Rav, Maté Yehouda, Kol Bo, Séder haYom, Korban Chabbat, Birké Yossef, Ma'hazik Berakha, Yafé laLev, Knesset haGuedola et ses Chiyourim, Beit David, Massat Binyamin, Maharam Mintz, Roua'h 'Haïm, Binyan Olam, Michné Halakhot, 'Hazon Ovadia, Yabia Omer, Rav Pe'alim, Chivat Tsion.
 21. **Kitsour Yalkout Yossef** : contrôlé contre la copie Torat Emet, pas contre l'imprimé.
 22. **Cours du Rav David Yossef** : lus dans leur traduction anglaise, non dans l'hébreu d'origine.
 
-## C. Contexte des haftarot : questions des relecteurs
+## C. Contexte des Haftarot : questions des relecteurs
 
 Trois règles générales règleraient une bonne part de ces questions.
 
@@ -110,32 +110,32 @@ Trois règles générales règleraient une bonne part de ces questions.
     - Tetsavé, Ye'hezkel 43:10 : la phrase suit la Metsoudat David et le Radak ; Rachi explique autrement (« en leur montrant Ma bonté »).
     - Bo, Yirmeyahou 46:27 : la phrase suit le Radak ; pour Rachi, « ne crains pas, Mon serviteur Yaakov » s'adresse aux justes exilés de force en Égypte.
     - Ki Tissa, « עֲנֵנִי … עֲנֵנִי » : la phrase donne la Guemara (Berakhot 6b) ; Rachi cite d'abord le Targoum (le feu, puis la pluie).
-    - Tazria, Melakhim II 5:1 : le Radak rapporte un second midrach (la victoire d'Aram, récompense de la bonté faite à Yaakov), absent de la phrase.
+    - Tazria, Melakhim II 5:1 : le Radak rapporte un second Midrach (la victoire d'Aram, récompense de la bonté faite à Yaakov), absent de la phrase.
     - Chela'h : l'envoi des explorateurs « pendant les jours de deuil de Moché » est l'avis de Rachi ; le Malbim le place quelques jours avant.
     - Emor, Ye'hezkel 44:22 : deux lectures sont données (Rachi et la Metsoudat David ; le Radak) ; le Malbim en a une troisième.
     - Vayétsé, Hochéa 11:7 : « hésite à revenir » suit Rachi et la Metsoudat David ; le Radak lit autrement et rejette Rachi nommément.
     - 'Hayé Sarah : la Metsoudat David affirme que Daniel était mort ; le Radak dit « peut-être ». La phrase ne donne que la Metsoudat David.
-24. **Quand la phrase donne déjà les deux lectures, le ton convient-il ?** Michpatim (l'alliance entre les morceaux du veau : Rachi contre le Radak et la Metsoudat David) ; Lekh Lekha (Yecha'yahou 41:2 : Avraham pour Rachi et le Radak, le Machia'h pour le Malbim) ; Terouma (Sota 48b sur le chamir, rapportée sans trancher) ; Chabbat Chouva (l'autre avis du Choul'han Aroukh 428:8 et l'usage selon le Rema : cela ne doit pas se lire comme une décision).
-25. **Quand Rachi reprend une baraita, faut-il citer la Guemara plutôt que Rachi ?** Vayakhel et Pekoudei (Rachi sur Melakhim I 7:49 reprend Mena'hot 98b) ; Tetsavé (« on offrit les milouïm aux jours d'Ezra » : Mena'hot 45a, avis de Rabbi Yossi, accepté par Rabbi Yehouda).
+24. **Quand la phrase donne déjà les deux lectures, le ton convient-il ?** Michpatim (l'alliance entre les morceaux du veau : Rachi contre le Radak et la Metsoudat David) ; Lekh Lekha (Yecha'yahou 41:2 : Avraham pour Rachi et le Radak, le Machia'h pour le Malbim) ; Terouma (Sota 48b sur le Chamir, rapportée sans trancher) ; Chabbat Chouva (l'autre avis du Choul'han Aroukh 428:8 et l'usage selon le Rema : cela ne doit pas se lire comme une décision).
+25. **Quand Rachi reprend une baraita, faut-il citer la Guemara plutôt que Rachi ?** Vayakhel et Pekoudei (Rachi sur Melakhim I 7:49 reprend Mena'hot 98b) ; Tetsavé (« on offrit les Milouïm aux jours d'Ezra » : Mena'hot 45a, avis de Rabbi Yossi, accepté par Rabbi Yehouda).
 
-Le rapport avec la paracha :
+Le rapport avec la Paracha :
 
-26. **« La règle (Rambam) »**, Berèchit et Noa'h : la phrase cite la règle générale de Hilkhot Tefila 13:3 ; aucune source ne donne la raison propre de ces haftarot. Le rapprochement est donné comme un constat. Cela convient-il ?
+26. **« La règle (Rambam) »**, Berèchit et Noa'h : la phrase cite la règle générale de Hilkhot Tefila 13:3 ; aucune source ne donne la raison propre de ces Haftarot. Le rapprochement est donné comme un constat. Cela convient-il ?
 27. **Haazinou** : « Moché dit… » et « David dit… » sont rapprochés comme un constat ; aucune source acceptée n'en fait la raison du choix.
-28. **Balak** : la règle « deux parachiot lues ensemble : haftara de la seconde » est donnée d'après le Rema seul, alors que les Edot lisent la même haftara. Citer seulement le Rema convient-il ?
+28. **Balak** : la règle « deux Parachiot lues ensemble : Haftara de la seconde » est donnée d'après le Rema seul, alors que les Edot lisent la même Haftara. Citer seulement le Rema convient-il ?
 29. **Pin'has** : « pour 'Hazal, Pin'has est Eliyahou » s'appuie sur Pirké deRabbi Eliézer 29, où l'identification n'est que sous-entendue.
-30. **Emor** : « la haftara reprend ces lois pour les cohanim de l'avenir » s'appuie sur le Séder Olam 26 et le Radak, qui note que 'Hazal lisent certains de ces versets « sans nouveauté ».
+30. **Emor** : « la Haftara reprend ces lois pour les Cohanim de l'avenir » s'appuie sur le Séder Olam 26 et le Radak, qui note que 'Hazal lisent certains de ces versets « sans nouveauté ».
 
 Points de fond isolés :
 
-31. **Ki Tissa** : la phrase ne dit plus qui a fait le veau. Dire, avec Rachi, que c'est l'érev rav ?
+31. **Ki Tissa** : la phrase ne dit plus qui a fait le veau. Dire, avec Rachi, que c'est l'Érev Rav ?
 32. **Vayakhel** : 'Hiram est « de la tribu de Naftali » (Melakhim I 7:14) ; Divrei haYamim II 2:13 dit « des filles de Dan ». Signaler l'écart ?
 33. **Pekoudei** : garder la discussion de Roch Hachana 11a (les Patriarches nés en Tichri ou en Nissan), ou seulement l'explication du « septième mois » (Rachi sur 8:2, d'après le Targoum) ?
 34. **Chemini** : la Guemara (Sota 35a) présente le faux pas de David comme une punition (« מפני מה נענש דוד »). L'ajouter ?
-35. **Metsora** : la famine de sept ans du Séder Olam 18 est mise à côté de celle du siège de la haftara, sans dire que c'est la même. Nuancer ?
+35. **Metsora** : la famine de sept ans du Séder Olam 18 est mise à côté de celle du siège de la Haftara, sans dire que c'est la même. Nuancer ?
 36. **Terouma** : garder la nuance « גרים גרורים » de Rachi ?
 37. **Vaéra** : les 42 années de famine sont données comme l'avis de Rachi, d'après Berèchit Rabba 89:9. Le ton convient-il ?
-38. **Tazria** : « Naaman a tué A'hav » : Rachi le rapporte sans dire que c'est un midrach ; le Radak écrit « ובדרש ». Le dire ?
+38. **Tazria** : « Naaman a tué A'hav » : Rachi le rapporte sans dire que c'est un Midrach ; le Radak écrit « ובדרש ». Le dire ?
 39. **Chabbat haGadol** : Ta'anit 9a (« éprouvez-Moi », permis pour la dîme) est rapportée sans en tirer de règle.
 40. **Ye'hezkel 20** (Kedochim chez les Edot) : dire ce que lisent Ashkenaz et Sfard pour Kedochim ?
 41. **Chekalim et Chabbat Roch 'Hodech** : dire dans le contexte que les Edot ajoutent deux versets de « מחר חדש » quand le dimanche est Roch 'Hodech (Choul'han Aroukh 425:2 ; le Rema rapporte qu'on ne le fait pas) ?
@@ -164,5 +164,5 @@ Graphie des noms :
 ## Réglé par le rédacteur, pour information
 
 - **Anglais** : « Yirmiyahu » (forme des 7 premiers contextes), « Elisha », « Micha » ; **français** : « Chlomo ».
-- **Rites** : « Edot hamizra'h » d'un côté, « Ashkenaz et Sfard » de l'autre.
+- **Rites** : « Edot haMizra'h » d'un côté, « Ashkenaz et Sfard » de l'autre.
 - **Haazinou** : son contexte ne s'affiche que l'année où Haazinou n'est pas Chabbat Chouva ; sinon c'est celui de Chabbat Chouva. Vérifié dans l'application.
