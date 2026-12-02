@@ -23,7 +23,8 @@
 // Les règles (cahier § 6) : sources 'harédi uniquement — 'Hazal, commentateurs classiques, auteurs 'harédim
 // d'aujourd'hui reformulés, jamais recopiés ; ni travaux universitaires, ni critique biblique, ni Wikipédia, ni
 // encyclopédies générales, ni sources chrétiennes, ni Daat Mikra ; les noms hébreux (Ovadia, Eliyahou, A'hav),
-// jamais les noms de tradition chrétienne ; un point sans source acceptée est laissé de côté.
+// jamais les noms de tradition chrétienne ; un point sans source acceptée est laissé de côté. Les mots hébreux prennent une
+// majuscule (Haftara, Paracha, Cohen, Mitsva… : tools/mots_hebreux.json, décision du 02/12/2026).
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -93,6 +94,14 @@ export const nomsInterdits = (texte, langue) => [
   ...SANS_HET[langue].filter((n) => motifSansHet(n).test(texte)),
 ];
 
+// --- Les mots hébreux prennent une majuscule (décision du propriétaire, 02/12/2026) : tools/mots_hebreux.json ---------
+
+const MOTS = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'mots_hebreux.json'), 'utf8'));
+const motifMinuscule = (cle) => new RegExp(`(?<![\\p{L}])${cle.split('').map((ch) => (ch === "'" || ch === '’' ? "['’]" : ch === ' ' ? '\\s+' : litteral(ch))).join('')}(?![\\p{L}])`, 'u');
+const MINUSCULES = Object.fromEntries(['fr', 'en'].map((lg) => [lg, Object.entries(MOTS[lg]).map(([cle, forme]) => [forme, motifMinuscule(cle)])]));
+/** Les mots hébreux écrits sans majuscule dans un texte français ou anglais : [forme attendue…]. */
+export const sansMajuscule = (texte, langue) => MINUSCULES[langue].filter(([, rx]) => rx.test(texte.replace(/https?:\/\/\S+/g, ' '))).map(([forme]) => forme);
+
 const EXCLUS = /wikipedia\.org|wikimedia\.org|britannica|jewishencyclopedia|thetorah\.com|biblehub|biblegateway|daat\.ac\.il|academia\.edu|jstor\.org|\.edu\//i;
 
 // --- Les haftarot que l'application affiche ---------------------------------------------------------------------
@@ -143,7 +152,10 @@ export function controle(fichier, donnees) {
       const ou = `phrase ${k + 1}`;
       for (const langue of ['fr', 'en']) {
         if (!ph[langue]?.trim()) dit(c, `${ou} : ${langue} absent`);
-        else for (const nom of nomsInterdits(ph[langue], langue)) dit(c, `${ou} (${langue}) : nom interdit « ${nom} »`);
+        else {
+          for (const nom of nomsInterdits(ph[langue], langue)) dit(c, `${ou} (${langue}) : nom interdit « ${nom} »`);
+          for (const mot of sansMajuscule(ph[langue], langue)) dit(c, `${ou} (${langue}) : mot hébreu sans majuscule, écrire « ${mot} »`);
+        }
       }
       if (!Array.isArray(ph.sources) || !ph.sources.length) dit(c, `${ou} : sans source`);
       // Les notes (essai du point 56) : {a}, {b}… appellent la première, la deuxième source de la phrase. Une phrase qui
@@ -158,7 +170,10 @@ export function controle(fichier, donnees) {
       for (const s of ph.sources ?? []) {
         for (const langue of ['fr', 'en']) {
           if (!s.ref?.[langue]?.trim()) dit(c, `${ou} : référence ${langue} absente`);
-          else for (const nom of nomsInterdits(s.ref[langue], langue)) dit(c, `${ou} : référence ${langue}, nom interdit « ${nom} »`);
+          else {
+            for (const nom of nomsInterdits(s.ref[langue], langue)) dit(c, `${ou} : référence ${langue}, nom interdit « ${nom} »`);
+            for (const mot of sansMajuscule(s.ref[langue], langue)) dit(c, `${ou} : référence ${langue}, mot hébreu sans majuscule, écrire « ${mot} »`);
+          }
         }
         if (s.genre === 'classique') {
           if (!s.sefaria || !classiqueAcceptee(s.sefaria)) dit(c, `${ou} : source classique non acceptée « ${s.sefaria} »`);
