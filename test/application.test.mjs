@@ -169,8 +169,8 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
   // Chir haChirim, Ruth et Kohélet, lues un Chabbat ou un Yom tov : dès la veille.
   const cas = [
     ['2026-04-02', { place: 0, city: 'telaviv' }, null],
-    ['2026-04-03', { place: 0, city: 'telaviv' }, ['Chir haChirim', 'Chabbat ’hol hamoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']],
-    ['2026-04-01', {}, ['Chir haChirim', 'Chabbat ’hol hamoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']], // diaspora : jeudi et vendredi sont Yom tov
+    ['2026-04-03', { place: 0, city: 'telaviv' }, ['Chir haChirim', 'Chabbat ’Hol haMoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']],
+    ['2026-04-01', {}, ['Chir haChirim', 'Chabbat ’Hol haMoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']], // diaspora : jeudi et vendredi sont Yom tov
     ['2026-05-20', {}, null],
     ['2026-05-21', {}, ['Meguilat Ruth', 'Chavouot, 2e jour · samedi 23 mai', 'V2-Lecteur.dc.html?par=2026-05-23&alya=8']],
     ['2026-05-21', { place: 0, city: 'telaviv' }, ['Meguilat Ruth', 'Chavouot · vendredi 22 mai', 'V2-Lecteur.dc.html?par=2026-05-22&alya=8']],

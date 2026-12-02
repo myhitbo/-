@@ -76,7 +76,7 @@ NOTE_ALEP = (
     "(אדני יהוה / יהוה אלהים), Melakhim II 12:22 (יוזבד / יוזכר), Yechayahou 27:2 (חמד / חמר) et 44:25 (ישכל / יסכל), "
     "variantes connues de Leningrad face à Alep : le texte reste celui de Leningrad. Meguilot (02/12) : Ruth 2:6 "
     "(משדה / משדי), 4:5 (le qere קניתה / קנית) et Esther 2:6 (נבוכדנאצר / נבוכדנצר), trois graphies qui se lisent de "
-    "même ; Kohélet, Eikha et Esther manquent au Codex d'Alep, que l'édition complète d'après d'autres manuscrits."
+    "même ; Kohélet, Eikha, Esther et la fin de Chir haChirim manquent au Codex d'Alep, que l'édition complète d'après d'autres manuscrits."
 )
 
 NOTE_SFARD = (
@@ -365,9 +365,9 @@ TITRES = {
     "Shabbat Machar Chodesh": T("שבת מחר חודש", "Chabbat Ma’har ’Hodech", "Shabbat Machar Chodesh"),
     "Pesach I": T("פסח, יום ראשון", "Pessa’h, 1er jour", "Pesach, day 1"),
     "Pesach II": T("פסח, יום שני", "Pessa’h, 2e jour", "Pesach, day 2"),
-    "Pesach II (CH''M)": T("חול המועד פסח", "’Hol hamoèd Pessa’h", "Chol HaMoed Pesach"),
-    "Pesach Chol ha-Moed": T("חול המועד פסח", "’Hol hamoèd Pessa’h", "Chol HaMoed Pesach"),
-    "Pesach Shabbat Chol ha-Moed": T("שבת חול המועד פסח", "Chabbat ’hol hamoèd Pessa’h", "Shabbat Chol HaMoed Pesach"),
+    "Pesach II (CH''M)": T("חול המועד פסח", "’Hol haMoèd Pessa’h", "Chol HaMoed Pesach"),
+    "Pesach Chol ha-Moed": T("חול המועד פסח", "’Hol haMoèd Pessa’h", "Chol HaMoed Pesach"),
+    "Pesach Shabbat Chol ha-Moed": T("שבת חול המועד פסח", "Chabbat ’Hol haMoèd Pessa’h", "Shabbat Chol HaMoed Pesach"),
     "Pesach VII": T("שביעי של פסח", "Septième jour de Pessa’h", "Pesach, day 7"),
     "Pesach VIII": T("אחרון של פסח", "Dernier jour de Pessa’h", "Pesach, day 8"),
     "Shavuot": T("שבועות", "Chavouot", "Shavuot"),
@@ -383,8 +383,8 @@ TITRES = {
     "Yom Kippur": T("יום הכיפורים", "Yom Kippour", "Yom Kippur"),
     "Sukkot I": T("סוכות, יום ראשון", "Souccot, 1er jour", "Sukkot, day 1"),
     "Sukkot II": T("סוכות, יום שני", "Souccot, 2e jour", "Sukkot, day 2"),
-    "Sukkot Chol ha-Moed": T("חול המועד סוכות", "’Hol hamoèd Souccot", "Chol HaMoed Sukkot"),
-    "Sukkot Shabbat Chol ha-Moed": T("שבת חול המועד סוכות", "Chabbat ’hol hamoèd Souccot", "Shabbat Chol HaMoed Sukkot"),
+    "Sukkot Chol ha-Moed": T("חול המועד סוכות", "’Hol haMoèd Souccot", "Chol HaMoed Sukkot"),
+    "Sukkot Shabbat Chol ha-Moed": T("שבת חול המועד סוכות", "Chabbat ’Hol haMoèd Souccot", "Shabbat Chol HaMoed Sukkot"),
     "Hoshana Raba": T("הושענא רבה", "Hochaana Rabba", "Hoshana Raba"),
     "Shmini Atzeret": T("שמיני עצרת", "Chemini Atsérèt", "Shmini Atzeret"),
     "Simchat Torah": T("שמחת תורה", "Sim’hat Torah", "Simchat Torah"),
@@ -554,7 +554,7 @@ def construit(aliyot, fetes, numverses):
     for c in ("Sukkot I", "Sukkot I (on Shabbat)"):
         fete(c, TITRES["Sukkot I"])
     fete("Sukkot II", TITRES["Sukkot II"])
-    # 'Hol hamoèd en diaspora (le doute du jour, ספיקא דיומא). Ashkenaz (et Sfard) : les deux premiers
+    # 'Hol haMoèd en diaspora (le doute du jour, ספיקא דיומא). Ashkenaz (et Sfard) : les deux premiers
     # les deux jours du doute, le troisième le lendemain, le quatrième les deux jours (Rema O.H. 663:1,
     # « וכן אנו נוהגין » ; hebcal). Edot : le cohen le premier jour du doute, le lévi le second, le troisième
     # « חוזר וקורא » le second, le quatrième les deux (Choul'han Aroukh O.H. 663:1 ; Michna Beroura 663:2).
@@ -575,7 +575,7 @@ def construit(aliyot, fetes, numverses):
     k = korban_souccot(7)
     lectures["Sukkot Final Day (Hoshana Raba) (Israel)"] = {
         "titre": TITRES["Hoshana Raba"], "alyot": [[str(i), *k] for i in range(1, 5)]}
-    # Chabbat 'hol hamoèd : le maftir, diaspora les deux jours du doute, Israël le jour seul (Kitsour
+    # Chabbat 'Hol haMoèd : le maftir, diaspora les deux jours du doute, Israël le jour seul (Kitsour
     # Yalkout Yossef 662:4, « ומפטיר קורא בקרבנות היום, ובחו״ל של ספיקא דיומא »).
     src = fetes["Sukkot Shabbat Chol ha-Moed"]
     e = {"titre": TITRES["Sukkot Shabbat Chol ha-Moed"],
@@ -912,7 +912,7 @@ def main(cache):
                 "edot": "Choul'han Aroukh et Kitsour Yalkout Yossef : haftarot séfarades d'hebcal (« seph ») et les écarts "
                         "écrits dans l'outil, chacun avec sa source (alyot_edot, haftara_edot).",
                 "sefard": NOTE_SFARD,
-                "ashkenaz": "hebcal, sauf Israël à 'Hol hamoèd Souccot (les quatre montées lisent le sacrifice du jour) et "
+                "ashkenaz": "hebcal, sauf Israël à 'Hol haMoèd Souccot (les quatre montées lisent le sacrifice du jour) et "
                             "Pessa'h commençant un jeudi en Israël (קדש, בכספא, במדברא du dimanche au mardi).",
             },
             "forme": "parachiot : clés de l'énumération Parsha de KosherJava ; alyot/semaine : [montée, livre, début, fin] ; "

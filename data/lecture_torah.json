@@ -14,7 +14,7 @@
   "coutumes": {
    "edot": "Choul'han Aroukh et Kitsour Yalkout Yossef : haftarot séfarades d'hebcal (« seph ») et les écarts écrits dans l'outil, chacun avec sa source (alyot_edot, haftara_edot).",
    "sefard": "Noussa'h Sfard : les lectures et les haftarot d'Ashkenaz. Le noussa'h Sfard (Siddour Sefard, Metsoudah et Torat Emet, celui de l'application) est le siddour des communautés 'hassidiques, ashkénazes de coutume : il change le texte des prières, pas l'usage de la lecture (Encyclopédie Daat, « נוסח ספרד בתפילה » : « נוסח הוצאת ספר תורה והכנסת ספר תורה כמו בנוסח אשכנז » ; hebcal ne distingue, parmi les 'hassidim, que Habad, noussa'h Ari, pour quelques haftarot ; Miqra al pi ha-Massora, « ויבינו במקרא/הפטרות », Wikisource, nomme de même Habad seul). Les variantes Habad forment un quatrième rite, « habad » (décision du propriétaire, 02/12/2026) : les lectures et les haftarot d'Ashkenaz, sauf les trois haftarot qu'hebcal donne en propre à Habad (Tsav, Behar, Chabbat ha'Hodech).",
-   "ashkenaz": "hebcal, sauf Israël à 'Hol hamoèd Souccot (les quatre montées lisent le sacrifice du jour) et Pessa'h commençant un jeudi en Israël (קדש, בכספא, במדברא du dimanche au mardi)."
+   "ashkenaz": "hebcal, sauf Israël à 'Hol haMoèd Souccot (les quatre montées lisent le sacrifice du jour) et Pessa'h commençant un jeudi en Israël (קדש, בכספא, במדברא du dimanche au mardi)."
   },
   "forme": "parachiot : clés de l'énumération Parsha de KosherJava ; alyot/semaine : [montée, livre, début, fin] ; haftara : [[livre, début, fin]…] (Ashkenaz et Sfard), haftara_edot quand elle diffère, [] : pas de haftara ; alyot_edot de même. lectures : clés d'hebcal (holiday-readings.json), alias : une autre lecture dont on reprend montées et haftara. meguilot : jours (clé d'une lecture → livre, champ « megillah » d'hebcal), israel (ce qui change en Israël, null : pas de Meguila ce jour-là), passages ([[livre, début, fin]…] : la Meguila entière ; Eikha et Kohélet redisent l'avant-dernier verset, Rachi sur Eikha 5:22), titres."
  },
@@ -5890,7 +5890,7 @@
   "Pesach II (CH''M)": {
    "titre": {
     "he": "חול המועד פסח",
-    "fr": "’Hol hamoèd Pessa’h",
+    "fr": "’Hol haMoèd Pessa’h",
     "en": "Chol HaMoed Pesach"
    },
    "alyot": [
@@ -5923,7 +5923,7 @@
   "Pesach Chol ha-Moed Day 1": {
    "titre": {
     "he": "חול המועד פסח",
-    "fr": "’Hol hamoèd Pessa’h",
+    "fr": "’Hol haMoèd Pessa’h",
     "en": "Chol HaMoed Pesach"
    },
    "alyot": [
@@ -5956,7 +5956,7 @@
   "Pesach Chol ha-Moed Day 2": {
    "titre": {
     "he": "חול המועד פסח",
-    "fr": "’Hol hamoèd Pessa’h",
+    "fr": "’Hol haMoèd Pessa’h",
     "en": "Chol HaMoed Pesach"
    },
    "alyot": [
@@ -5989,7 +5989,7 @@
   "Pesach Chol ha-Moed Day 3": {
    "titre": {
     "he": "חול המועד פסח",
-    "fr": "’Hol hamoèd Pessa’h",
+    "fr": "’Hol haMoèd Pessa’h",
     "en": "Chol HaMoed Pesach"
    },
    "alyot": [
@@ -6022,7 +6022,7 @@
   "Pesach Chol ha-Moed Day 4": {
    "titre": {
     "he": "חול המועד פסח",
-    "fr": "’Hol hamoèd Pessa’h",
+    "fr": "’Hol haMoèd Pessa’h",
     "en": "Chol HaMoed Pesach"
    },
    "alyot": [
@@ -6055,7 +6055,7 @@
   "Pesach Shabbat Chol ha-Moed": {
    "titre": {
     "he": "שבת חול המועד פסח",
-    "fr": "Chabbat ’hol hamoèd Pessa’h",
+    "fr": "Chabbat ’Hol haMoèd Pessa’h",
     "en": "Shabbat Chol HaMoed Pesach"
    },
    "alyot": [
@@ -7312,7 +7312,7 @@
   "Sukkot Chol ha-Moed Day 1": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7371,7 +7371,7 @@
   "Sukkot Chol ha-Moed Day 2": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7430,7 +7430,7 @@
   "Sukkot Chol ha-Moed Day 3": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7489,7 +7489,7 @@
   "Sukkot Chol ha-Moed Day 4": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7548,7 +7548,7 @@
   "Sukkot Chol ha-Moed Day 5": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7666,7 +7666,7 @@
   "Sukkot Chol ha-Moed Day 1 (Israel)": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7699,7 +7699,7 @@
   "Sukkot Chol ha-Moed Day 2 (Israel)": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7732,7 +7732,7 @@
   "Sukkot Chol ha-Moed Day 3 (Israel)": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7765,7 +7765,7 @@
   "Sukkot Chol ha-Moed Day 4 (Israel)": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7798,7 +7798,7 @@
   "Sukkot Chol ha-Moed Day 5 (Israel)": {
    "titre": {
     "he": "חול המועד סוכות",
-    "fr": "’Hol hamoèd Souccot",
+    "fr": "’Hol haMoèd Souccot",
     "en": "Chol HaMoed Sukkot"
    },
    "alyot": [
@@ -7864,7 +7864,7 @@
   "Sukkot Shabbat Chol ha-Moed": {
    "titre": {
     "he": "שבת חול המועד סוכות",
-    "fr": "Chabbat ’hol hamoèd Souccot",
+    "fr": "Chabbat ’Hol haMoèd Souccot",
     "en": "Shabbat Chol HaMoed Sukkot"
    },
    "alyot": [
