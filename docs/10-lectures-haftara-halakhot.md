@@ -4,7 +4,7 @@
 
 ## Ce qui a changé dans l'application
 
-- **Texte hors connexion.** Toute la Torah, le Targoum Onkelos et les haftarot sont dans l'application (3,5 Mo). L'app ne télécharge plus la paracha sur Sefaria, ni à la compilation ni à l'ouverture.
+- **Texte hors connexion.** Toute la Torah, le Targoum Onkelos, les haftarot et les cinq Meguilot sont dans l'application (4,5 Mo). L'app ne télécharge plus la paracha sur Sefaria, ni à la compilation ni à l'ouverture.
 - **Toutes les semaines.** La paracha est calculée pour n'importe quelle date, en Israël ou en diaspora, au lieu des 5 semaines téléchargées.
 - **Jamais de lecture de Yom tov.** Un Chabbat de fête ou de 'Hol hamoed n'a pas de paracha : l'accueil montre la suivante, avec sa date.
 - **Haftara selon le rite.** Nouvelle ligne sur l'accueil ; elle se lit dans le lecteur, une fois, sans Targoum, et ne compte pas dans les 7 alyot. Un Chabbat spécial (Chekalim, Zakhor, Roch 'Hodech, 'Hanouka…) affiche son nom, son maftir et sa haftara. La feuille imprimée la contient aussi.
@@ -15,6 +15,7 @@
 - **Encadré « Contexte de la haftara »** : phrases numérotées ; sous chacune, une pastille « N sources » déplie ses citations. Tout est replié par défaut.
 - **Sources et licences** en bas des Réglages.
 - **Vézot haBérakha à Hochaana Rabba** (01/12/2026) : elle n'est la paracha d'aucun Chabbat. Du coucher du soleil du 20 Tichri à celui du 21, une carte de l'accueil la propose, et le lecteur l'ouvre avec ses 7 alyot, le targoum et la haftara de Yehochoua. Sa progression ne compte pas dans la paracha de la semaine.
+- **Les cinq Meguilot** (02/12/2026) : à sa date, une carte de l'accueil propose la Meguila ; le lecteur l'affiche entière, en hébreu avec ses te'amim, une fois. Détail [plus bas](#les-cinq-meguilot-02122026).
 - **Haftarot, décisions du propriétaire** (01/12/2026) : chez les Edot hamizra'h, les versets de « השמים כסאי » et de « מחר חדש » s'ajoutent aussi à 'Hanouka Roch 'Hodech, « השמים כסאי » à Chekalim Roch 'Hodech Adar, « מחר חדש » à ha'Hodech la veille de Roch 'Hodech ; à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי ». Le jumeau Kotlin de My Hitbodedut ne suit plus ces quatre cas : les vecteurs de parité ont changé.
 
 Corrigé au passage dans le lecteur : une alya était comptée comme lue dès le démarrage du défilement automatique, et jamais quand on lisait à la main. Elle est maintenant comptée quand on arrive au bout, dans les deux cas.
@@ -37,7 +38,7 @@ Corrigé au passage dans le lecteur : une alya était comptée comme lue dès le
 | Construction des données | `tools/lecture_torah_construction.py`, `tools/lecture_torah_targoum.py` (options `--test`) ; `tools/construit_donnees.js` écrit `web/data/` |
 | Halakhot | `tools/chnayim_mikra/construction.py` (`--verifie`), `tools/chnayim_mikra/sources.json`, écran dans `web/ecrans.js` |
 | Contexte des haftarot | `data/contexte_haftarot.json`, `tools/contexte_haftarot.mjs` |
-| Tests | `test/` : `npm install` puis `npm test` (41 tests) |
+| Tests | `test/` : `npm install` puis `npm test` (50 tests) |
 | Vecteurs de parité | `test/vecteurs_lecture_torah.json`, régénérés par `tools/vecteurs_lecture.mjs` |
 | Licences | `web/licences/BSD-2-hebcal-leyning.txt`, `web/vendor/LICENCES.txt` |
 
@@ -208,7 +209,7 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 ## Contexte des haftarot
 
 - **Socle** : `data/contexte_haftarot.json`, le contrôle `tools/contexte_haftarot.mjs` (`--sources` relit chaque citation sur Sefaria ; `--fichier` contrôle un lot en cours de rédaction), l'encadré « Contexte de la haftara » replié sous la haftara de l'accueil.
-- **État au 02/12/2026 : complet.** 64 contextes, 384 phrases, 1 116 sources. Les 106 haftarot que l'application peut afficher (origine et premier passage, tous rites confondus) ont chacune le leur.
+- **État au 02/12/2026 : complet.** 64 contextes, 384 phrases, 1 116 sources. Les 110 haftarot que l'application peut afficher (origine et premier passage, tous rites confondus) ont chacune le leur.
 - **Méthode** (décision du propriétaire, 26/11/2026) : les 7 premiers contextes ont été écrits ici ; les 57 autres par plusieurs agents, en 10 lots de 5 à 7 contextes. Un rédacteur écrit le lot d'après les sources classiques lues sur Sefaria ; un relecteur indépendant relit chaque source en entier, corrige le lot et rend un rapport. Chaque lot est ensuite fusionné, les noms et les rites sont mis sous une seule graphie, et toutes les citations sont relues sur Sefaria par l'outil.
 - **Relecture indépendante.** Aucun rav n'a relu ces textes.
 
@@ -223,6 +224,27 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 - **Dernier contrôle** : `node tools/contexte_haftarot.mjs --strict --sources` : 1 116 citations relues sur Sefaria, toutes trouvées ; aucune haftara affichée sans contexte. L'encadré a été ouvert dans Chromium à treize dates, pour les trois rites, en français, en anglais et en hébreu.
 - **Éditions** : 767 citations viennent d'éditions du domaine public et 158 d'éditions CC0. 104 viennent d'éditions sous CC BY-NC (Talmud William Davidson, Rambam, Kitsour et Midrach Rabba de Torat Emet, Mekhilta Beeri) : usage non commercial, comme pour les halakhot. Pour 65 citations (Radak, et un passage du Malbim), Sefaria ne déclare pas de licence : elles restent courtes.
 - **Ce qui reste ouvert** : les questions des relecteurs et les usages à confirmer sont dans le [document 11](11-points-a-trancher.md). Les phrases des 57 contextes rédigés par les agents sont plus longues que celles des 7 premiers (57 mots en médiane contre 36).
+
+## Les cinq Meguilot (02/12/2026)
+
+Décisions du propriétaire ([document 11](11-points-a-trancher.md), lignes 14c à 14f) : pas d'écran à part, une carte sur l'accueil à la date ; le calendrier d'hebcal pour tous les rites ; l'hébreu seul avec les te'amim, une fois, comme la haftara ; Chir haChirim, Ruth et Kohélet dès la veille.
+
+| Meguila | Jour de lecture | La carte s'affiche |
+|---|---|---|
+| Esther (167 versets) | Pourim, le 14 Adar. Jérusalem : le 15, et le vendredi 14 quand le 15 est un Chabbat (Choul'han Aroukh O.H. 688:6) | Du coucher du soleil la veille au coucher du soleil du jour |
+| Eikha (154 versets) | Le 9 Av, ou le 10 quand le jeûne est repoussé | De même |
+| Chir haChirim (117 versets) | Chabbat de 'Hol hamoed Pessa'h ; sinon le dernier jour, un Chabbat. En Israël, le premier jour quand Pessa'h commence un Chabbat | Dès la veille |
+| Ruth (85 versets) | Chavouot ; en diaspora le second jour | Dès la veille |
+| Kohélet (222 versets) | Chabbat de 'Hol hamoed Souccot ; sinon Chemini Atsérèt, un Chabbat. En Israël, le premier jour quand Souccot commence un Chabbat | Dès la veille |
+
+- **Les jours** viennent du champ « megillah » des données d'hebcal ; les deux cas propres à Israël sont dans son code, repris dans l'outil (`MEGUILOT_ISRAEL`). Le test compare le moteur à hebcal chaque jour de septembre 2025 à décembre 2031, en Israël et en diaspora : aucun écart. Jérusalem est ajoutée ici : hebcal donne Esther aux deux jours, sans distinguer la ville.
+- **Dès la veille, précisé.** Quand la veille est elle-même un Chabbat ou un Yom tov, la carte s'affiche dès le dernier jour de semaine d'avant. Exemple : Ruth lue le samedi 23/05/2026 en diaspora (second jour de Chavouot) est proposée dès le jeudi 21. Ce n'est pas une décision du propriétaire : c'est ce que j'ai retenu pour que « la veille » serve à quelque chose ces années-là.
+- **Le texte** : la même édition que la Torah et les haftarot (« Tanach with Ta'amei Hamikra », domaine public), traitée de même (le qere est retenu). Confronté lettre à lettre à la seconde édition : trois graphies diffèrent et se lisent de même (Ruth 2:6, Ruth 4:5, Esther 2:6) ; le texte reste celui de la première édition.
+- **Le verset redit.** À la fin d'Eikha et de Kohélet, l'avant-dernier verset est redit après le dernier (Rachi sur Eikha 5:22 : « מפני שמסיים בדברי תוכחה הוצרך לכפול מקרא שלפניו פעם אחרת, וכן ישעיה ותרי עשר וקהלת »). L'édition le note elle-même ; l'application l'affiche, comme elle redit Yechayahou 66:23 dans la haftara de Chabbat Roch 'Hodech. Ajouté sans question au propriétaire.
+- **La phrase de la carte.** Esther : « Elle se lit le soir et le matin de Pourim, dans un rouleau : ce texte sert à la préparer ou à la suivre » (Choul'han Aroukh O.H. 687:1 pour le soir et le jour). Chir haChirim, Ruth, Kohélet : « Coutume rapportée par le Rema (O.H. 490:9) ; l'usage varie selon les communautés ». Ces phrases sont de moi, à relire par le propriétaire.
+- **Lue** : la Meguila lue est notée à part (`sm.meg`), ni dans les 7 alyot ni dans le carnet.
+- **Limites** : pas de Targoum ni de traduction ; pas de bénédictions ; la feuille imprimée ne contient pas la Meguila ; le jumeau Kotlin de My Hitbodedut ne connaît pas les Meguilot (les vecteurs de parité n'ont pas changé).
+- **Contrôle dans Chromium** : la carte à dix dates (Paris, Tel Aviv, Jérusalem), le lecteur pour Esther et Eikha, le retour à l'accueil avec « lue ».
 
 ## Prochaines étapes (cahier, section 8)
 

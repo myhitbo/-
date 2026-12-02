@@ -6,13 +6,13 @@ Application (et bot) pour encourager à faire **Shnayim Mikra ve'Ehad Targoum** 
 
 ## Statut
 
-Version de test : une application web (`web/`) embarquée dans un APK Android. Depuis le 26/11/2026, elle contient hors connexion toute la Torah, le Targoum Onkelos, les haftarot selon le rite avec leur contexte, et un recueil de 83 halakhot ([détail](docs/10-lectures-haftara-halakhot.md)).
+Version de test : une application web (`web/`) embarquée dans un APK Android. Depuis le 26/11/2026, elle contient hors connexion toute la Torah, le Targoum Onkelos, les haftarot selon le rite avec leur contexte, un recueil de 83 halakhot et, depuis le 02/12/2026, les cinq Meguilot ([détail](docs/10-lectures-haftara-halakhot.md)).
 
 ## Lancer et tester
 
 ```sh
 npm install                      # dépendances de test (hebcal)
-npm test                         # 41 tests, sans réseau
+npm test                         # 50 tests, sans réseau
 node tools/construit_donnees.js  # écrit web/data/ ; puis ouvrir web/index.html
 ```
 
@@ -34,7 +34,7 @@ L'APK de test est compilé par GitHub Actions à chaque fusion dans `main` et pu
 | 8 | [Valeur pratique](docs/08-valeur-pratique.md) | Dans l'app |
 | 9 | [Cahier de reprise (venu de My Hitbodedut)](docs/09-cahier-de-reprise.md) | Référence |
 | 10 | [Lectures, haftara et halakhot repris ici](docs/10-lectures-haftara-halakhot.md) | Dans l'app |
-| 11 | [Points à trancher](docs/11-points-a-trancher.md) | À décider |
+| 11 | [Points à trancher](docs/11-points-a-trancher.md) | Tranchés (01 et 02/12/2026) |
 
 Les maquettes visuelles (canevas de design) sont tenues à part, hors de ce dépôt.
 
@@ -49,13 +49,15 @@ Reprises de la section 8 du [cahier de reprise](docs/09-cahier-de-reprise.md).
 - [x] Licence du Kitsour Yalkout Yossef : CC BY-NC-SA 2.5, sans autorisation à demander ; le propriétaire a indiqué qu'elle avait déjà été vérifiée dans My Hitbodedut. Elle demande de rester non commercial.
 - [ ] « Halakha Beroura » du Rav David Yossef : le siman 285 est au volume 17, qui ne se lit pas en ligne et que le propriétaire n'a pas. Rien n'en est cité ; ses cours hebdomadaires sont repris à la place. À ajouter si le volume devient disponible.
 - [x] Halacha Yomit, que le propriétaire n'avait pas nommé : il a décidé de le garder (12 halakhot le citent).
-- [x] Rédiger le contexte des haftarot (cahier, section 6), puis le faire vérifier : 64 contextes, un pour chacune des 105 haftarot affichées ; chacun relu par un relecteur automatique indépendant, 1 094 citations relues sur Sefaria. Aucun rav ne les a relus.
-- [ ] Trancher les 56 points ouverts : usages à confirmer, points des halakhot, questions des relecteurs des contextes ([liste](docs/11-points-a-trancher.md)).
-- [ ] Trancher, avec un rav, les usages séfarades laissés de côté faute de source dans le Kitsour Yalkout Yossef. Ils changent la haftara affichée ici :
+- [x] Rédiger le contexte des haftarot (cahier, section 6), puis le faire vérifier : 64 contextes, qui couvrent les 110 haftarot affichées ; chacun relu par un relecteur automatique indépendant, 1 116 citations relues sur Sefaria. Aucun rav ne les a relus.
+- [x] Trancher les 56 points ouverts : le propriétaire les a tranchés un par un les 01 et 02/12/2026 ; chaque décision et son état sont dans la [liste](docs/11-points-a-trancher.md).
+- [x] Usages séfarades laissés de côté faute de source dans le Kitsour Yalkout Yossef : le propriétaire a décidé de les suivre (01/12/2026), le moteur les applique. Aucun rav ne les a confirmés :
   - « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech ;
   - Chekalim à Roch 'Hodech Adar ;
   - ha'Hodech la veille d'un Roch 'Hodech dimanche.
-- [ ] Dire si l'on veut les variantes 'Habad et les Meguilot.
-- [ ] Proposer Vézot haBérakha en Chnayim mikra à Hochaana Rabba (halakhot 68, 74 et 75) : aucune semaine ne la montre aujourd'hui.
+- [x] Rite 'Habad : un quatrième rite, les lectures d'Ashkenaz sauf trois haftarot (02/12/2026).
+- [x] Les cinq Meguilot : une carte sur l'accueil à leur date, le texte entier en hébreu, lu une fois (02/12/2026, [détail](docs/10-lectures-haftara-halakhot.md#les-cinq-meguilot-02122026)).
+- [ ] Essayer, sur quelques contextes de haftarot, les sources en notes au lieu de les nommer dans la phrase (point 56), et montrer le résultat au propriétaire.
+- [x] Vézot haBérakha en Chnayim mikra à Hochaana Rabba (halakhot 68, 74 et 75) : une carte de l'accueil la propose ce jour-là (01/12/2026).
 
 Trois questions du cahier ne concernent que la lecture du jour, restée dans My Hitbodedut : Mikha 7:18-20 au 9 Av à Min'ha, l'usage nord-africain de 'Hol hamoed en diaspora, la lecture du soir de Sim'hat Torah.
