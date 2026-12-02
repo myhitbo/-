@@ -747,8 +747,8 @@
    ],
    "phrases": [
     {
-     "fr": "La haftara de Vayéra est prise au livre de Melakhim II, au chapitre 4, et les rites ne la terminent pas au même endroit : les Edot hamizra'h s'arrêtent au verset 23, quand la femme de Chounem, qui veut aller trouver le prophète, répond seulement « Paix » à son mari ; Ashkenaz et Sfard lisent jusqu'au verset 37, « elle prit son fils et sortit », là où la fait finir l'Aboudarham.",
-     "en": "The haftara of Vayera is taken from the book of Melachim II, chapter 4, and the rites do not end it at the same place: Edot HaMizrach stop at verse 23, when the woman of Shunem, who wishes to go to the prophet, answers her husband only \"Peace\"; Ashkenaz and Sfard read to verse 37, \"she took up her son and went out\", where Abudarham ends it.",
+     "fr": "La haftara de Vayéra est prise au livre de Melakhim II, au chapitre 4, et les rites ne la terminent pas au même endroit : les Edot hamizra'h s'arrêtent au verset 23, quand la femme de Chounem, qui veut aller trouver le prophète, répond seulement « Paix » à son mari{a} ; Ashkenaz et Sfard lisent jusqu'au verset 37, « elle prit son fils et sortit »{b}{c}.",
+     "en": "The haftara of Vayera is taken from the book of Melachim II, chapter 4, and the rites do not end it at the same place: Edot HaMizrach stop at verse 23, when the woman of Shunem, who wishes to go to the prophet, answers her husband only \"Peace\"{a}; Ashkenaz and Sfard read to verse 37, \"she took up her son and went out\"{b}{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -786,8 +786,8 @@
      ]
     },
     {
-     "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves ; c'était la femme d'Ovadia, enseignent 'Hazal, et le créancier, rapporte Rachi d'après le Midrach Tan'houma, était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père ; le Midrach Chemot Rabba le dit aussi : Ovadia empruntait à intérêt à Yehoram fils d'A'hav de quoi suffire aux prophètes.",
-     "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves; she was the wife of Ovadia, Chazal teach, and the creditor, Rashi reports from Midrash Tanchuma, was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days; Midrash Shemot Rabbah says so too: Ovadia borrowed at interest from Yehoram son of Achav what he needed to provide for the prophets.",
+     "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves{a}. C'était la femme d'Ovadia{b}{c} ; le créancier était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père{d}{e}.",
+     "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves{a}. She was the wife of Ovadia{b}{c}; the creditor was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days{d}{e}.",
      "sources": [
       {
        "genre": "classique",
@@ -814,6 +814,17 @@
       {
        "genre": "classique",
        "ref": {
+        "fr": "Metsoudat David sur Melakhim II 4:1",
+        "en": "Metzudat David on Melachim II 4:1"
+       },
+       "sefaria": "Metzudat David on II Kings 4:1",
+       "citation": "אמרו רבותינו ז״ל (זוהר חדש רות פב ב) שהיתה אשת עובדיה",
+       "version": "On Your Way",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
         "fr": "Rachi sur Melakhim II 4:1",
         "en": "Rashi on Melachim II 4:1"
        },
@@ -832,23 +843,12 @@
        "citation": "הָיָה לֹוֶה בְּנֶשֶׁךְ מִן יְהוֹרָם בֶּן אַחְאָב, מַה שֶּׁהָיָה מַסְפִּיק לַנְּבִיאִים",
        "version": "Midrash Rabbah -- TE",
        "licence": "CC-BY-NC"
-      },
-      {
-       "genre": "classique",
-       "ref": {
-        "fr": "Metsoudat David sur Melakhim II 4:1",
-        "en": "Metzudat David on Melachim II 4:1"
-       },
-       "sefaria": "Metzudat David on II Kings 4:1",
-       "citation": "אמרו רבותינו ז״ל (זוהר חדש רות פב ב) שהיתה אשת עובדיה",
-       "version": "On Your Way",
-       "licence": "Public Domain"
       }
      ]
     },
     {
-     "fr": "Elle n'a plus dans la maison qu'une fiole d'huile : sur la parole d'Elicha, elle emprunte des récipients vides, et l'huile coule jusqu'à ce qu'il n'y ait plus de récipient ; elle vend l'huile, paie sa dette et vit du reste avec ses fils.",
-     "en": "She has nothing left in the house but a jug of oil: at Elisha's word, she borrows empty vessels, and the oil flows until there is no vessel left; she sells the oil, pays her debt and lives on the rest with her sons.",
+     "fr": "Elle n'a plus dans la maison qu'une fiole d'huile : sur la parole d'Elicha, elle emprunte des récipients vides, et l'huile coule jusqu'à ce qu'il n'y ait plus de récipient ; elle vend l'huile, paie sa dette et vit du reste avec ses fils{a}.",
+     "en": "She has nothing left in the house but a jug of oil: at Elisha's word, she borrows empty vessels, and the oil flows until there is no vessel left; she sells the oil, pays her debt and lives on the rest with her sons{a}.",
      "sources": [
       {
        "genre": "classique",
@@ -864,8 +864,8 @@
      ]
     },
     {
-     "fr": "À Chounem, une femme importante reçoit Elicha à sa table et dit à son mari : « C'est un saint homme de Dieu » ; ils lui préparent une petite chambre haute. D'où le savait-elle ? Rav et Chemouel en donnent chacun une raison ; selon l'un, elle n'avait jamais vu une mouche passer sur la table d'Elicha ; et la Guemara en apprend que la femme reconnaît les invités mieux que l'homme.",
-     "en": "In Shunem, a prominent woman receives Elisha at her table and tells her husband: \"He is a holy man of God\"; they prepare a small upper room for him. How did she know? Rav and Shmuel each give a reason; according to one, she never saw a fly pass over his table; and the Gemara learns from this that a woman recognizes guests better than a man.",
+     "fr": "À Chounem, une femme importante reçoit Elicha à sa table et dit à son mari : « C'est un saint homme de Dieu » ; ils lui préparent une petite chambre haute{a}. D'où le savait-elle ? Deux raisons en sont données ; selon l'une, elle n'avait jamais vu une mouche passer sur la table d'Elicha{b}. On en apprend que la femme reconnaît les invités mieux que l'homme{c}.",
+     "en": "In Shunem, a prominent woman receives Elisha at her table and tells her husband: \"He is a holy man of God\"; they prepare a small upper room for him{a}. How did she know? Two reasons are given; according to one, she never saw a fly pass over his table{b}. From this it is learned that a woman recognizes guests better than a man{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -903,8 +903,8 @@
      ]
     },
     {
-     "fr": "Elle n'a pas de fils et son mari est âgé ; Elicha lui annonce : « À ce moment, au temps où l'on revit, tu embrasseras un fils », et elle demande qu'il ne la déçoive pas : qu'il ne lui donne, explique Rachi, qu'un fils qui vive. L'enfant grandit, puis meurt un jour sur les genoux de sa mère ; dans la suite que lisent Ashkenaz et Sfard, Elicha ferme la porte, prie et s'étend sur l'enfant, qui ouvre les yeux.",
-     "en": "She has no son and her husband is old; Elisha announces to her: \"At this season, when the time comes round, you will embrace a son\", and she asks him not to disappoint her: that he give her, Rashi explains, only a son who will live. The child grows up, then one day dies on his mother's knees; in the continuation read by Ashkenaz and Sfard, Elisha shuts the door, prays and stretches himself over the child, who opens his eyes.",
+     "fr": "Elle n'a pas de fils et son mari est âgé ; Elicha lui annonce : « À ce moment, au temps où l'on revit, tu embrasseras un fils », et elle demande qu'il ne la déçoive pas{a} : qu'il ne lui donne qu'un fils qui vive{b}. L'enfant grandit, puis meurt un jour sur les genoux de sa mère{c} ; dans la suite que lisent Ashkenaz et Sfard, Elicha ferme la porte, prie et s'étend sur l'enfant, qui ouvre les yeux{d}.",
+     "en": "She has no son and her husband is old; Elisha announces to her: \"At this season, when the time comes round, you will embrace a son\", and she asks him not to disappoint her{a}: that he give her only a son who will live{b}. The child grows up, then one day dies on his mother's knees{c}; in the continuation read by Ashkenaz and Sfard, Elisha shuts the door, prays and stretches himself over the child, who opens his eyes{d}.",
      "sources": [
       {
        "genre": "classique",
@@ -953,8 +953,8 @@
      ]
     },
     {
-     "fr": "Dans la paracha, il est annoncé à Avraham que Sarah aura un fils : « Au temps fixé Je reviendrai vers toi, au temps où l'on revit, et Sarah aura un fils » ; Elicha reprend les mots « au temps où l'on revit », et le Malbim note la différence : à Avraham il a été dit « et Sarah aura un fils », Elicha dit « tu embrasseras un fils », ce qui ne promettait pas que l'enfant vivrait longtemps ; la règle (Rambam) est de lire dans les Prophètes un passage proche de la lecture de la Torah.",
-     "en": "In the parasha, it is announced to Avraham that Sarah will have a son: \"At the appointed time I will return to you, when the time comes round, and Sarah will have a son\"; Elisha takes up the words \"when the time comes round\", and Malbim notes the difference: to Avraham it was said \"and Sarah will have a son\", Elisha says \"you will embrace a son\", which did not promise that the child would live long; the rule (Rambam) is to read from the Prophets a passage similar to the Torah reading.",
+     "fr": "Dans la paracha, il est annoncé à Avraham que Sarah aura un fils : « Au temps fixé Je reviendrai vers toi, au temps où l'on revit, et Sarah aura un fils »{a} ; Elicha reprend les mots « au temps où l'on revit »{b}. Une différence : à Avraham il a été dit « et Sarah aura un fils », Elicha dit « tu embrasseras un fils », ce qui ne promettait pas que l'enfant vivrait longtemps{c}. La règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{d}.",
+     "en": "In the parasha, it is announced to Avraham that Sarah will have a son: \"At the appointed time I will return to you, when the time comes round, and Sarah will have a son\"{a}; Elisha takes up the words \"when the time comes round\"{b}. One difference: to Avraham it was said \"and Sarah will have a son\", Elisha says \"you will embrace a son\", which did not promise that the child would live long{c}. The rule is to read from the Prophets a passage similar to the Torah reading{d}.",
      "sources": [
       {
        "genre": "classique",
@@ -1918,8 +1918,8 @@
    ],
    "phrases": [
     {
-     "fr": "La haftara, que l'Aboudarham donne pour Vayéchev, est prise dans Amos : « Pour trois crimes d'Israël, et pour le quatrième, Je ne le révoquerai pas : parce qu'ils ont vendu le juste pour de l'argent, et le pauvre pour des sandales. » Rachi l'explique des juges, qui vendaient pour un pot-de-vin celui qui avait raison en justice.",
-     "en": "The haftara, which Abudarham gives for Vayeshev, is taken from Amos: \"For three transgressions of Israel, and for the fourth, I will not revoke it: because they sold the righteous for silver, and the poor for a pair of shoes.\" Rashi explains it of the judges, who sold for a bribe the one who was in the right.",
+     "fr": "La haftara de Vayéchev{a} est prise dans Amos : « Pour trois crimes d'Israël, et pour le quatrième, Je ne le révoquerai pas : parce qu'ils ont vendu le juste pour de l'argent, et le pauvre pour des sandales. »{b} Ce sont les juges, qui vendaient pour un pot-de-vin celui qui avait raison en justice{c}.",
+     "en": "The haftara of Vayeshev{a} is taken from Amos: \"For three transgressions of Israel, and for the fourth, I will not revoke it: because they sold the righteous for silver, and the poor for a pair of shoes.\"{b} These are the judges, who sold for a bribe the one who was in the right{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -1957,8 +1957,8 @@
      ]
     },
     {
-     "fr": "Le Radak explique : leurs trois fautes graves, l'idolâtrie, les unions interdites et le meurtre, n'avaient pas scellé le décret de détruire leur pays et de les exiler par le roi d'Achour ; c'est la violence, la quatrième, qui l'a scellé, d'autant plus qu'elle venait des juges.",
-     "en": "Radak explains: their three grave sins, idolatry, forbidden relations and bloodshed, had not sealed the decree to destroy their land and exile them through the king of Ashur; it was violence, the fourth, that sealed it, all the more so as it came from the judges.",
+     "fr": "Leurs trois fautes graves, l'idolâtrie, les unions interdites et le meurtre, n'avaient pas scellé le décret de détruire leur pays et de les exiler par le roi d'Achour ; c'est la violence, la quatrième, qui l'a scellé{a}, d'autant plus qu'elle venait des juges{b}.",
+     "en": "Their three grave sins, idolatry, forbidden relations and bloodshed, had not sealed the decree to destroy their land and exile them through the king of Ashur; it was violence, the fourth, that sealed it{a}, all the more so as it came from the judges{b}.",
      "sources": [
       {
        "genre": "classique",
@@ -1985,8 +1985,8 @@
      ]
     },
     {
-     "fr": "Les Pirké deRabbi Eliezer lisent ce verset sur la vente de Yossef : ses frères l'ont vendu aux Yichmaélim pour vingt pièces d'argent, et chacun en a pris deux pour s'acheter des sandales ; la paracha Vayéchev raconte cette vente, « aux Yichmaélim, pour vingt pièces d'argent ».",
-     "en": "Pirkei DeRabbi Eliezer reads this verse as speaking of the sale of Yosef: his brothers sold him to the Yishmaelim for twenty pieces of silver, and each of them took two to buy shoes; parashat Vayeshev tells of this sale, \"to the Yishmaelim, for twenty pieces of silver\".",
+     "fr": "Ce verset est aussi lu de la vente de Yossef : ses frères l'ont vendu aux Yichmaélim pour vingt pièces d'argent, et chacun en a pris deux pour s'acheter des sandales{a} ; la paracha Vayéchev raconte cette vente, « aux Yichmaélim, pour vingt pièces d'argent »{b}.",
+     "en": "This verse is also read of the sale of Yosef: his brothers sold him to the Yishmaelim for twenty pieces of silver, and each of them took two to buy shoes{a}; parashat Vayeshev tells of this sale, \"to the Yishmaelim, for twenty pieces of silver\"{b}.",
      "sources": [
       {
        "genre": "classique",
@@ -2013,8 +2013,8 @@
      ]
     },
     {
-     "fr": "Hachem rappelle Ses bienfaits : Il a détruit l'Emori devant eux, les a fait monter d'Égypte et conduits quarante ans dans le désert, et a suscité parmi leurs fils des prophètes et parmi leurs jeunes gens des nezirim ; mais ils ont fait boire du vin aux nezirim et ordonné aux prophètes : « Ne prophétisez pas » — c'est ce qu'Amatsia, le cohen de Beit-El, a ordonné à Amos, explique Rachi.",
-     "en": "Hashem recalls His kindnesses: He destroyed the Emori before them, brought them up from Egypt and led them forty years in the wilderness, and raised up prophets from their sons and nezirim from their young men; but they gave the nezirim wine to drink and commanded the prophets: \"Do not prophesy\" — this is what Amatzya, the kohen of Beit El, commanded Amos, Rashi explains.",
+     "fr": "Hachem rappelle Ses bienfaits : Il a détruit l'Emori devant eux, les a fait monter d'Égypte et conduits quarante ans dans le désert, et a suscité parmi leurs fils des prophètes et parmi leurs jeunes gens des nezirim{a} ; mais ils ont fait boire du vin aux nezirim et ordonné aux prophètes : « Ne prophétisez pas »{b}. C'est ce qu'Amatsia, le cohen de Beit-El, a ordonné à Amos{c}.",
+     "en": "Hashem recalls His kindnesses: He destroyed the Emori before them, brought them up from Egypt and led them forty years in the wilderness, and raised up prophets from their sons and nezirim from their young men{a}; but they gave the nezirim wine to drink and commanded the prophets: \"Do not prophesy\"{b}. This is what Amatzya, the kohen of Beit El, commanded Amos{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -2052,8 +2052,8 @@
      ]
     },
     {
-     "fr": "« Vous seuls, Je vous ai connus parmi toutes les familles de la terre ; c'est pourquoi Je vous demanderai compte de toutes vos fautes. » La haftara se termine par : « Le lion a rugi, qui ne craindrait ? … qui ne prophétiserait ? » — ainsi, explique Rachi, le Saint, béni soit-Il, a parlé aux prophètes pour qu'ils prophétisent : qui ne prophétiserait ?",
-     "en": "\"You alone have I known of all the families of the earth; therefore I will hold you to account for all your iniquities.\" The haftara ends with: \"The lion has roared, who will not fear? … who will not prophesy?\" — so, Rashi explains, the Holy One, blessed be He, has spoken to the prophets to prophesy: who will not prophesy?",
+     "fr": "« Vous seuls, Je vous ai connus parmi toutes les familles de la terre ; c'est pourquoi Je vous demanderai compte de toutes vos fautes. »{a} La haftara se termine par : « Le lion a rugi, qui ne craindrait ? … qui ne prophétiserait ? »{b} Le Saint, béni soit-Il, a parlé aux prophètes pour qu'ils prophétisent : qui ne prophétiserait ?{c}",
+     "en": "\"You alone have I known of all the families of the earth; therefore I will hold you to account for all your iniquities.\"{a} The haftara ends with: \"The lion has roared, who will not fear? … who will not prophesy?\"{b} The Holy One, blessed be He, has spoken to the prophets to prophesy: who will not prophesy?{c}",
      "sources": [
       {
        "genre": "classique",
@@ -2091,8 +2091,8 @@
      ]
     },
     {
-     "fr": "Amos, l'un des éleveurs de Tekoa, a prophétisé sur Israël aux jours d'Ouziya, roi de Yehouda, et de Yerov'am ben Yoach, roi d'Israël, deux ans avant le tremblement de terre : deux ans avant qu'Ouziya ne soit frappé de tsaraat, le jour où Yecha'yahou prophétisa, explique Rachi. La Guemara le compte parmi les quatre prophètes de cette époque, avec Hochéa, Yecha'yahou et Mikha.",
-     "en": "Amos, one of the herdsmen of Tekoa, prophesied about Israel in the days of Uziya, king of Yehuda, and of Yerovam ben Yoash, king of Israel, two years before the earthquake: two years before Uziya was stricken with tzaraat, on the day Yeshayahu prophesied, Rashi explains. The Gemara counts him among the four prophets of that period, with Hoshea, Yeshayahu and Micha.",
+     "fr": "Amos, l'un des éleveurs de Tekoa, a prophétisé sur Israël aux jours d'Ouziya, roi de Yehouda, et de Yerov'am ben Yoach, roi d'Israël, deux ans avant le tremblement de terre{a} : deux ans avant qu'Ouziya ne soit frappé de tsaraat, le jour où Yecha'yahou prophétisa{b}. Il est l'un des quatre prophètes de cette époque, avec Hochéa, Yecha'yahou et Mikha{c}.",
+     "en": "Amos, one of the herdsmen of Tekoa, prophesied about Israel in the days of Uziya, king of Yehuda, and of Yerovam ben Yoash, king of Israel, two years before the earthquake{a}: two years before Uziya was stricken with tzaraat, on the day Yeshayahu prophesied{b}. He is one of the four prophets of that period, with Hoshea, Yeshayahu and Micha{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -11276,8 +11276,8 @@
    ],
    "phrases": [
     {
-     "fr": "La haftara est la suite du livre de Yirmeyahou, de « Écoutez la parole de Hachem, maison de Yaakov » (2:4) à « autant de villes, autant de dieux tu as eus, Yehouda » (2:28) : la deuxième des trois haftarot de malheur avant Ticha beAv (Tossafot ; Choul'han Aroukh). L'Aboudarham la donne pour Masé, le Tour pour Matot ; ces trois haftarot se lisent aux trois Chabbatot qui séparent le 17 Tamouz de Ticha beAv (Kitzour Choul'han Aroukh), celle-ci au deuxième.",
-     "en": "The haftara continues the book of Yirmiyahu, from \"Hear the word of Hashem, house of Yaakov\" (2:4) to \"as many as your cities are your gods, Yehuda\" (2:28): the second of the three haftarot of affliction before Tisha BeAv (Tosafot; Shulchan Aruch). Abudarham gives it for Masei, the Tur for Matot; these three haftarot are read on the three Shabbatot between the 17th of Tammuz and Tisha BeAv (Kitzur Shulchan Aruch), this one on the second.",
+     "fr": "La haftara est la suite du livre de Yirmeyahou, de « Écoutez la parole de Hachem, maison de Yaakov »{a} à « autant de villes, autant de dieux tu as eus, Yehouda »{b} : la deuxième des trois haftarot de malheur avant Ticha beAv{c}{d}. Elle est donnée pour Masé{e} ou pour Matot{f} ; ces trois haftarot se lisent aux trois Chabbatot qui séparent le 17 Tamouz de Ticha beAv{g}, celle-ci au deuxième.",
+     "en": "The haftara continues the book of Yirmiyahu, from \"Hear the word of Hashem, house of Yaakov\"{a} to \"as many as your cities are your gods, Yehuda\"{b}: the second of the three haftarot of affliction before Tisha BeAv{c}{d}. It is given for Masei{e} or for Matot{f}; these three haftarot are read on the three Shabbatot between the 17th of Tammuz and Tisha BeAv{g}, this one on the second.",
      "sources": [
       {
        "genre": "classique",
@@ -11359,8 +11359,8 @@
      ]
     },
     {
-     "fr": "Hachem demande quel tort les pères ont trouvé en Lui pour s'éloigner de Lui et suivre la vanité — les premières générations après l'entrée dans le pays, qui servirent les idoles, explique le Radak ; ils n'ont pas dit : « Où est Hachem, qui nous a fait monter du pays d'Égypte et nous a conduits dans le désert ? », et quand Il les a amenés au pays du Carmel, ils ont rendu Son pays impur. La paracha Masé, elle, énumère les étapes des enfants d'Israël sortis du pays d'Égypte.",
-     "en": "Hashem asks what wrong the fathers found in Him that they went far from Him and followed vanity — the first generations after entering the land, who served idols, Radak explains; they did not say: \"Where is Hashem, who brought us up from the land of Egypt and led us in the wilderness?\", and when He brought them to the land of the Carmel, they defiled His land. Parashat Masei, for its part, lists the journeys of the children of Israel who went out of the land of Egypt.",
+     "fr": "Hachem demande quel tort les pères ont trouvé en Lui pour s'éloigner de Lui et suivre la vanité : ils n'ont pas dit « Où est Hachem, qui nous a fait monter du pays d'Égypte et nous a conduits dans le désert ? », et quand Il les a amenés au pays du Carmel, ils ont rendu Son pays impur{a}. Ces pères sont les premières générations après l'entrée dans le pays, qui servirent les idoles{b}. La paracha Masé, elle, énumère les étapes des enfants d'Israël sortis du pays d'Égypte{c}.",
+     "en": "Hashem asks what wrong the fathers found in Him that they went far from Him and followed vanity: they did not say \"Where is Hashem, who brought us up from the land of Egypt and led us in the wilderness?\", and when He brought them to the land of the Carmel, they defiled His land{a}. These fathers are the first generations after entering the land, who served idols{b}. Parashat Masei, for its part, lists the journeys of the children of Israel who went out of the land of Egypt{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -11398,8 +11398,8 @@
      ]
     },
     {
-     "fr": "Les cohanim n'ont pas dit « Où est Hachem ? » ; ceux qui tiennent la Torah — le Sanhédrin, explique Rachi — ne L'ont pas connu ; les bergers — les rois — se sont révoltés contre Lui, et les prophètes ont prophétisé au nom du Baal.",
-     "en": "The kohanim did not say \"Where is Hashem?\"; those who hold the Torah — the Sanhedrin, Rashi explains — did not know Him; the shepherds — the kings — rebelled against Him, and the prophets prophesied in the name of the Baal.",
+     "fr": "Les cohanim n'ont pas dit « Où est Hachem ? » ; ceux qui tiennent la Torah ne L'ont pas connu ; les bergers se sont révoltés contre Lui, et les prophètes ont prophétisé au nom du Baal{a}. Ceux qui tiennent la Torah sont le Sanhédrin ; les bergers, les rois{b}.",
+     "en": "The kohanim did not say \"Where is Hashem?\"; those who hold the Torah did not know Him; the shepherds rebelled against Him, and the prophets prophesied in the name of the Baal{a}. Those who hold the Torah are the Sanhedrin; the shepherds, the kings{b}.",
      "sources": [
       {
        "genre": "classique",
@@ -11426,8 +11426,8 @@
      ]
     },
     {
-     "fr": "« Passez aux îles des Kittim, envoyez à Kédar : une nation a-t-elle changé ses dieux, qui pourtant ne sont pas des dieux ? Et Mon peuple a échangé sa gloire contre ce qui ne sert à rien. » La Guemara enseigne que les Koutiyim servent le feu et les gens de Kédar l'eau — Rachi, sur le verset, rapporte cet enseignement dans l'autre sens : les Kittim servent l'eau, les gens de Kédar le feu — ; ils savent que l'eau éteint le feu, et ils n'ont pas changé leurs dieux ; Mon peuple a commis deux maux : s'ils avaient échangé leur crainte contre une autre semblable, explique Rachi, il n'y aurait là qu'un mal, mais ils M'ont abandonné, Moi la source d'eau vive, pour des citernes fissurées.",
-     "en": "\"Cross over to the isles of the Kittim, send to Kedar: has a nation changed its gods, though they are no gods? And My people has exchanged its glory for what does not avail.\" The Gemara teaches that the Kutiyim serve fire and the people of Kedar water — Rashi, on the verse, reports this teaching the other way round: the Kittim serve water, the people of Kedar fire —; they know that water puts out fire, and yet they did not change their gods; My people committed two evils: had they exchanged their fear for another like it, Rashi explains, there would be only one evil, but they forsook Me, the source of living water, for cracked cisterns.",
+     "fr": "« Passez aux îles des Kittim, envoyez à Kédar : une nation a-t-elle changé ses dieux, qui pourtant ne sont pas des dieux ? Et Mon peuple a échangé sa gloire contre ce qui ne sert à rien. »{a} Les uns servent le feu et les autres l'eau{b}{c} ; ils savent que l'eau éteint le feu, et ils n'ont pas changé leurs dieux. Mon peuple, lui, a commis deux maux : ils M'ont abandonné, Moi la source d'eau vive, pour des citernes fissurées{d} ; s'ils avaient échangé leur crainte contre une autre semblable, il n'y aurait là qu'un mal{e}.",
+     "en": "\"Cross over to the isles of the Kittim, send to Kedar: has a nation changed its gods, though they are no gods? And My people has exchanged its glory for what does not avail.\"{a} Some serve fire and the others water{b}{c}; they know that water puts out fire, and yet they did not change their gods. My people, for its part, committed two evils: they forsook Me, the source of living water, for cracked cisterns{d}; had they exchanged their fear for another like it, there would be only one evil{e}.",
      "sources": [
       {
        "genre": "classique",
@@ -11487,8 +11487,8 @@
      ]
     },
     {
-     "fr": "Quand Roch 'Hodech Av tombe un Chabbat, les rites ne lisent pas la même haftara. Les Edot hamizra'h lisent « Chim'ou » : la Guemara faisait lire « Vos néoménies et vos fêtes, Mon âme les hait », mais les Tossafot écrivent qu'on lit « Chim'ou », selon l'usage des trois haftarot de malheur avant Ticha beAv, et le Kaf ha'Haïm note que tel est l'usage dans la plupart des lieux. Ashkenaz et Sfard lisent « Hachamayim kis'i » (Yecha'yahou 66) : le Rema, qui donne d'abord « Chim'ou », rapporte que certains disent de lire « Hachamayim kis'i », et que c'est l'essentiel là où il n'y a pas d'usage ; le Kitzour Choul'han Aroukh donne cette haftara et note qu'en certains lieux on lit « Chim'ou ».",
-     "en": "When Rosh Chodesh Av falls on Shabbat, the rites do not read the same haftara. Edot HaMizrach read \"Shimu\": the Gemara had \"Your new moons and your festivals My soul hates\" read, but Tosafot write that \"Shimu\" is read, following the custom of the three haftarot of affliction before Tisha BeAv, and the Kaf HaChayim notes that this is the custom in most places. Ashkenaz and Sfard read \"Hashamayim kis'i\" (Yeshayahu 66): the Rema, who first gives \"Shimu\", reports that some say \"Hashamayim kis'i\" is read, and that this is the main view where there is no custom; the Kitzur Shulchan Aruch gives this haftara and notes that in some places \"Shimu\" is read.",
+     "fr": "Quand Roch 'Hodech Av tombe un Chabbat, les rites ne lisent pas la même haftara. Les Edot hamizra'h lisent « Chim'ou » : la Guemara faisait lire « Vos néoménies et vos fêtes, Mon âme les hait »{a}, mais on lit « Chim'ou », selon l'usage des trois haftarot de malheur avant Ticha beAv{b}, et tel est l'usage dans la plupart des lieux{c}. Ashkenaz et Sfard lisent « Hachamayim kis'i » (Yecha'yahou 66){d} : certains disent de la lire, et c'est l'essentiel là où il n'y a pas d'usage{e} ; en certains lieux on lit « Chim'ou »{d}.",
+     "en": "When Rosh Chodesh Av falls on Shabbat, the rites do not read the same haftara. Edot HaMizrach read \"Shimu\": the Gemara had \"Your new moons and your festivals My soul hates\" read{a}, but \"Shimu\" is read, following the custom of the three haftarot of affliction before Tisha BeAv{b}, and this is the custom in most places{c}. Ashkenaz and Sfard read \"Hashamayim kis'i\" (Yeshayahu 66){d}: some say it is read, and this is the main view where there is no custom{e}; in some places \"Shimu\" is read{d}.",
      "sources": [
       {
        "genre": "classique",
@@ -11526,17 +11526,6 @@
       {
        "genre": "classique",
        "ref": {
-        "fr": "Rema, Choul'han Aroukh, Ora'h 'Haïm 425:1",
-        "en": "Rema, Shulchan Aruch, Orach Chaim 425:1"
-       },
-       "sefaria": "Shulchan Arukh, Orach Chayim 425:1",
-       "citation": "אבל ראש חדש אב שחל להיות בשבת מפטירין שמעו [...] וי\"א השמי' כסאי וכן עיקר במקום שאין מנהג",
-       "version": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
-       "licence": "Public Domain"
-      },
-      {
-       "genre": "classique",
-       "ref": {
         "fr": "Kitzour Choul'han Aroukh 122:6",
         "en": "Kitzur Shulchan Aruch 122:6"
        },
@@ -11544,12 +11533,23 @@
        "citation": "חָל רֹאשׁ חֹדֶשׁ אָב לִהְיוֹת בַּשַׁבָּת, מַפְטִירִין הַשָּׁמַיִם כִּסְאִי. וְיֵשׁ מְקוֹמוֹת שֶׁמַּפְטִירִין שִׁמְעוּ",
        "version": "Torat Emet 357",
        "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rema, Choul'han Aroukh, Ora'h 'Haïm 425:1",
+        "en": "Rema, Shulchan Aruch, Orach Chaim 425:1"
+       },
+       "sefaria": "Shulchan Arukh, Orach Chayim 425:1",
+       "citation": "אבל ראש חדש אב שחל להיות בשבת מפטירין שמעו [...] וי\"א השמי' כסאי וכן עיקר במקום שאין מנהג",
+       "version": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+       "licence": "Public Domain"
       }
      ]
     },
     {
-     "fr": "Les rites ne terminent pas la haftara au même verset : Ashkenaz et Sfard y ajoutent « N'est-ce pas désormais que tu M'appelles : mon Père, Tu es le guide de ma jeunesse ? » (3:4) ; les Edot hamizra'h, « Si tu reviens, Israël, c'est vers Moi que tu reviendras » (4:1-2), et quand ce Chabbat est Roch 'Hodech, le premier verset de « Le ciel est Mon trône » et le verset « chaque mois à sa néoménie, chaque Chabbat à son Chabbat » (Yecha'yahou 66:1 et 66:23).",
-     "en": "The rites do not end the haftara at the same verse: Ashkenaz and Sfard add \"Have you not from now on called Me: my Father, You are the guide of my youth?\" (3:4); Edot HaMizrach add \"If you return, Israel, to Me you shall return\" (4:1-2), and when that Shabbat is Rosh Chodesh, the first verse of \"The heaven is My throne\" and the verse \"every month on its new moon, every Shabbat on its Shabbat\" (Yeshayahu 66:1 and 66:23).",
+     "fr": "Les rites ne terminent pas la haftara au même verset : Ashkenaz et Sfard y ajoutent « N'est-ce pas désormais que tu M'appelles : mon Père, Tu es le guide de ma jeunesse ? »{a} ; les Edot hamizra'h, « Si tu reviens, Israël, c'est vers Moi que tu reviendras »{b}, et quand ce Chabbat est Roch 'Hodech, le premier verset de « Le ciel est Mon trône »{c} et le verset « chaque mois à sa néoménie, chaque Chabbat à son Chabbat »{d}.",
+     "en": "The rites do not end the haftara at the same verse: Ashkenaz and Sfard add \"Have you not from now on called Me: my Father, You are the guide of my youth?\"{a}; Edot HaMizrach add \"If you return, Israel, to Me you shall return\"{b}, and when that Shabbat is Rosh Chodesh, the first verse of \"The heaven is My throne\"{c} and the verse \"every month on its new moon, every Shabbat on its Shabbat\"{d}.",
      "sources": [
       {
        "genre": "classique",
