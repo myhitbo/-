@@ -58,7 +58,8 @@ Reprises de la section 8 du [cahier de reprise](docs/09-cahier-de-reprise.md).
 - [x] Rite 'Habad : un quatrième rite, les lectures d'Ashkenaz sauf trois Haftarot (02/12/2026).
 - [x] Les cinq Meguilot : une carte sur l'accueil à leur date, le texte entier en hébreu, lu une fois (02/12/2026, [détail](docs/10-lectures-haftara-halakhot.md#les-cinq-meguilot-02122026)).
 - [x] Essayer, sur trois contextes de Haftarot, les sources en notes au lieu de les nommer dans la phrase (point 56) : [résultat](docs/essai-notes/README.md), 11 % de mots en moins.
-- [ ] Décider d'étendre ou non les notes aux 64 contextes.
+- [x] Les sources en notes dans les 64 contextes (02/12/2026), récrits par cinq agents et relus chacun par un relecteur indépendant.
+- [x] Les mots hébreux avec majuscule, partout (02/12/2026).
 - [x] Vézot haBérakha en Chnayim Mikra à Hochaana Rabba (Halakhot 68, 74 et 75) : une carte de l'accueil la propose ce jour-là (01/12/2026).
 
 Trois questions du cahier ne concernent que la lecture du jour, restée dans My Hitbodedut : Mikha 7:18-20 au 9 Av à Min'ha, l'usage nord-africain de 'Hol haMoed en diaspora, la lecture du soir de Sim'hat Torah.

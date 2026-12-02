@@ -1,6 +1,6 @@
 # 11. Points à trancher
 
-*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Deux décisions du 2 décembre s'y ajoutent : les sources en notes partout (point 56, en cours) et les majuscules aux mots hébreux (point 57). Aucun Rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un Rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
+*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Deux décisions du 2 décembre s'y ajoutent : les sources en notes partout (point 56) et les majuscules aux mots hébreux (point 57) ; toutes deux sont faites. Aucun Rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un Rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
 
 La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les Halakhot, 31 sur le texte des contextes de Haftarot, 3 sur les licences et la forme.
 
@@ -70,7 +70,7 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | fait |
 | 54. Éditions sous CC BY-NC | Les garder ; l'application reste non commerciale | inchangé |
 | 55. Radak et Malbim sans licence déclarée | Les garder | inchangé |
-| 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes. Après l'essai sur trois contextes ([résultat](essai-notes/README.md)), le 02/12/2026 : « Notes partout », sans rien couper d'autre ; par plusieurs agents, un rédacteur puis un relecteur indépendant par lot | en cours : les trois contextes de l'essai sont faits, 61 en cours |
+| 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes. Après l'essai sur trois contextes ([résultat](essai-notes/README.md)), le 02/12/2026 : « Notes partout », sans rien couper d'autre ; par plusieurs agents, un rédacteur puis un relecteur indépendant par lot. Puis : les Sages du Talmud et du Midrach gardent leur nom ; les autorités qui fixent l'usage d'une communauté aussi ; « le Targoum » reste dans la phrase | fait : les 64 contextes, 366 phrases relues par les relecteurs, 20 corrigées |
 | 57. Majuscules | « Haftara s'écrit avec une majuscule ainsi que les autres mots en Hébreu » (02/12/2026). Un préfixe garde sa minuscule (« Edot haMizra'h », « 'Hol haMoèd », comme « Chir haChirim ») ; les particules des noms (ben, bin) aussi | fait : contextes, Halakhot, écrans, titres des lectures, documentation ; la liste est `tools/mots_hebreux.json`, le contrôle des contextes et les tests refusent une minuscule |
 
 ## A. Usages : ce que l'application affiche

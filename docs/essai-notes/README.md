@@ -41,6 +41,8 @@ Avant et après, le haut de l'encadré, les sources de la deuxième phrase dépl
 
 L'encadré sait afficher les notes : une phrase qui contient `{a}`, `{b}`… les montre en petites lettres et numérote ses sources. Une phrase sans marque s'affiche comme avant. Le contrôle `node tools/contexte_haftarot.mjs --fichier docs/essai-notes/contextes.json --sources` passe : forme, noms, et les 62 citations relues sur Sefaria.
 
-## Ce qui reste à décider
+## Ce qui a été décidé
 
-Étendre ou non aux 64 contextes. Ce serait une réécriture de 384 phrases dans deux langues, à faire relire comme la première fois (un rédacteur, puis un relecteur indépendant contre les sources).
+Le propriétaire a choisi « Notes partout », sans rien couper d'autre (02/12/2026) : les 64 contextes sont passés en notes ([document 10](../10-lectures-haftara-halakhot.md#contexte-des-haftarot)). En relisant l'essai, deux défauts ont été corrigés : à Massé, les deux explications (Ta'anit 5b, puis Rachi) sont rétablies ; à Vayéra et Vayéchev, « selon 'Hazal », « selon le Midrach » et « d'après la Guemara » sont remis. Les Sages du Talmud gardent aussi leur nom (« Rav et Chemouel »).
+
+Ci-dessous, l'essai tel qu'il a été présenté.
