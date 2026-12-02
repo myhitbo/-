@@ -1,0 +1,841 @@
+{
+ "_meta": {
+  "date": "01/12/2026",
+  "cahier": "docs/09-cahier-de-reprise.md § 6",
+  "regle": "4 à 6 phrases par haftara, en français et en anglais ; chaque phrase porte au moins une source : une référence, un lien et, pour une source classique, une courte citation exacte en hébreu.",
+  "sources": "'Harédi uniquement : 'Hazal (Talmud, Midrach, Séder Olam), commentateurs classiques (Rachi, Radak, Ibn Ezra, Ralbag, Abarbanel, Metsoudot, Malbim) ; pour le choix de la haftara, Guemara Meguila 29b-31b, Aboudarham, Levouch, Michna Beroura ; auteurs 'harédim d'aujourd'hui reformulés, jamais recopiés.",
+  "exclus": "Travaux universitaires et critique biblique, Wikipédia et encyclopédies générales, sources chrétiennes, Daat Mikra. Un point sans source acceptée est laissé de côté.",
+  "outil": "tools/contexte_haftarot.mjs (--sources relit chaque citation sur Sefaria)",
+  "etat": "complet",
+  "relecture": "64 contextes : les 105 haftarot affichées ont le leur. Rédigés par ordinateur d'après les sources classiques lues sur Sefaria ; chaque contexte relu contre ses sources par un relecteur automatique indépendant ; chaque citation relue sur Sefaria par l'outil (01/12/2026). Non relus par un rav.",
+  "essai": "Point 56 (02/12/2026) : trois contextes récrits sans nommer les sources dans la phrase ; chaque source est une note, appelée par une lettre ({a}, {b}…) à l'endroit qu'elle appuie. Fichier d'essai : l'application lit toujours data/contexte_haftarot.json."
+ },
+ "contextes": [
+  {
+   "id": "vayechev",
+   "occasions": [
+    "VAYESHEV"
+   ],
+   "passages": [
+    "Amos 2:6-3:8"
+   ],
+   "phrases": [
+    {
+     "fr": "La haftara de Vayéchev{a} est prise dans Amos : « Pour trois crimes d'Israël, et pour le quatrième, Je ne le révoquerai pas : parce qu'ils ont vendu le juste pour de l'argent, et le pauvre pour des sandales. »{b} Ce sont les juges, qui vendaient pour un pot-de-vin celui qui avait raison en justice{c}.",
+     "en": "The haftara of Vayeshev{a} is taken from Amos: \"For three transgressions of Israel, and for the fourth, I will not revoke it: because they sold the righteous for silver, and the poor for a pair of shoes.\"{b} These are the judges, who sold for a bribe the one who was in the right{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Aboudarham, Ordre des parachiot et des haftarot",
+        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+       },
+       "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 10",
+       "citation": "וישב יעקב, על שלשה פשעי ישראל",
+       "version": "Abudarham. Lisbon, 1489.",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 2:6",
+        "en": "Amos 2:6"
+       },
+       "sefaria": "Amos 2:6",
+       "citation": "עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י יִשְׂרָאֵ֔ל וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־מִכְרָ֤ם בַּכֶּ֙סֶף֙ צַדִּ֔יק וְאֶבְי֖וֹן בַּעֲב֥וּר נַעֲלָֽיִם",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Amos 2:6",
+        "en": "Rashi on Amos 2:6"
+       },
+       "sefaria": "Rashi on Amos 2:6",
+       "citation": "הַדַּיָּנִין הָיוּ מוֹכְרִים אֶת מִי שֶׁהָיָה זַכַּאי בַּדִּין בְּכֶסֶף שֹׁחַד",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      }
+     ]
+    },
+    {
+     "fr": "Leurs trois fautes graves, l'idolâtrie, les unions interdites et le meurtre, n'avaient pas scellé le décret de détruire leur pays et de les exiler par le roi d'Achour ; c'est la violence, la quatrième, qui l'a scellé{a}, d'autant plus qu'elle venait des juges{b}.",
+     "en": "Their three grave sins, idolatry, forbidden relations and bloodshed, had not sealed the decree to destroy their land and exile them through the king of Ashur; it was violence, the fourth, that sealed it{a}, all the more so as it came from the judges{b}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Radak sur Amos 2:6",
+        "en": "Radak on Amos 2:6"
+       },
+       "sefaria": "Radak on Amos 2:6",
+       "citation": "שלשה עבירות חמורות והם עכו\"ם גלוי עריות ושפיכות דמים לא נתחתם גזר דינם לפני להחריב ארצם ולהגלותם ע\"י מלך אשור אלא על החמס והוא הרביעי",
+       "version": "Radak on Nach",
+       "licence": "unknown"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Radak sur Amos 2:6",
+        "en": "Radak on Amos 2:6"
+       },
+       "sefaria": "Radak on Amos 2:6",
+       "citation": "וכל שכן כשהחמס בא ע\"י השופטים",
+       "version": "Radak on Nach",
+       "licence": "unknown"
+      }
+     ]
+    },
+    {
+     "fr": "Ce verset est aussi lu de la vente de Yossef : ses frères l'ont vendu aux Yichmaélim pour vingt pièces d'argent, et chacun en a pris deux pour s'acheter des sandales{a} ; la paracha Vayéchev raconte cette vente, « aux Yichmaélim, pour vingt pièces d'argent »{b}.",
+     "en": "This verse is also read of the sale of Yosef: his brothers sold him to the Yishmaelim for twenty pieces of silver, and each of them took two to buy shoes{a}; parashat Vayeshev tells of this sale, \"to the Yishmaelim, for twenty pieces of silver\"{b}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Pirké deRabbi Eliezer 38",
+        "en": "Pirkei DeRabbi Eliezer 38"
+       },
+       "sefaria": "Pirkei DeRabbi Eliezer 38:11",
+       "citation": "וּמָכְרוּ אוֹתוֹ לַיִּשְׁמְעֵאלִים בְּעֶשְׂרִים כָּסֶף. כָּל אֶחָד וְאֶחָד נָטַל שְׁנֵי כְסָפִים לִקְנוֹת מִנְעָלִים בְּרַגְלֵיהֶם, שֶׁנֶּאֱמַר: ״עַל מִכְרָם בַּכֶּסֶף צַדִּיק וְאֶבְיוֹן בַּעֲבוּר נַעֲלָיִם״",
+       "version": "Pirke DeRabbi Eliezer, Sefaria Vocalized Edition",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Berèchit 37:28",
+        "en": "Bereshit 37:28"
+       },
+       "sefaria": "Genesis 37:28",
+       "citation": "וַיִּמְכְּר֧וּ אֶת־יוֹסֵ֛ף לַיִּשְׁמְעֵאלִ֖ים בְּעֶשְׂרִ֣ים כָּ֑סֶף",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "Hachem rappelle Ses bienfaits : Il a détruit l'Emori devant eux, les a fait monter d'Égypte et conduits quarante ans dans le désert, et a suscité parmi leurs fils des prophètes et parmi leurs jeunes gens des nezirim{a} ; mais ils ont fait boire du vin aux nezirim et ordonné aux prophètes : « Ne prophétisez pas »{b}. C'est ce qu'Amatsia, le cohen de Beit-El, a ordonné à Amos{c}.",
+     "en": "Hashem recalls His kindnesses: He destroyed the Emori before them, brought them up from Egypt and led them forty years in the wilderness, and raised up prophets from their sons and nezirim from their young men{a}; but they gave the nezirim wine to drink and commanded the prophets: \"Do not prophesy\"{b}. This is what Amatzya, the kohen of Beit El, commanded Amos{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 2:9-12",
+        "en": "Amos 2:9-12"
+       },
+       "sefaria": "Amos 2:9-12",
+       "citation": "הִשְׁמַ֤דְתִּי אֶת־הָֽאֱמֹרִי֙ מִפְּנֵיהֶ֔ם [...] הֶעֱלֵ֥יתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם וָאוֹלֵ֨ךְ אֶתְכֶ֤ם בַּמִּדְבָּר֙ אַרְבָּעִ֣ים שָׁנָ֔ה [...] וָאָקִ֤ים מִבְּנֵיכֶם֙ לִנְבִיאִ֔ים וּמִבַּחוּרֵיכֶ֖ם לִנְזִרִ֑ים [...] וַתַּשְׁק֥וּ אֶת־הַנְּזִרִ֖ים יָ֑יִן",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 2:12",
+        "en": "Amos 2:12"
+       },
+       "sefaria": "Amos 2:12",
+       "citation": "וְעַל־הַנְּבִיאִים֙ צִוִּיתֶ֣ם לֵאמֹ֔ר לֹ֖א תִּנָּבְאֽוּ",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Amos 2:12",
+        "en": "Rashi on Amos 2:12"
+       },
+       "sefaria": "Rashi on Amos 2:12",
+       "citation": "לְעָמוֹס צִוָּה כֵּן אֲמַצְיָה כֹּהֵן בֵּית אֵל",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      }
+     ]
+    },
+    {
+     "fr": "« Vous seuls, Je vous ai connus parmi toutes les familles de la terre ; c'est pourquoi Je vous demanderai compte de toutes vos fautes. »{a} La haftara se termine par : « Le lion a rugi, qui ne craindrait ? … qui ne prophétiserait ? »{b} Le Saint, béni soit-Il, a parlé aux prophètes pour qu'ils prophétisent : qui ne prophétiserait ?{c}",
+     "en": "\"You alone have I known of all the families of the earth; therefore I will hold you to account for all your iniquities.\"{a} The haftara ends with: \"The lion has roared, who will not fear? … who will not prophesy?\"{b} The Holy One, blessed be He, has spoken to the prophets to prophesy: who will not prophesy?{c}",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 3:2",
+        "en": "Amos 3:2"
+       },
+       "sefaria": "Amos 3:2",
+       "citation": "רַ֚ק אֶתְכֶ֣ם יָדַ֔עְתִּי מִכֹּ֖ל מִשְׁפְּח֣וֹת הָאֲדָמָ֑ה עַל־כֵּן֙ אֶפְקֹ֣ד עֲלֵיכֶ֔ם אֵ֖ת כָּל־עֲוֺנֹֽתֵיכֶֽם",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 3:8",
+        "en": "Amos 3:8"
+       },
+       "sefaria": "Amos 3:8",
+       "citation": "אַרְיֵ֥ה שָׁאָ֖ג מִ֣י לֹ֣א יִירָ֑א [...] מִ֖י לֹ֥א יִנָּבֵֽא",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Amos 3:8",
+        "en": "Rashi on Amos 3:8"
+       },
+       "sefaria": "Rashi on Amos 3:8",
+       "citation": "כָּךְ הַקָּדוֹשׁ בָּרוּךְ הוּא דִּבֵּר אֶל הַנְּבִיאִים לְהִנָּבֵא, מִי לֹא יִנָּבֵא",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      }
+     ]
+    },
+    {
+     "fr": "Amos, l'un des éleveurs de Tekoa, a prophétisé sur Israël aux jours d'Ouziya, roi de Yehouda, et de Yerov'am ben Yoach, roi d'Israël, deux ans avant le tremblement de terre{a} : deux ans avant qu'Ouziya ne soit frappé de tsaraat, le jour où Yecha'yahou prophétisa{b}. Il est l'un des quatre prophètes de cette époque, avec Hochéa, Yecha'yahou et Mikha{c}.",
+     "en": "Amos, one of the herdsmen of Tekoa, prophesied about Israel in the days of Uziya, king of Yehuda, and of Yerovam ben Yoash, king of Israel, two years before the earthquake{a}: two years before Uziya was stricken with tzaraat, on the day Yeshayahu prophesied{b}. He is one of the four prophets of that period, with Hoshea, Yeshayahu and Micha{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Amos 1:1",
+        "en": "Amos 1:1"
+       },
+       "sefaria": "Amos 1:1",
+       "citation": "דִּבְרֵ֣י עָמ֔וֹס אֲשֶׁר־הָיָ֥ה בַנֹּקְדִ֖ים מִתְּק֑וֹעַ [...] בִּימֵ֣י ׀ עֻזִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֗ה וּבִימֵ֞י יָרָבְעָ֤ם בֶּן־יוֹאָשׁ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל שְׁנָתַ֖יִם לִפְנֵ֥י הָרָֽעַשׁ",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Amos 1:1",
+        "en": "Rashi on Amos 1:1"
+       },
+       "sefaria": "Rashi on Amos 1:1",
+       "citation": "שְׁנָתַיִם קוֹדֶם שֶׁנִּתְנַגַּע עֻזִּיָּה יוֹם שֶׁנִּתְנַבֵּא יְשַׁעְיָה",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Pessa'him 87a",
+        "en": "Pesachim 87a"
+       },
+       "sefaria": "Pesachim 87a:12",
+       "citation": "תְּחִלָּה לְאַרְבָּעָה נְבִיאִים שֶׁנִּתְנַבְּאוּ בְּאוֹתוֹ הַפֶּרֶק, וְאֵלּוּ הֵן: הוֹשֵׁעַ, יְשַׁעְיָה, עָמוֹס וּמִיכָה",
+       "version": "William Davidson Edition - Vocalized Aramaic",
+       "licence": "CC-BY-NC"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vayera",
+   "occasions": [
+    "VAYERA"
+   ],
+   "passages": [
+    "II Kings 4:1-4:23",
+    "II Kings 4:1-4:37"
+   ],
+   "phrases": [
+    {
+     "fr": "La haftara de Vayéra est prise au livre de Melakhim II, au chapitre 4, et les rites ne la terminent pas au même endroit : les Edot hamizra'h s'arrêtent au verset 23, quand la femme de Chounem, qui veut aller trouver le prophète, répond seulement « Paix » à son mari{a} ; Ashkenaz et Sfard lisent jusqu'au verset 37, « elle prit son fils et sortit »{b}{c}.",
+     "en": "The haftara of Vayera is taken from the book of Melachim II, chapter 4, and the rites do not end it at the same place: Edot HaMizrach stop at verse 23, when the woman of Shunem, who wishes to go to the prophet, answers her husband only \"Peace\"{a}; Ashkenaz and Sfard read to verse 37, \"she took up her son and went out\"{b}{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:23",
+        "en": "Melachim II 4:23"
+       },
+       "sefaria": "II Kings 4:23",
+       "citation": "לֹֽא־חֹ֖דֶשׁ וְלֹ֣א שַׁבָּ֑ת וַתֹּ֖אמֶר שָׁלֽוֹם",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:37",
+        "en": "Melachim II 4:37"
+       },
+       "sefaria": "II Kings 4:37",
+       "citation": "וַתִּשָּׂ֥א אֶת־בְּנָ֖הּ וַתֵּצֵֽא",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Aboudarham, Ordre des parachiot et des haftarot",
+        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+       },
+       "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 5",
+       "citation": "וירא אליו, ואשה אחת מנשי בני הנביאי' עד ותשא את בנה ותצא והיא במלכים",
+       "version": "Abudarham. Lisbon, 1489.",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves{a}. C'était la femme d'Ovadia{b}{c} ; le créancier était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père{d}{e}.",
+     "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves{a}. She was the wife of Ovadia{b}{c}; the creditor was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days{d}{e}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:1",
+        "en": "Melachim II 4:1"
+       },
+       "sefaria": "II Kings 4:1",
+       "citation": "צָעֲקָ֨ה אֶל־אֱלִישָׁ֜ע לֵאמֹ֗ר עַבְדְּךָ֤ אִישִׁי֙ מֵ֔ת [...] וְהַ֨נֹּשֶׁ֔ה בָּ֗א לָקַ֜חַת אֶת־שְׁנֵ֧י יְלָדַ֛י ל֖וֹ לַעֲבָדִֽים",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Midrach Tan'houma, Ki Tissa 5",
+        "en": "Midrash Tanchuma, Ki Tisa 5"
+       },
+       "sefaria": "Midrash Tanchuma, Ki Tisa 5",
+       "citation": "אִלּוּלֵי זְכוּת אִשְׁתּוֹ שֶׁל עוֹבַדְיָהוּ, כְּבָר כָּלוּ יִשְׂרָאֵל בְּאוֹתָהּ שָׁעָה, וְאִשָּׁה אַחַת מִנְּשֵׁי בְנֵי הַנְּבִיאִים צָעֲקָה אֶל אֱלִישָׁע",
+       "version": "Midrash Tanchuma -- Torat Emet",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Metsoudat David sur Melakhim II 4:1",
+        "en": "Metzudat David on Melachim II 4:1"
+       },
+       "sefaria": "Metzudat David on II Kings 4:1",
+       "citation": "אמרו רבותינו ז״ל (זוהר חדש רות פב ב) שהיתה אשת עובדיה",
+       "version": "On Your Way",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Melakhim II 4:1",
+        "en": "Rashi on Melachim II 4:1"
+       },
+       "sefaria": "Rashi on II Kings 4:1",
+       "citation": "אשת עובדיה היתה [...] הוא יהורם בן אחאב, שהיה מלווהו ברבית מה שזן את הנביאים בימי אביו, במדרש רבי תנחומא",
+       "version": "On Your Way -- new",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Chemot Rabba 31:4",
+        "en": "Shemot Rabbah 31:4"
+       },
+       "sefaria": "Shemot Rabbah 31:4",
+       "citation": "הָיָה לֹוֶה בְּנֶשֶׁךְ מִן יְהוֹרָם בֶּן אַחְאָב, מַה שֶּׁהָיָה מַסְפִּיק לַנְּבִיאִים",
+       "version": "Midrash Rabbah -- TE",
+       "licence": "CC-BY-NC"
+      }
+     ]
+    },
+    {
+     "fr": "Elle n'a plus dans la maison qu'une fiole d'huile : sur la parole d'Elicha, elle emprunte des récipients vides, et l'huile coule jusqu'à ce qu'il n'y ait plus de récipient ; elle vend l'huile, paie sa dette et vit du reste avec ses fils{a}.",
+     "en": "She has nothing left in the house but a jug of oil: at Elisha's word, she borrows empty vessels, and the oil flows until there is no vessel left; she sells the oil, pays her debt and lives on the rest with her sons{a}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:2-7",
+        "en": "Melachim II 4:2-7"
+       },
+       "sefaria": "II Kings 4:2-7",
+       "citation": "אֵ֣ין לְשִׁפְחָתְךָ֥ כֹל֙ בַּבַּ֔יִת כִּ֖י אִם־אָס֥וּךְ שָֽׁמֶן [...] כֵּלִ֥ים רֵקִ֖ים אַל־תַּמְעִֽיטִי [...] אֵ֥ין ע֖וֹד כֶּ֑לִי וַֽיַּעֲמֹ֖ד הַשָּֽׁמֶן [...] לְכִי֙ מִכְרִ֣י אֶת־הַשֶּׁ֔מֶן",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "À Chounem, une femme importante reçoit Elicha à sa table et dit à son mari : « C'est un saint homme de Dieu » ; ils lui préparent une petite chambre haute{a}. D'où le savait-elle ? Deux raisons en sont données ; selon l'une, elle n'avait jamais vu une mouche passer sur la table d'Elicha{b}. On en apprend que la femme reconnaît les invités mieux que l'homme{c}.",
+     "en": "In Shunem, a prominent woman receives Elisha at her table and tells her husband: \"He is a holy man of God\"; they prepare a small upper room for him{a}. How did she know? Two reasons are given; according to one, she never saw a fly pass over his table{b}. From this it is learned that a woman recognizes guests better than a man{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:8-10",
+        "en": "Melachim II 4:8-10"
+       },
+       "sefaria": "II Kings 4:8-10",
+       "citation": "וַיַּעֲבֹ֧ר אֱלִישָׁ֣ע אֶל־שׁוּנֵ֗ם וְשָׁם֙ אִשָּׁ֣ה גְדוֹלָ֔ה [...] כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים קָד֣וֹשׁ ה֑וּא [...] נַֽעֲשֶׂה־נָּ֤א עֲלִיַּת־קִיר֙ קְטַנָּ֔ה",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Berakhot 10b",
+        "en": "Berachot 10b"
+       },
+       "sefaria": "Berakhot 10b:23",
+       "citation": "״קָדוֹשׁ הוּא״: מְנָא יָדְעָה? רַב וּשְׁמוּאֵל. חַד אָמַר: שֶׁלֹּא רָאֲתָה זְבוּב עוֹבֵר עַל שֻׁלְחָנוֹ",
+       "version": "William Davidson Edition - Vocalized Aramaic",
+       "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Berakhot 10b",
+        "en": "Berachot 10b"
+       },
+       "sefaria": "Berakhot 10b:22",
+       "citation": "מִכָּאן שֶׁהָאִשָּׁה מַכֶּרֶת בְּאוֹרְחִין יוֹתֵר מִן הָאִישׁ",
+       "version": "William Davidson Edition - Vocalized Aramaic",
+       "licence": "CC-BY-NC"
+      }
+     ]
+    },
+    {
+     "fr": "Elle n'a pas de fils et son mari est âgé ; Elicha lui annonce : « À ce moment, au temps où l'on revit, tu embrasseras un fils », et elle demande qu'il ne la déçoive pas{a} : qu'il ne lui donne qu'un fils qui vive{b}. L'enfant grandit, puis meurt un jour sur les genoux de sa mère{c} ; dans la suite que lisent Ashkenaz et Sfard, Elicha ferme la porte, prie et s'étend sur l'enfant, qui ouvre les yeux{d}.",
+     "en": "She has no son and her husband is old; Elisha announces to her: \"At this season, when the time comes round, you will embrace a son\", and she asks him not to disappoint her{a}: that he give her only a son who will live{b}. The child grows up, then one day dies on his mother's knees{c}; in the continuation read by Ashkenaz and Sfard, Elisha shuts the door, prays and stretches himself over the child, who opens his eyes{d}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:14-16",
+        "en": "Melachim II 4:14-16"
+       },
+       "sefaria": "II Kings 4:14-16",
+       "citation": "אֲבָ֛ל בֵּ֥ן אֵֽין־לָ֖הּ וְאִישָׁ֥הּ זָקֵֽן [...] לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה [...] אַל־תְּכַזֵּ֖ב בְּשִׁפְחָתֶֽךָ",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Melakhim II 4:16",
+        "en": "Rashi on Melachim II 4:16"
+       },
+       "sefaria": "Rashi on II Kings 4:16",
+       "citation": "יש בידך לבקש רחמים וינתן לי בן, אך בבקשה ממך אל תתן לי אלא בן של קיימא",
+       "version": "On Your Way -- new",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:18-20",
+        "en": "Melachim II 4:18-20"
+       },
+       "sefaria": "II Kings 4:18-20",
+       "citation": "וַיִּגְדַּ֖ל הַיָּ֑לֶד [...] וַיֵּ֧שֶׁב עַל־בִּרְכֶּ֛יהָ עַד־הַֽצָּהֳרַ֖יִם וַיָּמֹֽת",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:33-35",
+        "en": "Melachim II 4:33-35"
+       },
+       "sefaria": "II Kings 4:33-35",
+       "citation": "וַיִּסְגֹּ֥ר הַדֶּ֖לֶת בְּעַ֣ד שְׁנֵיהֶ֑ם וַיִּתְפַּלֵּ֖ל [...] וַיִּפְקַ֥ח הַנַּ֖עַר אֶת־עֵינָֽיו",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "Dans la paracha, il est annoncé à Avraham que Sarah aura un fils : « Au temps fixé Je reviendrai vers toi, au temps où l'on revit, et Sarah aura un fils »{a} ; Elicha reprend les mots « au temps où l'on revit »{b}. Une différence : à Avraham il a été dit « et Sarah aura un fils », Elicha dit « tu embrasseras un fils », ce qui ne promettait pas que l'enfant vivrait longtemps{c}. La règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{d}.",
+     "en": "In the parasha, it is announced to Avraham that Sarah will have a son: \"At the appointed time I will return to you, when the time comes round, and Sarah will have a son\"{a}; Elisha takes up the words \"when the time comes round\"{b}. One difference: to Avraham it was said \"and Sarah will have a son\", Elisha says \"you will embrace a son\", which did not promise that the child would live long{c}. The rule is to read from the Prophets a passage similar to the Torah reading{d}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Berèchit 18:14",
+        "en": "Bereshit 18:14"
+       },
+       "sefaria": "Genesis 18:14",
+       "citation": "לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Melakhim II 4:16",
+        "en": "Melachim II 4:16"
+       },
+       "sefaria": "II Kings 4:16",
+       "citation": "לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה",
+       "version": "Tanach with Ta'amei Hamikra",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Malbim sur Melakhim II 4:16",
+        "en": "Malbim on Melachim II 4:16"
+       },
+       "sefaria": "Malbim on II Kings 4:16",
+       "citation": "שזה מורה רק שתחבוק אותו לא שיאריך ימים [...] כי היה לו לומר ולך בן",
+       "version": "On Your Way",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rambam, Hilkhot Tefila 13:3",
+        "en": "Rambam, Hilchot Tefillah 13:3"
+       },
+       "sefaria": "Mishneh Torah, Prayer and the Priestly Blessing 13:3",
+       "citation": "וּמַפְטִירִין בְּכָל שַׁבָּת וְשַׁבָּת בַּנָּבִיא מֵעֵין שֶׁקָּרָא בַּתּוֹרָה",
+       "version": "Torat Emet 370",
+       "licence": "CC-BY-NC"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "massei",
+   "occasions": [
+    "MATOS_MASEI",
+    "MASEI",
+    "Masei on Shabbat Rosh Chodesh"
+   ],
+   "passages": [
+    "Jeremiah 2:4-2:28"
+   ],
+   "phrases": [
+    {
+     "fr": "La haftara est la suite du livre de Yirmeyahou, de « Écoutez la parole de Hachem, maison de Yaakov »{a} à « autant de villes, autant de dieux tu as eus, Yehouda »{b} : la deuxième des trois haftarot de malheur avant Ticha beAv{c}{d}. Elle est donnée pour Masé{e} ou pour Matot{f} ; ces trois haftarot se lisent aux trois Chabbatot qui séparent le 17 Tamouz de Ticha beAv{g}, celle-ci au deuxième.",
+     "en": "The haftara continues the book of Yirmiyahu, from \"Hear the word of Hashem, house of Yaakov\"{a} to \"as many as your cities are your gods, Yehuda\"{b}: the second of the three haftarot of affliction before Tisha BeAv{c}{d}. It is given for Masei{e} or for Matot{f}; these three haftarot are read on the three Shabbatot between the 17th of Tammuz and Tisha BeAv{g}, this one on the second.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:4",
+        "en": "Yirmiyahu 2:4"
+       },
+       "sefaria": "Jeremiah 2:4",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "בֵּ֣ית יַעֲקֹ֑ב וְכָֽל־מִשְׁפְּח֖וֹת בֵּ֥ית יִשְׂרָאֵֽל",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:28",
+        "en": "Yirmiyahu 2:28"
+       },
+       "sefaria": "Jeremiah 2:28",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "כִּ֚י מִסְפַּ֣ר עָרֶ֔יךָ הָי֥וּ אֱלֹהֶ֖יךָ יְהוּדָֽה",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Tossafot sur Meguila 31b",
+        "en": "Tosafot on Megillah 31b"
+       },
+       "sefaria": "Tosafot on Megillah 31b:1:1",
+       "citation": "ג' דפורענותא קודם תשעה באב ואלו הן דברי ירמיה שמעו דבר ה' חזון ישעיהו",
+       "version": "Vilna Edition",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Choul'han Aroukh, Ora'h 'Haïm 428:8",
+        "en": "Shulchan Aruch, Orach Chaim 428:8"
+       },
+       "sefaria": "Shulchan Arukh, Orach Chayim 428:8",
+       "citation": "ג' דפורענותא דברי ירמיה שמעו דבר ה' חזון ישעיהו",
+       "version": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Aboudarham, Ordre des parachiot et des haftarot",
+        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+       },
+       "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 45",
+       "citation": "אלה מסעי, שמעו דבר ה' בית יעקב, עד היו אלהיך יהודה והיא בירמיה",
+       "version": "Abudarham. Lisbon, 1489.",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Tour, Ora'h 'Haïm 428",
+        "en": "Tur, Orach Chaim 428"
+       },
+       "sefaria": "Tur, Orach Chayim 428:1",
+       "citation": "שמעו דבר י\"י לראשי המטות",
+       "version": "Orach Chaim, Vilna, 1923",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Kitzour Choul'han Aroukh 122:6",
+        "en": "Kitzur Shulchan Aruch 122:6"
+       },
+       "sefaria": "Kitzur Shulchan Arukh 122:6",
+       "citation": "הַשַׁבָּתוֹת שֶׁבֵּין שִׁבְעָה עָשָׂר בְּתַמּוּז לְתִשְׁעָה בְּאָב, מַפְטִירִין גּ' דְּפֻרְעָנוּתָא, שֶׁהֵן, דִּבְרֵי יִרְמִיָּהוּ, שִׁמְעוּ דְּבַר ה', חֲזוֹן יְשַׁעְיָהוּ",
+       "version": "Torat Emet 357",
+       "licence": "CC-BY-NC"
+      }
+     ]
+    },
+    {
+     "fr": "Hachem demande quel tort les pères ont trouvé en Lui pour s'éloigner de Lui et suivre la vanité : ils n'ont pas dit « Où est Hachem, qui nous a fait monter du pays d'Égypte et nous a conduits dans le désert ? », et quand Il les a amenés au pays du Carmel, ils ont rendu Son pays impur{a}. Ces pères sont les premières générations après l'entrée dans le pays, qui servirent les idoles{b}. La paracha Masé, elle, énumère les étapes des enfants d'Israël sortis du pays d'Égypte{c}.",
+     "en": "Hashem asks what wrong the fathers found in Him that they went far from Him and followed vanity: they did not say \"Where is Hashem, who brought us up from the land of Egypt and led us in the wilderness?\", and when He brought them to the land of the Carmel, they defiled His land{a}. These fathers are the first generations after entering the land, who served idols{b}. Parashat Masei, for its part, lists the journeys of the children of Israel who went out of the land of Egypt{c}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:5-7",
+        "en": "Yirmiyahu 2:5-7"
+       },
+       "sefaria": "Jeremiah 2:5-7",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "מַה־מָּצְא֨וּ אֲבוֹתֵיכֶ֥ם בִּי֙ עָ֔וֶל כִּ֥י רָחֲק֖וּ מֵעָלָ֑י וַיֵּֽלְכ֛וּ אַחֲרֵ֥י הַהֶ֖בֶל [...] הַמַּעֲלֶ֥ה אֹתָ֖נוּ מֵאֶ֣רֶץ מִצְרָ֑יִם הַמּוֹלִ֨יךְ אֹתָ֜נוּ בַּמִּדְבָּ֗ר [...] וַתְּטַמְּא֣וּ אֶת־אַרְצִ֔י",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Radak sur Yirmeyahou 2:5",
+        "en": "Radak on Yirmiyahu 2:5"
+       },
+       "sefaria": "Radak on Jeremiah 2:5",
+       "citation": "הדורות הראשונים משנכנסו לארץ שעבדו עכו\"ם",
+       "version": "Radak on Nach",
+       "licence": "unknown"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Bamidbar 33:1",
+        "en": "Bamidbar 33:1"
+       },
+       "sefaria": "Numbers 33:1",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "אֵ֜לֶּה מַסְעֵ֣י בְנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֥ר יָצְא֛וּ מֵאֶ֥רֶץ מִצְרַ֖יִם",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "Les cohanim n'ont pas dit « Où est Hachem ? » ; ceux qui tiennent la Torah ne L'ont pas connu ; les bergers se sont révoltés contre Lui, et les prophètes ont prophétisé au nom du Baal{a}. Ceux qui tiennent la Torah sont le Sanhédrin ; les bergers, les rois{b}.",
+     "en": "The kohanim did not say \"Where is Hashem?\"; those who hold the Torah did not know Him; the shepherds rebelled against Him, and the prophets prophesied in the name of the Baal{a}. Those who hold the Torah are the Sanhedrin; the shepherds, the kings{b}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:8",
+        "en": "Yirmiyahu 2:8"
+       },
+       "sefaria": "Jeremiah 2:8",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "הַכֹּהֲנִ֗ים לֹ֤א אָֽמְרוּ֙ אַיֵּ֣ה [...] וְתֹפְשֵׂ֤י הַתּוֹרָה֙ לֹ֣א יְדָע֔וּנִי וְהָרֹעִ֖ים פָּ֣שְׁעוּ בִ֑י וְהַנְּבִיאִים֙ נִבְּא֣וּ בַבַּ֔עַל",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Yirmeyahou 2:8",
+        "en": "Rashi on Yirmiyahu 2:8"
+       },
+       "sefaria": "Rashi on Jeremiah 2:8",
+       "citation": "תּוֹפְשֵׂי הַתּוֹרָה. סַנְהֶדְרִין: וְהָרֹעִים. הַמְּלָכִים: נִבְּאוּ בַבַּעַל. בְּשֵׁם הַבַּעַל",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      }
+     ]
+    },
+    {
+     "fr": "« Passez aux îles des Kittim, envoyez à Kédar : une nation a-t-elle changé ses dieux, qui pourtant ne sont pas des dieux ? Et Mon peuple a échangé sa gloire contre ce qui ne sert à rien. »{a} Les uns servent le feu et les autres l'eau{b}{c} ; ils savent que l'eau éteint le feu, et ils n'ont pas changé leurs dieux. Mon peuple, lui, a commis deux maux : ils M'ont abandonné, Moi la source d'eau vive, pour des citernes fissurées{d} ; s'ils avaient échangé leur crainte contre une autre semblable, il n'y aurait là qu'un mal{e}.",
+     "en": "\"Cross over to the isles of the Kittim, send to Kedar: has a nation changed its gods, though they are no gods? And My people has exchanged its glory for what does not avail.\"{a} Some serve fire and the others water{b}{c}; they know that water puts out fire, and yet they did not change their gods. My people, for its part, committed two evils: they forsook Me, the source of living water, for cracked cisterns{d}; had they exchanged their fear for another like it, there would be only one evil{e}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:10-11",
+        "en": "Yirmiyahu 2:10-11"
+       },
+       "sefaria": "Jeremiah 2:10-11",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "כִּ֣י עִבְר֞וּ אִיֵּ֤י כִתִּיִּים֙ וּרְא֔וּ וְקֵדָ֛ר שִׁלְח֥וּ [...] הַהֵימִ֥יר גּוֹי֙ אֱלֹהִ֔ים וְהֵ֖מָּה לֹ֣א אֱלֹהִ֑ים וְעַמִּ֛י הֵמִ֥יר כְּבוֹד֖וֹ בְּל֥וֹא יוֹעִֽיל",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Ta'anit 5b",
+        "en": "Taanit 5b"
+       },
+       "sefaria": "Taanit 5b:2",
+       "citation": "תָּנָא: כּוּתִיִּים עוֹבְדִים לָאֵשׁ, וְקֵדָרִיִּים עוֹבְדִין לַמַּיִם, וְאַף עַל פִּי שֶׁיּוֹדְעִים שֶׁהַמַּיִם מְכַבִּין אֶת הָאֵשׁ — לֹא הֵמִירוּ אֱלֹהֵיהֶם",
+       "version": "William Davidson Edition - Vocalized Aramaic",
+       "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Yirmeyahou 2:10",
+        "en": "Rashi on Yirmiyahu 2:10"
+       },
+       "sefaria": "Rashi on Jeremiah 2:10",
+       "citation": "כִּתִּיִּים עוֹבְדִים לַמַּיִם, וְקֵדָרִיִּים עוֹבְדִים לָאֵשׁ",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 2:13",
+        "en": "Yirmiyahu 2:13"
+       },
+       "sefaria": "Jeremiah 2:13",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "כִּֽי־שְׁתַּ֥יִם רָע֖וֹת עָשָׂ֣ה עַמִּ֑י אֹתִ֨י עָזְב֜וּ מְק֣וֹר ׀ מַ֣יִם חַיִּ֗ים לַחְצֹ֤ב לָהֶם֙ בֹּאר֔וֹת בֹּארֹת֙ נִשְׁבָּרִ֔ים",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rachi sur Yirmeyahou 2:13",
+        "en": "Rashi on Yirmiyahu 2:13"
+       },
+       "sefaria": "Rashi on Jeremiah 2:13",
+       "citation": "אִם הֵמִירוּ יִרְאָתָם בְּכַיּוֹצֵא בָּהּ, יֵשׁ כָּאן רָעָה אַחַת; וְעַכְשָׁיו שֶׁאוֹתִי עָזְבוּ, שֶׁאֲנִי מְקוֹר מַיִם חַיִּים [...] הֲרֵי שְׁתַּיִם רָעוֹת",
+       "version": "Sefaria Vocalized Edition",
+       "licence": "CC0"
+      }
+     ]
+    },
+    {
+     "fr": "Quand Roch 'Hodech Av tombe un Chabbat, les rites ne lisent pas la même haftara. Les Edot hamizra'h lisent « Chim'ou » : la Guemara faisait lire « Vos néoménies et vos fêtes, Mon âme les hait »{a}, mais on lit « Chim'ou », selon l'usage des trois haftarot de malheur avant Ticha beAv{b}, et tel est l'usage dans la plupart des lieux{c}. Ashkenaz et Sfard lisent « Hachamayim kis'i » (Yecha'yahou 66){d} : certains disent de la lire, et c'est l'essentiel là où il n'y a pas d'usage{e} ; en certains lieux on lit « Chim'ou »{d}.",
+     "en": "When Rosh Chodesh Av falls on Shabbat, the rites do not read the same haftara. Edot HaMizrach read \"Shimu\": the Gemara had \"Your new moons and your festivals My soul hates\" read{a}, but \"Shimu\" is read, following the custom of the three haftarot of affliction before Tisha BeAv{b}, and this is the custom in most places{c}. Ashkenaz and Sfard read \"Hashamayim kis'i\" (Yeshayahu 66){d}: some say it is read, and this is the main view where there is no custom{e}; in some places \"Shimu\" is read{d}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Meguila 31b",
+        "en": "Megillah 31b"
+       },
+       "sefaria": "Megillah 31b:1",
+       "citation": "רֹאשׁ חֹדֶשׁ אָב שֶׁחָל לִהְיוֹת בְּשַׁבָּת, מַפְטִירִין ״חׇדְשֵׁיכֶם וּמוֹעֲדֵיכֶם שָׂנְאָה נַפְשִׁי",
+       "version": "William Davidson Edition - Vocalized Aramaic",
+       "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Tossafot sur Meguila 31b",
+        "en": "Tosafot on Megillah 31b"
+       },
+       "sefaria": "Tosafot on Megillah 31b:1:1",
+       "citation": "ואין אנו עושין כן אלא מפטיר בירמיה שמעו דבר ה' [...] והטעם לפי שאנו נוהגין על פי הפסיקתא לומר ג' דפורענותא קודם תשעה באב",
+       "version": "Vilna Edition",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Kaf ha'Haïm, Ora'h 'Haïm 425:14",
+        "en": "Kaf HaChayim, Orach Chaim 425:14"
+       },
+       "sefaria": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 425:14:1",
+       "citation": "אבל ר\"ח אב שחל להיות בשבת מפטירין שמעו. וכן נוהגין ברוב המקומות",
+       "version": "Kaf Hachayim, Orach Chayim vol. V-VIII, Jerusalem 1910-1933",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Kitzour Choul'han Aroukh 122:6",
+        "en": "Kitzur Shulchan Aruch 122:6"
+       },
+       "sefaria": "Kitzur Shulchan Arukh 122:6",
+       "citation": "חָל רֹאשׁ חֹדֶשׁ אָב לִהְיוֹת בַּשַׁבָּת, מַפְטִירִין הַשָּׁמַיִם כִּסְאִי. וְיֵשׁ מְקוֹמוֹת שֶׁמַּפְטִירִין שִׁמְעוּ",
+       "version": "Torat Emet 357",
+       "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Rema, Choul'han Aroukh, Ora'h 'Haïm 425:1",
+        "en": "Rema, Shulchan Aruch, Orach Chaim 425:1"
+       },
+       "sefaria": "Shulchan Arukh, Orach Chayim 425:1",
+       "citation": "אבל ראש חדש אב שחל להיות בשבת מפטירין שמעו [...] וי\"א השמי' כסאי וכן עיקר במקום שאין מנהג",
+       "version": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+       "licence": "Public Domain"
+      }
+     ]
+    },
+    {
+     "fr": "Les rites ne terminent pas la haftara au même verset : Ashkenaz et Sfard y ajoutent « N'est-ce pas désormais que tu M'appelles : mon Père, Tu es le guide de ma jeunesse ? »{a} ; les Edot hamizra'h, « Si tu reviens, Israël, c'est vers Moi que tu reviendras »{b}, et quand ce Chabbat est Roch 'Hodech, le premier verset de « Le ciel est Mon trône »{c} et le verset « chaque mois à sa néoménie, chaque Chabbat à son Chabbat »{d}.",
+     "en": "The rites do not end the haftara at the same verse: Ashkenaz and Sfard add \"Have you not from now on called Me: my Father, You are the guide of my youth?\"{a}; Edot HaMizrach add \"If you return, Israel, to Me you shall return\"{b}, and when that Shabbat is Rosh Chodesh, the first verse of \"The heaven is My throne\"{c} and the verse \"every month on its new moon, every Shabbat on its Shabbat\"{d}.",
+     "sources": [
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 3:4",
+        "en": "Yirmiyahu 3:4"
+       },
+       "sefaria": "Jeremiah 3:4",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "הֲל֣וֹא מֵעַ֔תָּה [...] לִ֖י אָבִ֑י אַלּ֥וּף נְעֻרַ֖י אָֽתָּה",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yirmeyahou 4:1",
+        "en": "Yirmiyahu 4:1"
+       },
+       "sefaria": "Jeremiah 4:1",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "אִם־תָּשׁ֨וּב יִשְׂרָאֵ֧ל [...] אֵלַ֖י תָּשׁ֑וּב",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yecha'yahou 66:1",
+        "en": "Yeshayahu 66:1"
+       },
+       "sefaria": "Isaiah 66:1",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "הַשָּׁמַ֣יִם כִּסְאִ֔י וְהָאָ֖רֶץ הֲדֹ֣ם רַגְלָ֑י",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Yecha'yahou 66:23",
+        "en": "Yeshayahu 66:23"
+       },
+       "sefaria": "Isaiah 66:23",
+       "version": "Tanach with Ta'amei Hamikra",
+       "citation": "וְהָיָ֗ה מִֽדֵּי־חֹ֙דֶשׁ֙ בְּחָדְשׁ֔וֹ וּמִדֵּ֥י שַׁבָּ֖ת בְּשַׁבַּתּ֑וֹ",
+       "licence": "Public Domain"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

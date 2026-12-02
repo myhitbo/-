@@ -263,10 +263,23 @@ test('le contexte de la haftara : trouvé par son origine et son premier passage
   const h = w.SM_G().haftara;
   assert.equal(h.hasContexte, true);
   assert.deepEqual(Array.from(h.contexte, (c) => c.text), ['Phrase une.', 'Phrase deux.']);
-  assert.deepEqual({ ...h.contexte[0].sources[0] }, { ref: 'Rachi sur Ovadia 1:1', citation: 'עֹבַדְיָה', hasCitation: true, lien: 'https://www.sefaria.org/Rashi_on_Obadiah_1:1?lang=he' });
-  assert.deepEqual({ ...h.contexte[1].sources[0] }, { ref: 'Auteur, Titre', citation: '', hasCitation: false, lien: 'https://exemple.org/x' });
+  assert.deepEqual({ ...h.contexte[0].sources[0] }, { ref: 'Rachi sur Ovadia 1:1', citation: 'עֹבַדְיָה', hasCitation: true, note: '', lien: 'https://www.sefaria.org/Rashi_on_Obadiah_1:1?lang=he' });
+  assert.deepEqual({ ...h.contexte[1].sources[0] }, { ref: 'Auteur, Titre', citation: '', hasCitation: false, note: '', lien: 'https://exemple.org/x' });
+  // Sans marque de note, la phrase est d'un seul morceau.
+  assert.deepEqual([h.contexte[0].notes, Array.from(h.contexte[0].segs, (g) => `${g.t}|${g.sup}`)], [false, ['Phrase une.|']]);
   etat.lang = 'en';
   assert.deepEqual(Array.from(w.SM_G().haftara.contexte, (c) => c.text), ['Sentence one.', 'Sentence two.']);
+  // Les notes (essai du point 56) : {a}, {b}… appellent la première, la deuxième source ; deux notes qui se touchent se lisent « b, c ».
+  const src = (fr) => ({ genre: 'classique', ref: { fr, en: fr }, sefaria: 'Obadiah 1:1', citation: 'עֹבַדְיָה' });
+  const notes = { contextes: [{ id: 'essai', occasions: ['VAYISHLACH'], passages: ['Obadiah 1:1-1:21'], phrases: [
+    { fr: 'Début{a} ; milieu{b}{c}. Fin.', en: 'Start{a}; middle{b}{c}. End.', sources: [src('Un'), src('Deux'), src('Trois')] },
+    { fr: 'Tout à la fin{a}', en: 'All at the end{a}', sources: [src('Un')] },
+  ] }] };
+  w.SM_DATA('contexte', notes); etat.lang = 'fr';
+  const n = w.SM_G().haftara.contexte;
+  assert.deepEqual(Array.from(n[0].segs, (g) => `${g.t}|${g.sup}`), ['Début|a', ' ; milieu|b, c', '. Fin.|']);
+  assert.deepEqual([n[0].text, n[0].notes, Array.from(n[0].sources, (q) => `${q.note} ${q.ref}`)], ['Début ; milieu. Fin.', true, ['a Un', 'b Deux', 'c Trois']]);
+  assert.deepEqual(Array.from(n[1].segs, (g) => `${g.t}|${g.sup}`), ['Tout à la fin|a']);
   // Une autre semaine, une autre haftara : pas de contexte pour elle.
   const autre = application({}, '2026-12-15');
   autre.w.SM_DATA('contexte', essai);

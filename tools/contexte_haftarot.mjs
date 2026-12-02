@@ -12,7 +12,8 @@
 //                                              ou de lecture spéciale (data/lecture_torah.json, « lectures »)
 //     "passages": ["Obadiah 1:1-1:21"],        le premier passage de la haftara, sous chaque forme selon le rite
 //     "phrases": [                             4 à 6 phrases
-//       { "fr": "…", "en": "…",
+//       { "fr": "…", "en": "…",                 une phrase peut appeler ses sources par des notes : « …les idoles{a} ; … »,
+//                                              {a} la première source, {b} la deuxième… (essai, docs/essai-notes/)
 //         "sources": [                         au moins une par phrase
 //           { "genre": "classique", "ref": { "fr": "Rachi sur Ovadia 1:1", "en": "Rashi on Ovadia 1:1" },
 //             "sefaria": "Rashi on Obadiah 1:1", "version": "Sefaria Vocalized Edition", "licence": "CC0",
@@ -145,6 +146,15 @@ export function controle(fichier, donnees) {
         else for (const nom of nomsInterdits(ph[langue], langue)) dit(c, `${ou} (${langue}) : nom interdit « ${nom} »`);
       }
       if (!Array.isArray(ph.sources) || !ph.sources.length) dit(c, `${ou} : sans source`);
+      // Les notes (essai du point 56) : {a}, {b}… appellent la première, la deuxième source de la phrase. Une phrase qui
+      // en porte les porte dans les deux langues, dans l'ordre, et appelle chacune de ses sources.
+      const appels = ['fr', 'en'].map((langue) => [...new Set([...(ph[langue] ?? '').matchAll(/\{([a-z])\}/g)].map((m) => m[1]))].join(''));
+      if (appels[0] || appels[1]) {
+        const attendu = 'abcdefghijklmnopqrstuvwxyz'.slice(0, (ph.sources ?? []).length);
+        if (appels[0] !== appels[1]) dit(c, `${ou} : les notes diffèrent entre le français (${appels[0]}) et l'anglais (${appels[1]})`);
+        if (appels[0] !== attendu) dit(c, `${ou} : notes « ${appels[0]} », attendu « ${attendu} » (chaque source appelée, dans l'ordre)`);
+      }
+      for (const langue of ['fr', 'en']) if (/[{}]/.test((ph[langue] ?? '').replace(/\{[a-z]\}/g, ''))) dit(c, `${ou} (${langue}) : accolade hors d'une note`);
       for (const s of ph.sources ?? []) {
         for (const langue of ['fr', 'en']) {
           if (!s.ref?.[langue]?.trim()) dit(c, `${ou} : référence ${langue} absente`);

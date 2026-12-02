@@ -219,8 +219,22 @@
     const C = lue('contexte'); if (!C || !h || !h.premier) return null;
     const c = C.contextes.find(x => x.occasions.indexOf(h.origine) >= 0 && x.passages.indexOf(h.premier) >= 0); if (!c) return null;
     const en = NOMS[get('lang')] === 'en' || get('lang') === 'he', lg = en ? 'en' : 'fr';
-    return c.phrases.map(ph => ({ text: ph[lg], sources: ph.sources.map(s => ({ ref: s.ref[lg], citation: s.citation || '', hasCitation: !!s.citation,
-      lien: s.genre === 'classique' ? 'https://www.sefaria.org/' + encodeURI(s.sefaria.replace(/ /g, '_')) + '?lang=he' : s.url })) }));
+    return c.phrases.map(ph => { const sg = segments(ph[lg]), notes = sg.some(g => g.sup);
+      return { text: sg.map(g => g.t).join(''), segs: sg, notes, sources: ph.sources.map((s, k) => ({ ref: s.ref[lg], citation: s.citation || '', hasCitation: !!s.citation, note: notes ? LETTRES[k] : '',
+        lien: s.genre === 'classique' ? 'https://www.sefaria.org/' + encodeURI(s.sefaria.replace(/ /g, '_')) + '?lang=he' : s.url })) }; });
+  }
+  /* Une phrase peut appeler ses sources par des notes ({a}, {b}… : la première, la deuxième source ; essai du point 56,
+     docs/essai-notes/) : [{ t, sup }], le texte puis les lettres qui le suivent (« b, c » quand deux notes se touchent).
+     Sans marque, la phrase est un seul morceau, comme avant. */
+  const LETTRES = 'abcdefghijklmnopqrstuvwxyz';
+  function segments(texte) {
+    const out = []; let m, i = 0; const re = /\{([a-z])\}/g;
+    while ((m = re.exec(texte))) {
+      const t = texte.slice(i, m.index); i = re.lastIndex;
+      if (!t && out.length && out[out.length - 1].sup) out[out.length - 1].sup += ', ' + m[1]; else out.push({ t, sup: m[1] });
+    }
+    if (i < texte.length || !out.length) out.push({ t: texte.slice(i), sup: '' });
+    return out;
   }
 
   /* Ce qu'il faut charger pour lire une semaine : le texte et le Targoum de son livre, et les livres de la haftara */
