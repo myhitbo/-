@@ -80,7 +80,7 @@
   /* Sans les données embarquées (web/data/, écrites par tools/construit_donnees.js), rien à lire : on le dit. */
   function absentes() {
     if (cur && cur.componentWillUnmount) cur.componentWillUnmount(); cur = null;
-    root().innerHTML = '<div style="max-width:520px;margin:0 auto;padding:48px 24px;font:16px/1.5 Inter,sans-serif;color:#1C1A17"><h1 style="font:500 28px Newsreader,Georgia,serif;margin:0 0 12px">Textes absents</h1><p>Les textes de la paracha ne sont pas dans cette copie de l’application.</p><p style="color:#6B645A;font-size:14px">Pour les construire : <code>node tools/construit_donnees.js</code></p></div>';
+    root().innerHTML = '<div style="max-width:520px;margin:0 auto;padding:48px 24px;font:16px/1.5 Inter,sans-serif;color:#1C1A17"><h1 style="font:500 28px Newsreader,Georgia,serif;margin:0 0 12px">Textes absents</h1><p>Les textes de la Paracha ne sont pas dans cette copie de l’application.</p><p style="color:#6B645A;font-size:14px">Pour les construire : <code>node tools/construit_donnees.js</code></p></div>';
   }
   /* Le texte est embarqué mais lu à la demande, livre par livre : l'écran qui le lit attend son chargement. */
   let tour = 0;

@@ -49,7 +49,7 @@ test('jeudi 26/11/2026 : Vayichla\'h, ses 7 alyot, la haftara d\'Ovadia', () => 
   assert.deepEqual([G.parasha, G.parashaHe, G.parashaRef], ['Vayichla’h', 'וישלח', 'Berèchit 32:4 – 36:43']);
   assert.deepEqual(Array.from(s.alyot, (a) => `${a.name} ${a.verses} ${a.count}`), ['Rishon 32:4 – 13 10', 'Sheni 32:14 – 30 17', 'Shlishi 32:31 – 33:5 8', "Revi'i 33:6 – 20 15", 'Hamishi 34:1 – 35:11 42', 'Shishi 35:12 – 36:19 37', "Shvi'i 36:20 – 43 24"]);
   assert.equal(s.parashaIndex, 7); // la 8e paracha de l'année (écran Année)
-  assert.deepEqual([G.haftara.ref, G.haftara.rite, G.haftara.hasReason, G.haftara.hasExtra], ['Ovadia 1:1–21', "Edot hamizra'h", false, false]);
+  assert.deepEqual([G.haftara.ref, G.haftara.rite, G.haftara.hasReason, G.haftara.hasExtra], ['Ovadia 1:1–21', "Edot haMizra'h", false, false]);
   assert.match(G.candleLine, /^Allumage vendredi à 16:\d\d · Paris/);
   assert.deepEqual(Array.from(w.SM_NEXT(), (n) => n.name), ['Vayéchev', 'Mikets', 'Vayigach']);
   // Le lecteur : chaque verset deux fois, puis le Targoum.

@@ -18,11 +18,11 @@ function riche(el, html) {
 
 /* ---------- Halakhot de Chnayim mikra ---------- */
 const T = {
-  fr: { back: 'Retour', cap: 'Halakhot', title: 'Les lois de Chnayim mikra', draft: 'Chaque citation a été relue à sa source. Le texte de chaque halakha a ensuite été relu contre ses sources par une seconde relecture automatique (26/11/2026). Il n’a pas été relu par un rav.',
-    rav: 'Ce recueil ne tranche rien : chaque question pratique se pose à un rav.', filter: 'Rite', mine: 'Mon rite', all: 'Tous les rites', n: 'halakhot', src: 'Sources en hébreu', hide: 'Masquer les sources', wait: 'Chargement…',
+  fr: { back: 'Retour', cap: 'Halakhot', title: 'Les lois de Chnayim Mikra', draft: 'Chaque citation a été relue à sa source. Le texte de chaque Halakha a ensuite été relu contre ses sources par une seconde relecture automatique (26/11/2026). Il n’a pas été relu par un Rav.',
+    rav: 'Ce recueil ne tranche rien : chaque question pratique se pose à un Rav.', filter: 'Rite', mine: 'Mon rite', all: 'Tous les rites', n: 'Halakhot', src: 'Sources en hébreu', hide: 'Masquer les sources', wait: 'Chargement…',
     more: 'Lire la suite', less: 'Réduire', lic: 'Sources et licences', chapters: 'Chapitres', refs: 'Références',
-    rites: { edot: 'Edot hamizra’h', sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: '’Habad' } },
-  en: { back: 'Back', cap: 'Halacha', title: 'The laws of Shnayim mikra', draft: 'Every quotation was re-read at its source. The text of each law was then checked against its sources by a second automatic review (26 Nov 2026). It has not been reviewed by a rabbi.',
+    rites: { edot: 'Edot haMizra’h', sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: '’Habad' } },
+  en: { back: 'Back', cap: 'Halacha', title: 'The laws of Shnayim Mikra', draft: 'Every quotation was re-read at its source. The text of each law was then checked against its sources by a second automatic review (26 Nov 2026). It has not been reviewed by a rabbi.',
     rav: 'This collection decides nothing: for a practical question, ask a rabbi.', filter: 'Rite', mine: 'My rite', all: 'All rites', n: 'laws', src: 'Hebrew sources', hide: 'Hide sources', wait: 'Loading…',
     more: 'Read more', less: 'Show less', lic: 'Sources and licences', chapters: 'Chapters', refs: 'References',
     rites: { edot: 'Edot HaMizrach', sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: 'Chabad' } },

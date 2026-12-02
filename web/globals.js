@@ -7,7 +7,7 @@
   const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
   const HEB = ['רִאשׁוֹן', 'שֵׁנִי', 'שְׁלִישִׁי', 'רְבִיעִי', 'חֲמִישִׁי', 'שִׁשִּׁי', 'שְׁבִיעִי'];
   const JOURS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Shabbat'];
-  const RITES = { edot: "Edot hamizra'h", sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: "'Habad" };
+  const RITES = { edot: "Edot haMizra'h", sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: "'Habad" };
   const FALLBACK = { parasha: '—', parashaHe: '', parashaRef: 'Données absentes' };
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -285,7 +285,7 @@
     const d = new Date(s.t), todayIso = localISO(s.t, c.tz);
     const out = { parasha: w.parasha, parashaHe: w.parashaHe, parashaRef: w.parashaRef, readParasha: R.parasha, readIso: R.shabbatISO || '',
       date: cap(DAYS[dow(todayIso)]) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()], alyaName: i >= 7 ? 'Haftara' : (NAMES[i] || NAMES[0]), doneTitle: i >= 7 ? 'Haftara terminée' : (NAMES[i] || NAMES[0]) + ' terminé',
-      afterText: (i >= 7 ? 'La haftara est lue. ' : '') + (next ? 'Prochaine alya : ' + next + '.' : 'La paracha est terminée. Shabbat Shalom !'), cityName: c.name, place: isIL() ? 'Israël' : 'Diaspora' };
+      afterText: (i >= 7 ? 'La Haftara est lue. ' : '') + (next ? 'Prochaine Alya : ' + next + '.' : 'La Paracha est terminée. Shabbat Shalom !'), cityName: c.name, place: isIL() ? 'Israël' : 'Diaspora' };
     /* Haftara de la semaine, selon le rite : lue une fois, sans Targoum, hors des 7 alyot */
     const hf = s.cur && s.cur.haftara && s.cur.haftara.parts.length ? s.cur.haftara : null;
     out.hasHaftara = !!hf;
@@ -296,7 +296,7 @@
     const VW = (() => { const st = hochaanaRabba(); return st ? vezotWeek(st) : null; })();
     out.hasVezot = !!(VW && VW.alyot);
     if (out.hasVezot) { const n = progN(VW), min = VW.alyot.reduce((a, x) => a + x.min, 0);
-      out.vezot = { name: VW.parasha, he: VW.parashaHe, ref: VW.parashaRef, n, done: n >= 7, label: n >= 7 ? 'lue' : n ? n + '/7 alyot lues' : '7 alyot, ' + min + ' min',
+      out.vezot = { name: VW.parasha, he: VW.parashaHe, ref: VW.parashaRef, n, done: n >= 7, label: n >= 7 ? 'lue' : n ? n + '/7 Alyot lues' : '7 Alyot, ' + min + ' min',
         href: 'V2-Lecteur.dc.html?par=' + VW.shabbatISO + '&alya=' + Math.min(6, n) }; }
     /* La Meguila du jour (ou de demain, un Chabbat ou un Yom tov) : le texte entier, une fois */
     const MG = meguilaProposee();
@@ -330,7 +330,7 @@
     const st = simhatTorah(todayIso, 1, isIL()), stPrev = simhatTorah(todayIso, -1, isIL());
     const p = progAll(); const avail = {}; weeks().forEach(x => avail[x.shabbatISO] = x);
     out.carnet = Object.keys(p).sort().filter(iso => p[iso].n < 7 && (!s.cur || iso < s.cur.shabbatISO) && (!out.prev || iso !== P.shabbatISO) && (!stPrev || iso > stPrev))
-      .map(iso => ({ name: p[iso].name, n: p[iso].n, label: p[iso].n + '/7 alyot', href: avail[iso] && avail[iso].alyot ? 'V2-Lecteur.dc.html?par=' + iso + '&alya=' + Math.min(6, p[iso].n) : '', canRead: !!(avail[iso] && avail[iso].alyot) }));
+      .map(iso => ({ name: p[iso].name, n: p[iso].n, label: p[iso].n + '/7 Alyot', href: avail[iso] && avail[iso].alyot ? 'V2-Lecteur.dc.html?par=' + iso + '&alya=' + Math.min(6, p[iso].n) : '', canRead: !!(avail[iso] && avail[iso].alyot) }));
     out.hasCarnet = out.carnet.length > 0;
     out.stLabel = st ? "avant Sim'hat Torah (" + dayLabel(st, 1) + ')' : "avant Sim'hat Torah";
     /* Série : semaines terminées d'affilée */
