@@ -21,7 +21,7 @@ function lettres(n) {
 }
 
 test('le livre a ses trois titres et ses neuf chapitres, et l\'application le charge tel quel', () => {
-  assert.deepEqual(livre.titre, { he: 'הלכות שנים מקרא ואחד תרגום', fr: 'Chnayim mikra\u00a0: les halakhot', en: 'Shnayim mikra: the laws' });
+  assert.deepEqual(livre.titre, { he: 'הלכות שנים מקרא ואחד תרגום', fr: 'Chnayim Mikra\u00a0: les Halakhot', en: 'Shnayim Mikra: the laws' });
   assert.equal(livre.sections.length, 9); // l'introduction et huit chapitres de halakhot
   for (const s of livre.sections) assert.ok(s.titre && s.titre_fr && s.titre_en, s.titre);
   const { fichiers } = require('../tools/construit_donnees.js');
@@ -54,7 +54,7 @@ test('chaque halakha a son hébreu, son français, son anglais, ses références
 
 test('une suite repliée a son titre et son texte dans les trois langues, et son hébreu', () => {
   const avecSuite = halakhot.filter((h) => h.plus);
-  // La formule « Léchem yi'houd » du Kaf ha'Haïm : gardée pour tous, repliée (décision du propriétaire, 26/11/2026).
+  // La formule « Léchem Yi'houd » du Kaf ha'Haïm : gardée pour tous, repliée (décision du propriétaire, 26/11/2026).
   assert.deepEqual(avecSuite.map((h) => h.id), ['chm-04']);
   for (const h of avecSuite) {
     for (const langue of ['he', 'fr', 'en']) assert.ok(h.plus.titre[langue]?.trim(), `${h.id} titre ${langue}`);
@@ -63,15 +63,15 @@ test('une suite repliée a son titre et son texte dans les trois langues, et son
       assert.ok(!/<(?!\/?(b|small)>|br>)/.test(h.plus[champ]), h.id);
     }
     // Ce qui est replié n'est pas répété dans le texte principal.
-    assert.ok(!h.fr.includes('Léchem yi’houd') && !h.en.includes('Leshem yichud') && !h.t.includes('לשם יחוד'), h.id);
-    assert.ok(h.plus.fr.includes('Léchem yi’houd') && h.plus.en.includes('Leshem yichud') && h.plus.t.includes('לשם יחוד'), h.id);
+    assert.ok(!h.fr.includes('Léchem Yi’houd') && !h.en.includes('Leshem Yichud') && !h.t.includes('לשם יחוד'), h.id);
+    assert.ok(h.plus.fr.includes('Léchem Yi’houd') && h.plus.en.includes('Leshem Yichud') && h.plus.t.includes('לשם יחוד'), h.id);
     assert.ok(table.halakhot.find((l) => l.id === h.id).references.some((r) => r.replie && h.plus.t.includes(r.citation)), h.id);
   }
 });
 
 test('le rite se lit en tête de la halakha, dans les trois langues', () => {
   const etiquettes = {
-    sefarade: ['[ספרדים – עדות המזרח]', '[Séfarades – rite Edot hamizra’h]', '[Sephardim – Edot HaMizrach rite]'],
+    sefarade: ['[ספרדים – עדות המזרח]', '[Séfarades – rite Edot haMizra’h]', '[Sephardim – Edot HaMizrach rite]'],
     // 'Habad voit les halakhot d'Ashkenaz et Sfard (décision du propriétaire, 02/12/2026).
     ashkenaze: ['[אשכנזים – נוסח אשכנז, נוסח ספרד וחב״ד]', '[Ashkénazes – rites Ashkenaz, Sfard et ’Habad]', '[Ashkenazim – Ashkenaz, Sfard and Chabad rites]'],
   };
@@ -81,6 +81,18 @@ test('le rite se lit en tête de la halakha, dans les trois langues', () => {
     else for (const e of Object.values(etiquettes).flat()) assert.ok(!textes.some((t) => t.includes(e)), h.id);
   }
   assert.deepEqual(livre.rites, { tous: ['edot', 'sefard', 'ashkenaz', 'habad'], sefarade: ['edot'], ashkenaze: ['ashkenaz', 'sefard', 'habad'] });
+});
+
+test('les mots hébreux prennent une majuscule, en français et en anglais (décision du propriétaire, 02/12/2026)', async () => {
+  const { sansMajuscule } = await import('../tools/contexte_haftarot.mjs');
+  const fautes = [];
+  const tour = (x, langue) => {
+    if (Array.isArray(x)) x.forEach((y) => tour(y, langue));
+    else if (x && typeof x === 'object') for (const [k, v] of Object.entries(x)) tour(v, ['fr', 'en'].includes(k) ? k : k === 'titre_fr' ? 'fr' : k === 'titre_en' ? 'en' : langue);
+    else if (typeof x === 'string' && langue) for (const mot of sansMajuscule(x, langue)) fautes.push(`${langue} « ${mot} » : ${x.slice(0, 60)}`);
+  };
+  tour(livre, null);
+  assert.deepEqual(fautes, []);
 });
 
 test('la table de vérification suit le livre, citation par citation', () => {
