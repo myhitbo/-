@@ -7,7 +7,7 @@
   const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
   const HEB = ['רִאשׁוֹן', 'שֵׁנִי', 'שְׁלִישִׁי', 'רְבִיעִי', 'חֲמִישִׁי', 'שִׁשִּׁי', 'שְׁבִיעִי'];
   const JOURS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Shabbat'];
-  const RITES = { edot: "Edot hamizra'h", sefard: 'Sfard', ashkenaz: 'Ashkenaz' };
+  const RITES = { edot: "Edot hamizra'h", sefard: 'Sfard', ashkenaz: 'Ashkenaz', habad: "'Habad" };
   const FALLBACK = { parasha: '—', parashaHe: '', parashaRef: 'Données absentes' };
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 

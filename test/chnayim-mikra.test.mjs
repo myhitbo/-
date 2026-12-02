@@ -72,14 +72,15 @@ test('une suite repliée a son titre et son texte dans les trois langues, et son
 test('le rite se lit en tête de la halakha, dans les trois langues', () => {
   const etiquettes = {
     sefarade: ['[ספרדים – עדות המזרח]', '[Séfarades – rite Edot hamizra’h]', '[Sephardim – Edot HaMizrach rite]'],
-    ashkenaze: ['[אשכנזים – נוסח אשכנז ונוסח ספרד]', '[Ashkénazes – rites Ashkenaz et Sfard]', '[Ashkenazim – Ashkenaz and Sfard rites]'],
+    // 'Habad voit les halakhot d'Ashkenaz et Sfard (décision du propriétaire, 02/12/2026).
+    ashkenaze: ['[אשכנזים – נוסח אשכנז, נוסח ספרד וחב״ד]', '[Ashkénazes – rites Ashkenaz, Sfard et ’Habad]', '[Ashkenazim – Ashkenaz, Sfard and Chabad rites]'],
   };
   for (const h of halakhot) {
     const textes = [h.t, h.fr, h.en];
     if (etiquettes[h.rite]) textes.forEach((t, k) => assert.ok(t.split('</b>')[1].startsWith(` <small>${etiquettes[h.rite][k]}</small>`), h.id));
     else for (const e of Object.values(etiquettes).flat()) assert.ok(!textes.some((t) => t.includes(e)), h.id);
   }
-  assert.deepEqual(livre.rites, { tous: ['edot', 'sefard', 'ashkenaz'], sefarade: ['edot'], ashkenaze: ['ashkenaz', 'sefard'] });
+  assert.deepEqual(livre.rites, { tous: ['edot', 'sefard', 'ashkenaz', 'habad'], sefarade: ['edot'], ashkenaze: ['ashkenaz', 'sefard', 'habad'] });
 });
 
 test('la table de vérification suit le livre, citation par citation', () => {

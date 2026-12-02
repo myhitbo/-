@@ -13,7 +13,7 @@
   },
   "coutumes": {
    "edot": "Choul'han Aroukh et Kitsour Yalkout Yossef : haftarot séfarades d'hebcal (« seph ») et les écarts écrits dans l'outil, chacun avec sa source (alyot_edot, haftara_edot).",
-   "sefard": "Noussa'h Sfard : les lectures et les haftarot d'Ashkenaz. Le noussa'h Sfard (Siddour Sefard, Metsoudah et Torat Emet, celui de l'application) est le siddour des communautés 'hassidiques, ashkénazes de coutume : il change le texte des prières, pas l'usage de la lecture (Encyclopédie Daat, « נוסח ספרד בתפילה » : « נוסח הוצאת ספר תורה והכנסת ספר תורה כמו בנוסח אשכנז » ; hebcal ne distingue, parmi les 'hassidim, que Habad, noussa'h Ari, pour quelques haftarot ; Miqra al pi ha-Massora, « ויבינו במקרא/הפטרות », Wikisource, nomme de même Habad seul). Les variantes Habad ne sont pas reprises.",
+   "sefard": "Noussa'h Sfard : les lectures et les haftarot d'Ashkenaz. Le noussa'h Sfard (Siddour Sefard, Metsoudah et Torat Emet, celui de l'application) est le siddour des communautés 'hassidiques, ashkénazes de coutume : il change le texte des prières, pas l'usage de la lecture (Encyclopédie Daat, « נוסח ספרד בתפילה » : « נוסח הוצאת ספר תורה והכנסת ספר תורה כמו בנוסח אשכנז » ; hebcal ne distingue, parmi les 'hassidim, que Habad, noussa'h Ari, pour quelques haftarot ; Miqra al pi ha-Massora, « ויבינו במקרא/הפטרות », Wikisource, nomme de même Habad seul). Les variantes Habad forment un quatrième rite, « habad » (décision du propriétaire, 02/12/2026) : les lectures et les haftarot d'Ashkenaz, sauf les trois haftarot qu'hebcal donne en propre à Habad (Tsav, Behar, Chabbat ha'Hodech).",
    "ashkenaz": "hebcal, sauf Israël à 'Hol hamoèd Souccot (les quatre montées lisent le sacrifice du jour) et Pessa'h commençant un jeudi en Israël (קדש, בכספא, במדברא du dimanche au mardi)."
   },
   "forme": "parachiot : clés de l'énumération Parsha de KosherJava ; alyot/semaine : [montée, livre, début, fin] ; haftara : [[livre, début, fin]…] (Ashkenaz et Sfard), haftara_edot quand elle diffère, [] : pas de haftara ; alyot_edot de même. lectures : clés d'hebcal (holiday-readings.json), alias : une autre lecture dont on reprend montées et haftara."
@@ -2416,6 +2416,18 @@
      "9:22",
      "9:23"
     ]
+   ],
+   "haftara_habad": [
+    [
+     "Jeremiah",
+     "7:21",
+     "7:28"
+    ],
+    [
+     "Jeremiah",
+     "9:22",
+     "9:23"
+    ]
    ]
   },
   "SHMINI": {
@@ -3031,6 +3043,13 @@
      "Jeremiah",
      "32:6",
      "32:27"
+    ]
+   ],
+   "haftara_habad": [
+    [
+     "Jeremiah",
+     "32:6",
+     "32:22"
     ]
    ]
   },
@@ -9193,6 +9212,13 @@
      "45:18",
      "46:15"
     ]
+   ],
+   "haftara_habad": [
+    [
+     "Ezekiel",
+     "45:18",
+     "46:16"
+    ]
    ]
   },
   "Shabbat HaChodesh (on Rosh Chodesh)": {
@@ -9237,6 +9263,13 @@
      "Isaiah",
      "66:23",
      "66:23"
+    ]
+   ],
+   "haftara_habad": [
+    [
+     "Ezekiel",
+     "45:18",
+     "46:16"
     ]
    ]
   },

@@ -18,9 +18,10 @@ const fichier = lis('contexte_haftarot.json');
 test('chaque contexte écrit respecte la forme, les sources acceptées et les noms hébreux', () => {
   const { erreurs, manquantes, couvertes, total } = controle(fichier, donnees);
   assert.deepEqual(erreurs, []);
-  // Les haftarot que l'application peut afficher : origine et premier passage, tous rites. 106 depuis le 01/12/2026 :
-  // à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי » (décision du propriétaire).
-  assert.equal(total, 106);
+  // Les haftarot que l'application peut afficher : origine et premier passage, tous rites. 106 depuis le 01/12/2026
+  // (à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי ») ; 110 depuis le 02/12/2026, avec le rite
+  // 'Habad et ses trois haftarot propres (Tsav, Behar, ha'Hodech, celle-ci aussi à Roch 'Hodech).
+  assert.equal(total, 110);
   assert.equal(couvertes + manquantes.length, total);
   // Tant que la rédaction est en cours, des haftarot restent sans contexte : l'encadré ne s'affiche pas pour elles.
   if (fichier._meta.etat === 'complet') assert.deepEqual(manquantes, []);
@@ -57,7 +58,7 @@ test('les règles du contrôle : sources, noms, liens', () => {
 test('une haftara affichée retrouve son contexte par son origine et son premier passage', () => {
   const vues = affichees(donnees, '2026-11-01', '2027-02-01');
   const cette = [...vues.values()].find((v) => v.origine === 'VAYISHLACH');
-  assert.deepEqual([cette.passage, [...cette.rites].sort()], ['Obadiah 1:1-1:21', ['ashkenaz', 'edot', 'sefard']]);
+  assert.deepEqual([cette.passage, [...cette.rites].sort()], ['Obadiah 1:1-1:21', ['ashkenaz', 'edot', 'habad', 'sefard']]);
   const p = L.parachaSemaine(donnees, '2026-11-26', { nusah: 'edot' });
   assert.equal(p.lecture.haftaraDe, 'VAYISHLACH');
   // Chabbat 'Hanouka : la haftara vient du jour, non de la paracha.

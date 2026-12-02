@@ -8,7 +8,7 @@
 - **Toutes les semaines.** La paracha est calculée pour n'importe quelle date, en Israël ou en diaspora, au lieu des 5 semaines téléchargées.
 - **Jamais de lecture de Yom tov.** Un Chabbat de fête ou de 'Hol hamoed n'a pas de paracha : l'accueil montre la suivante, avec sa date.
 - **Haftara selon le rite.** Nouvelle ligne sur l'accueil ; elle se lit dans le lecteur, une fois, sans Targoum, et ne compte pas dans les 7 alyot. Un Chabbat spécial (Chekalim, Zakhor, Roch 'Hodech, 'Hanouka…) affiche son nom, son maftir et sa haftara. La feuille imprimée la contient aussi.
-- **Réglage « Rite »** (Réglages) : Edot hamizra'h (par défaut), Sfard, Ashkenaz.
+- **Réglage « Rite »** (Réglages) : Edot hamizra'h (par défaut), Sfard, Ashkenaz, et depuis le 02/12/2026 'Habad. Le rite 'Habad lit comme Ashkenaz, sauf trois haftarot que les données d'hebcal donnent en propre à 'Habad : Tsav (Yirmeyahou 7:21-28 puis 9:22-23), Behar (32:6-22) et ha'Hodech (Ye'hezkel 45:18–46:16). Il voit les halakhot d'Ashkenaz et Sfard.
 - **Réglage « Hébreu affiché ×2 / ×1 »** (panneau « Aa » du lecteur) : en ×1, chaque verset n'est affiché qu'une fois, avec le rappel « à lire 2 fois ».
 - **Noms hébreux** des livres et des parachiot, écrits selon la langue : Berèchit / Bereshit / בראשית, Ovadia / Ovadia / עובדיה. L'espagnol suit l'anglais ; le tunisien et le marocain suivent le français.
 - **Écran « Halakhot »** : les 83 halakhot en 8 chapitres, filtrées par rite. Depuis le 01/12/2026 : une carte par halakha (numéro, rite, titre, aperçu avec « Lire la suite », références en pastilles), des pastilles de chapitre qui restent en haut de l'écran, une introduction courte avec « Sources et licences » repliées, et les sources en hébreu en un bloc par citation.

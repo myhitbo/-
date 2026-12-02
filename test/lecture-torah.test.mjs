@@ -127,6 +127,32 @@ test('Sfard : les lectures et les haftarot d\'Ashkenaz, chaque jour et à chaque
   }
 });
 
+test('\'Habad : les lectures d\'Ashkenaz, sauf les trois haftarot qu\'hebcal donne en propre à \'Habad', () => {
+  // Décision du propriétaire (02/12/2026). hebcal : le champ « chabad » de la lecture, quand il existe.
+  const propres = {};
+  for (const iso of jours()) {
+    for (const il of [false, true]) {
+      for (const office of ['chaharit', 'minha']) {
+        const [a] = nous(iso, il, 'ashkenaz', office), [c] = nous(iso, il, 'habad', office);
+        if (!a) { assert.equal(c, undefined, `${iso} ${office}`); continue; }
+        // Les montées sont toujours celles d'Ashkenaz ; seule la haftara peut différer.
+        assert.deepEqual(c.montees, a.montees, `${iso} ${il} ${office}`);
+        if (JSON.stringify(c.haftara) !== JSON.stringify(a.haftara)) propres[c.haftaraDe] = (propres[c.haftaraDe] ?? 0) + 1;
+      }
+      const r = getLeyningOnDate(hd(iso), il);
+      const [c] = nous(iso, il, 'habad');
+      if (r?.chabad) assert.equal(passages(c).split(' | ')[1], segs(r.chabad), `${iso} ${il ? 'Israël' : 'diaspora'}`);
+    }
+  }
+  // De 5786 à 5791, Tsav tombe toujours un Chabbat particulier (Zakhor, Para, haGadol) : sa haftara propre n'y paraît pas.
+  assert.deepEqual(Object.keys(propres).sort(), ['BEHAR', 'Shabbat HaChodesh', 'Shabbat HaChodesh (on Rosh Chodesh)']);
+  const de = (iso) => une(iso, { nusah: 'habad' }).haftara.map((h) => `${h.livre} ${h.debut}-${h.fin}`).join('; ');
+  assert.equal(de('2027-05-22'), 'Jeremiah 32:6-32:22'); // Behar
+  assert.equal(de('2027-04-03'), 'Ezekiel 45:18-46:16'); // Chabbat ha'Hodech
+  assert.equal(de('2043-03-28'), 'Jeremiah 7:21-7:28; Jeremiah 9:22-9:23'); // Tsav, hors Chabbat particulier
+  assert.equal(une('2043-03-28', { nusah: 'ashkenaz' }).haftara.map((h) => `${h.livre} ${h.debut}-${h.fin}`).join('; '), 'Jeremiah 7:21-8:3; Jeremiah 9:22-9:23');
+});
+
 test('Min\'ha des jeûnes et de Kippour : hebcal pour Ashkenaz ; Edot sans haftara, sauf le 9 Av (« שובה ישראל », « מי אל כמוך »)', () => {
   let jeunes = 0;
   for (const iso of jours()) {

@@ -28,7 +28,8 @@
 
   /** Les offices où l'on lit : Cha'harit et Min'ha. */
   const OFFICES = ['chaharit', 'minha'];
-  const NUSAH = ['edot', 'sefard', 'ashkenaz'];
+  // 'habad' : les lectures d'Ashkenaz, sauf les haftarot qu'hebcal donne en propre à 'Habad (haftara_habad dans les données).
+  const NUSAH = ['edot', 'sefard', 'ashkenaz', 'habad'];
 
   /** L'énumération Parsha de KosherJava et de kosher-zmanim, dans l'ordre. */
   const PARSHIOT = ['NONE', 'BERESHIS', 'NOACH', 'LECH_LECHA', 'VAYERA', 'CHAYEI_SARA', 'TOLDOS', 'VAYETZEI',
@@ -293,7 +294,7 @@
 
   /**
    * Les lectures d'un office : [] s'il n'y en a pas. [iso] : la date civile du jour de l'office (Cha'harit
-   * et Min'ha le même jour) ; [office] : 'chaharit' ou 'minha' ; [nusah] : 'edot', 'sefard' ou 'ashkenaz' ;
+   * et Min'ha le même jour) ; [office] : 'chaharit' ou 'minha' ; [nusah] : 'edot', 'sefard', 'ashkenaz' ou 'habad' ;
    * [mukafChoma] : Jérusalem (Pourim le 15).
    */
   function lectures(donnees, iso, office, { enIsrael = false, mukafChoma = false, nusah = 'edot' } = {}) {

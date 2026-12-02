@@ -49,7 +49,7 @@ n'en est recopié ; chaque réponse est résumée, attribuée (auteur, titre, da
 au plus une courte phrase citée.
 
 Pas de psak : chaque halakha dit qui tient quoi ; « rite » dit à qui elle s'adresse
-(tous, sefarade = rite Edot, ashkenaze = rites Ashkenaz et Sfard).
+(tous, sefarade = rite Edot, ashkenaze = rites Ashkenaz, Sfard et 'Habad).
 
 Sorties :
   - data/livre_chnayim_mikra.json : le livre, avec ses sources et licences dans son « _meta »
@@ -422,9 +422,10 @@ def typo_en(t):
 
 ETIQUETTES = {
     "sefarade": {"he": "[ספרדים – עדות המזרח]", "fr": "[Séfarades – rite Edot hamizra'h]", "en": "[Sephardim – Edot HaMizrach rite]"},
-    "ashkenaze": {"he": "[אשכנזים – נוסח אשכנז ונוסח ספרד]", "fr": "[Ashkénazes – rites Ashkenaz et Sfard]", "en": "[Ashkenazim – Ashkenaz and Sfard rites]"},
+    "ashkenaze": {"he": "[אשכנזים – נוסח אשכנז, נוסח ספרד וחב״ד]", "fr": "[Ashkénazes – rites Ashkenaz, Sfard et 'Habad]", "en": "[Ashkenazim – Ashkenaz, Sfard and Chabad rites]"},
 }
-RITES = {"tous": ["edot", "sefard", "ashkenaz"], "sefarade": ["edot"], "ashkenaze": ["ashkenaz", "sefard"]}
+# 'Habad voit les halakhot d'Ashkenaz et Sfard (décision du propriétaire, 02/12/2026).
+RITES = {"tous": ["edot", "sefard", "ashkenaz", "habad"], "sefarade": ["edot"], "ashkenaze": ["ashkenaz", "sefard", "habad"]}
 
 # --- Les halakhot -------------------------------------------------------------------------------
 # H(rite, refs, fr, en) : le français et l'anglais sans numéro ni références (ajoutés ici).
@@ -1138,7 +1139,7 @@ SECTIONS = [
 
 INTRO = {
     "t": ("<b>מבוא</b> הלכות שנים מקרא ואחד תרגום, מלוקטות מן הפוסקים: כל הלכה עם מקורה – דברי הפוסקים בלשונם, ותשובות זמננו בתמצית ובציון מקומן. "
-          "<small>[ספרדים – עדות המזרח]</small> – לבני עדות המזרח; <small>[אשכנזים – נוסח אשכנז ונוסח ספרד]</small> – לנוסח אשכנז ולנוסח ספרד; "
+          "<small>[ספרדים – עדות המזרח]</small> – לבני עדות המזרח; <small>[אשכנזים – נוסח אשכנז, נוסח ספרד וחב״ד]</small> – לנוסח אשכנז, לנוסח ספרד ולחב״ד; "
           "הלכה בלי ציון – לכל העדות. אין כאן הכרעה: כל שאלה למעשה תישאל לרב."
           "<br><small>מקורות: שולחן ערוך עם הגהות הרמ״א, ט״ז ושערי תשובה (מגיני ארץ, למברג תרנ״ג), מגן אברהם, משנה ברורה וביאור הלכה, "
           "באר היטב וקיצור שולחן ערוך (תורת אמת), חיי אדם, אליה רבה, ספר חסידים, מורה באצבע וצפורן שמיר לחיד״א, ט״ז, ש״ך ורבי עקיבא איגר ליורה דעה, "
@@ -1150,7 +1151,7 @@ INTRO = {
           "תשובות הידברות, קו ההלכה הספרדי, בית ההוראה ״הלכה למעשה״ של הרב אופיר מלכא והרב בנימין חותה (כיכר השבת), ״הלכה יומית״ על פי פסקי מרן הרב עובדיה יוסף, "
           "והשיעור השבועי של הראשון לציון הרב דוד יוסף, מחבר ״הלכה ברורה״ (הספר עצמו לא נקרא כאן) – בתמצית ובציון מקומן, לא בהעתקה.</small>"),
     "fr": ("<b>Introduction</b> Les lois de Chnayim mikra véé'had targoum – lire chaque semaine la paracha deux fois dans le texte hébreu et une fois dans la traduction araméenne d'Onkelos –, réunies d'après les décisionnaires : chaque halakha donne sa source, citée en hébreu quand c'est un ouvrage classique, résumée et référencée quand c'est une réponse d'aujourd'hui. "
-           "<small>[Séfarades – rite Edot hamizra'h]</small> : pour qui suit les décisionnaires séfarades ; <small>[Ashkénazes – rites Ashkenaz et Sfard]</small> : pour les rites Ashkenaz et Sfard ; sans indication : pour tous. "
+           "<small>[Séfarades – rite Edot hamizra'h]</small> : pour qui suit les décisionnaires séfarades ; <small>[Ashkénazes – rites Ashkenaz, Sfard et 'Habad]</small> : pour les rites Ashkenaz, Sfard et 'Habad ; sans indication : pour tous. "
            "Ce recueil ne tranche rien : pour une question pratique, on interroge un rav."
            "<br><small>Sources : Choul'han Aroukh avec les gloses du Rema, Taz et Cha'arei Techouva (Maginei Eretz, Lemberg 1893), Maguen Avraham, Michna Beroura et Béour Halakha, Baèr Hétev et Kitsour Choul'han Aroukh (Torat Emet), 'Hayé Adam, Eliya Rabba, Séfer 'Hassidim, Moré beEtsba et Tsiporen Chamir du 'Hida, Taz, Chakh et Rabbi Akiva Eiger sur Yoré Déa, Kaf ha'Haïm (Jérusalem 1910-1933), Ben Ich 'Haï (Wikisource), Rambam (Torat Emet) : domaine public, via Sefaria. "
            "Aroukh haChoul'han : Wikisource, CC BY-SA, via Sefaria. "
@@ -1159,7 +1160,7 @@ INTRO = {
            "Réponses de Hidabroot, de Kav haHalakha haSefaradi, du beit hora'a « Halakha lema'assé » du Rav Ofir Malka et du Rav Binyamin 'Hota (Kikar haChabbat), articles de Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) et cours hebdomadaires du Rav David Yossef, auteur de Halakha Beroura (son livre lui-même n'a pas pu être lu ici) : résumés et référencés, non reproduits. "
            "Français et anglais rédigés par ordinateur d'après les sources ; chaque citation hébraïque a été relue à sa source. Une seconde relecture automatique du français et de l'anglais contre les sources a été faite pour chaque halakha (26/11/2026). Non relus par un rav : pour les sources citées, l'hébreu fait foi.</small>"),
     "en": ("<b>Introduction</b> The laws of Shnayim mikra ve-echad targum – reading the weekly parasha twice in the Hebrew text and once in Onkelos’ Aramaic translation –, gathered from the halachic authorities: each law gives its source, quoted in Hebrew when it is a classical work, summarised with its reference when it is an answer of today. "
-           "<small>[Sephardim – Edot HaMizrach rite]</small>: for those who follow the Sephardi authorities; <small>[Ashkenazim – Ashkenaz and Sfard rites]</small>: for the Ashkenaz and Sfard rites; unmarked: for everyone. "
+           "<small>[Sephardim – Edot HaMizrach rite]</small>: for those who follow the Sephardi authorities; <small>[Ashkenazim – Ashkenaz, Sfard and Chabad rites]</small>: for the Ashkenaz, Sfard and Chabad rites; unmarked: for everyone. "
            "This collection decides nothing: for a practical question, ask a rabbi."
            "<br><small>Sources: Shulchan Aruch with the Rema’s glosses, Taz and Sha’arei Teshuvah (Maginei Eretz, Lemberg 1893), Magen Avraham, Mishnah Berurah and Beur Halacha, Ba’er Hetev and Kitzur Shulchan Aruch (Torat Emet), Chayei Adam, Eliyah Rabbah, Sefer Chasidim, the Chida’s Moreh BeEtzba and Tziporen Shamir, Taz, Shach and Rabbi Akiva Eiger on Yoreh De’ah, Kaf HaChaim (Jerusalem 1910-1933), Ben Ish Chai (Wikisource), Rambam (Torat Emet): public domain, via Sefaria. "
            "Aruch HaShulchan: Wikisource, CC BY-SA, via Sefaria. "

@@ -79,7 +79,9 @@ NOTE_SFARD = (
     "Daat, « נוסח ספרד בתפילה » : « נוסח הוצאת ספר תורה והכנסת ספר תורה כמו בנוסח אשכנז » ; "
     "hebcal ne distingue, parmi les 'hassidim, que Habad, noussa'h Ari, pour quelques haftarot ; "
     "Miqra al pi ha-Massora, « ויבינו במקרא/הפטרות », Wikisource, nomme de même Habad seul). "
-    "Les variantes Habad ne sont pas reprises."
+    "Les variantes Habad forment un quatrième rite, « habad » (décision du propriétaire, 02/12/2026) : "
+    "les lectures et les haftarot d'Ashkenaz, sauf les trois haftarot qu'hebcal donne en propre à Habad "
+    "(Tsav, Behar, Chabbat ha'Hodech)."
 )
 
 
@@ -422,6 +424,13 @@ def haftarot(entree, cle_ashk="haft", cle_seph="seph"):
         out["haftara"] = a
     if s is not None and s != a:
         out["haftara_edot"] = s
+    # 'Habad (décision du propriétaire, 02/12/2026) : la haftara propre à 'Habad quand hebcal en donne une
+    # (champ « chabad ») ; « sameas » renvoie à la haftara d'Ashkenaz, que 'Habad suit partout ailleurs.
+    c = entree.get("chabad")
+    if c is not None and not (isinstance(c, dict) and "sameas" in c):
+        h = segments(c)
+        if h != a:
+            out["haftara_habad"] = h
     return out
 
 
@@ -655,6 +664,9 @@ def construit(aliyot, fetes, numverses):
     MAHAR = [["I Samuel", "20:18", "20:18"], ["I Samuel", "20:42", "20:42"]]
     e = lectures["Shabbat HaChodesh (on Rosh Chodesh)"]
     e["haftara_edot"] = e.get("haftara_edot", e["haftara"]) + HACHAMAYIM
+    # 'Habad : la haftara de ha'Hodech est la même à Roch 'Hodech (hebcal ne la donne que sous « Shabbat HaChodesh »).
+    if "haftara_habad" in lectures["Shabbat HaChodesh"]:
+        e.setdefault("haftara_habad", lectures["Shabbat HaChodesh"]["haftara_habad"])
     # De même, Edot, au Chabbat Chekalim de Roch 'Hodech Adar et au Chabbat de 'Hanouka qui est Roch 'Hodech
     # Tévèt : le premier et le dernier verset de « השמים כסאי » après la haftara (décisions du propriétaire,
     # 01/12/2026, points 1 et 2 de docs/11-points-a-trancher.md ; laissés de côté jusque-là faute de source
