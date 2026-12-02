@@ -15,7 +15,7 @@ import { getLeyningForParsha, getLeyningOnDate } from '@hebcal/leyning';
 import { DATA, DEBUT, FIN, VECTEURS, resume, vecteurs } from '../tools/vecteurs_lecture.mjs';
 
 const require = createRequire(import.meta.url);
-const { ajouteJours, calendrier: calendrierJuif, lectures, parachaApres, versets } = require('../web/lecture.js');
+const { ajouteJours, calendrier: calendrierJuif, lectures, meguila, meguilaProposee, parachaApres, versets } = require('../web/lecture.js');
 const { decoupeTexte } = require('../tools/construit_donnees.js');
 /** calendrier(iso, enIsrael, modernes, mukafChoma), la signature du projet d'origine. */
 const calendrier = (iso, il, _modernes, muk) => calendrierJuif(iso, il, muk);
@@ -455,11 +455,164 @@ test('chaque passage lu de 5786 à 5791 a son texte, vocalisé, avec ses teamim'
   assert.equal(versets('Genesis', '2:3', '2:3', LIVRES.Genesis)[0].fin, 'פ');
 });
 
-test('le texte découpé par livre : les 23 livres, chacun avec ses chapitres', () => {
-  assert.equal(Object.keys(LIVRES).length, 23);
+test('le texte découpé par livre : les 28 livres (Torah, Prophètes des haftarot, cinq Meguilot), chacun avec ses chapitres', () => {
+  assert.equal(Object.keys(LIVRES).length, 28);
   const [l] = lectures(D, '2026-11-26', 'chaharit', { nusah: 'edot' });
   assert.equal(versets('Genesis', l.montees[0].debut, l.montees[0].fin, LIVRES.Genesis)[0].c, 32);
   assert.ok(resume(l).startsWith('semaine:VAYISHLACH|'));
   assert.deepEqual(Object.keys(LIVRES.I_Samuel), ['livre', 'chapitres', 'paragraphes']);
   assert.equal(LIVRES.I_Samuel.livre, 'I Samuel');
+});
+
+// --- Les cinq Meguilot (décisions du propriétaire, 02/12/2026) -------------------------------------
+
+const JOUR = (iso) => new Date(`${iso}T12:00:00Z`).getUTCDay(); // 0 dimanche … 6 samedi
+
+test('les cinq Meguilot : les jours d\'hebcal, chaque jour de 5786 à 5791, en Israël et en diaspora', () => {
+  // hebcal donne aussi la Meguila à la veille (« Erev Purim », « Erev Tish'a B'Av » : la lecture du soir, le même
+  // jour juif que le lendemain) et à Chouchan Pourim (Jérusalem seule, test suivant).
+  const AILLEURS = new Set(['Erev Purim', "Erev Tish'a B'Av", 'Shushan Purim']);
+  const compte = {};
+  for (const il of [false, true]) {
+    for (const iso of jours()) {
+      const r = getLeyningOnDate(hd(iso), il);
+      const attendu = r && r.megillah && !AILLEURS.has(r.name.en) ? Object.values(r.megillah)[0].k : null;
+      const m = meguila(D, iso, { enIsrael: il });
+      assert.equal(m ? m.livre : null, attendu, `${iso} ${il ? 'Israël' : 'diaspora'} (${r && r.name.en})`);
+      if (m) {
+        compte[m.livre] = (compte[m.livre] ?? 0) + 1;
+        assert.equal(m.titre, D.meguilot.titres[m.livre]);
+        assert.ok(m.jour.fr && m.passages[0].debut === '1:1');
+      }
+    }
+  }
+  // Six années et deux lieux (la fenêtre déborde sur 5785 et 5792 : au moins douze, au plus quatorze).
+  assert.deepEqual(Object.keys(compte).sort(), ['Ecclesiastes', 'Esther', 'Lamentations', 'Ruth', 'Song of Songs']);
+  for (const [livre, n] of Object.entries(compte)) assert.ok(n >= 12 && n <= 14, `${livre} : ${n}`);
+});
+
+test('Meguilot : Jérusalem lit Esther le 15 Adar, et le vendredi 14 quand le 15 est un Chabbat', () => {
+  const jer = { enIsrael: true, mukafChoma: true };
+  // 5787 : Pourim mardi 23/03/2027, Chouchan Pourim mercredi.
+  assert.equal(meguila(D, '2027-03-23', jer), null);
+  assert.equal(meguila(D, '2027-03-24', jer).livre, 'Esther');
+  assert.equal(meguila(D, '2027-03-24', jer).cle, 'Shushan Purim');
+  assert.equal(meguila(D, '2027-03-24', { enIsrael: true }), null);
+  // Hors d'Israël, « Jérusalem » ne compte pas.
+  assert.equal(meguila(D, '2027-03-23', { enIsrael: false, mukafChoma: true }).livre, 'Esther');
+  // Jamais un Chabbat, et une seule fois par an, chaque année de la fenêtre : toujours le 15 (pas de Pourim triple).
+  let n = 0;
+  for (const iso of jours()) {
+    const m = meguila(D, iso, jer);
+    if (!m || m.livre !== 'Esther') continue;
+    n++;
+    assert.notEqual(JOUR(iso), 6, iso);
+    assert.equal(calendrier(iso, true, false, true).getJewishDayOfMonth(), 15, iso);
+  }
+  assert.equal(n, 6);
+  // Le Pourim triple (le 15 Adar un Chabbat, cherché au-delà de la fenêtre) : la Meguila le vendredi 14, rien le Chabbat.
+  let chabbat = DEBUT;
+  for (; ; chabbat = ajouteJours(chabbat, 1)) {
+    const jc = calendrier(chabbat, true, false, true);
+    if (jc.getDayOfWeek() === 7 && jc.isPurim()) break;
+  }
+  const vendredi = ajouteJours(chabbat, -1);
+  assert.equal(JOUR(vendredi), 5);
+  assert.equal(meguila(D, vendredi, jer).livre, 'Esther');
+  assert.equal(meguila(D, vendredi, jer).cle, 'Purim');
+  assert.equal(meguila(D, chabbat, jer), null);
+  assert.equal(meguila(D, ajouteJours(chabbat, 1), jer), null);
+  assert.equal(meguila(D, vendredi, { enIsrael: true }).cle, 'Purim');
+  assert.equal(meguilaProposee(D, ajouteJours(vendredi, -1), jer), null);
+});
+
+test('Meguilot : Israël lit Chir haChirim et Kohélet le premier jour quand la fête commence un Chabbat', () => {
+  // 5787 : Souccot samedi 26/09/2026. Israël : Kohélet ce jour-là, rien à Sim'hat Torah (samedi 03/10) ;
+  // diaspora : Chemini Atsérèt, samedi 03/10.
+  assert.equal(meguila(D, '2026-09-26', { enIsrael: true }).livre, 'Ecclesiastes');
+  assert.equal(meguila(D, '2026-10-03', { enIsrael: true }), null);
+  assert.equal(meguila(D, '2026-09-26', {}), null);
+  assert.equal(meguila(D, '2026-10-03', {}).livre, 'Ecclesiastes');
+  // Pessa'h un Chabbat (cherché) : Israël le premier jour, la diaspora le huitième.
+  let iso = DEBUT;
+  for (; ; iso = ajouteJours(iso, 1)) {
+    const jc = calendrier(iso, true, false, false);
+    if (jc.getJewishMonth() === 1 && jc.getJewishDayOfMonth() === 15 && jc.getDayOfWeek() === 7) break;
+  }
+  assert.equal(meguila(D, iso, { enIsrael: true }).livre, 'Song of Songs');
+  assert.equal(meguila(D, iso, {}), null);
+  assert.equal(meguila(D, ajouteJours(iso, 7), {}).livre, 'Song of Songs');
+  assert.equal(meguila(D, ajouteJours(iso, 7), {}).cle, 'Pesach VIII (on Shabbat)');
+  assert.equal(meguila(D, ajouteJours(iso, 7), { enIsrael: true }), null);
+});
+
+test('Meguilot proposées : le jour même ; Chir haChirim, Ruth et Kohélet dès la veille, ou dès le dernier jour de semaine d\'avant', () => {
+  const p = (iso, o = {}) => { const m = meguilaProposee(D, iso, o); return m ? `${m.livre} ${m.date}` : null; };
+  // Esther (mardi 03/03/2026) et Eikha (jeudi 23/07/2026) : le jour seul (le soir d'avant est le même jour juif).
+  assert.equal(p('2026-03-03'), 'Esther 2026-03-03');
+  assert.equal(p('2026-03-02'), null);
+  assert.equal(p('2026-03-04'), null);
+  assert.equal(p('2026-07-23'), 'Lamentations 2026-07-23');
+  assert.equal(p('2026-07-22'), null);
+  // Chir haChirim, samedi 04/04/2026 ('Hol hamoed ; Pessa'h a commencé le jeudi). Israël : dès le vendredi, jour
+  // de 'Hol hamoed ; diaspora : jeudi et vendredi sont Yom tov, dès le mercredi, veille de Pessa'h.
+  assert.equal(p('2026-04-02', { enIsrael: true }), null);
+  assert.equal(p('2026-04-03', { enIsrael: true }), 'Song of Songs 2026-04-04');
+  assert.equal(p('2026-04-04', { enIsrael: true }), 'Song of Songs 2026-04-04');
+  assert.equal(p('2026-04-05', { enIsrael: true }), null);
+  assert.equal(p('2026-03-31'), null);
+  assert.equal(p('2026-04-01'), 'Song of Songs 2026-04-04');
+  assert.equal(p('2026-04-03'), 'Song of Songs 2026-04-04');
+  assert.equal(p('2026-04-05'), null);
+  // Ruth en diaspora, samedi 23/05/2026, second jour : la veille est Yom tov, proposée dès le jeudi.
+  assert.equal(p('2026-05-20'), null);
+  assert.equal(p('2026-05-21'), 'Ruth 2026-05-23');
+  assert.equal(p('2026-05-22'), 'Ruth 2026-05-23');
+  assert.equal(p('2026-05-23'), 'Ruth 2026-05-23');
+  // En Israël, vendredi 22/05/2026 : dès le jeudi ; plus rien le Chabbat.
+  assert.equal(p('2026-05-21', { enIsrael: true }), 'Ruth 2026-05-22');
+  assert.equal(p('2026-05-23', { enIsrael: true }), null);
+  // Ruth en diaspora, jeudi 01/06/2028 (Chavouot mercredi et jeudi) : dès le mardi.
+  assert.equal(p('2028-05-29'), null);
+  assert.equal(p('2028-05-30'), 'Ruth 2028-06-01');
+  assert.equal(p('2028-05-31'), 'Ruth 2028-06-01');
+  // Kohélet, Chemini Atsérèt samedi 03/10/2026 en diaspora : dès le vendredi (Hochaana Rabba).
+  assert.equal(p('2026-10-01'), null);
+  assert.equal(p('2026-10-02'), 'Ecclesiastes 2026-10-03');
+  // Chaque lecture d'un Chabbat ou d'un Yom tov est précédée d'un jour de semaine où elle est proposée.
+  for (const o of [{}, { enIsrael: true }, { enIsrael: true, mukafChoma: true }]) {
+    for (const iso of jours()) {
+      const m = meguila(D, iso, o);
+      if (!m) continue;
+      if (m.livre === 'Esther' || m.livre === 'Lamentations') { assert.equal(meguilaProposee(D, ajouteJours(iso, -1), o), null, iso); continue; }
+      let k = 1;
+      while (k < 5 && (JOUR(ajouteJours(iso, -k)) === 6 || calendrier(ajouteJours(iso, -k), !!o.enIsrael, false, false).isYomTovAssurBemelacha())) k++;
+      assert.ok(k <= 3, `${iso} : ${k} jours`);
+      for (let j = 1; j <= k; j++) assert.equal(meguilaProposee(D, ajouteJours(iso, -j), o).date, iso, `${iso} − ${j}`);
+      assert.equal(meguilaProposee(D, ajouteJours(iso, -k - 1), o), null, `${iso} − ${k + 1}`);
+    }
+  }
+});
+
+test('Meguilot : le texte entier, vocalisé, avec ses teamim ; Eikha et Kohélet redisent l\'avant-dernier verset', () => {
+  const attendu = { 'Song of Songs': 117, Ruth: 85, Lamentations: 154 + 1, Ecclesiastes: 222 + 1, Esther: 167 };
+  assert.deepEqual(Object.keys(D.meguilot.passages).sort(), Object.keys(attendu).sort());
+  for (const [livre, passages] of Object.entries(D.meguilot.passages)) {
+    const v = passages.flatMap(([l, debut, fin]) => versets(l, debut, fin, LIVRES[l.replace(/ /g, '_')]));
+    assert.equal(v.length, attendu[livre], livre);
+    for (const x of v) {
+      assert.ok(x.t && /[֑-֯]/.test(x.t) && /[ְ-ּ]/.test(x.t), `${livre} ${x.c}:${x.v}`);
+      assert.ok(!/[[\]()<>{}]/.test(x.t), `${livre} ${x.c}:${x.v}`);
+    }
+    assert.ok(D.livres[livre].he && D.meguilot.titres[livre].fr, livre);
+  }
+  const fin = (livre) => D.meguilot.passages[livre].flatMap(([l, d, f]) => versets(l, d, f, LIVRES[l])).slice(-2).map((x) => `${x.c}:${x.v}`);
+  assert.deepEqual(fin('Lamentations'), ['5:22', '5:21']);
+  assert.deepEqual(fin('Ecclesiastes'), ['12:14', '12:13']);
+  assert.ok(versets('Lamentations', '5:21', '5:21', LIVRES.Lamentations)[0].t.startsWith('הֲשִׁיבֵ֨נוּ'));
+  assert.ok(versets('Ecclesiastes', '12:13', '12:13', LIVRES.Ecclesiastes)[0].t.startsWith('ס֥וֹף דָּבָ֖ר'));
+  // Le qere : Ruth 3:5 « אֵלַ֖י » (lu, non écrit) y est ; 3:12 « אם » (écrit, non lu) n'y est pas.
+  assert.ok(versets('Ruth', '3:5', '3:5', LIVRES.Ruth)[0].t.includes('תֹּאמְרִ֥י אֵלַ֖י אֶֽעֱשֶֽׂה'));
+  assert.ok(versets('Ruth', '3:12', '3:12', LIVRES.Ruth)[0].t.includes('כִּ֥י גֹאֵ֖ל אָנֹ֑כִי'));
+  assert.ok(versets('Esther', '1:1', '1:1', LIVRES.Esther)[0].t.startsWith('וַיְהִ֖י בִּימֵ֣י אֲחַשְׁוֵר֑וֹשׁ'));
 });

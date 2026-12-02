@@ -3,8 +3,8 @@
 Construit la lecture de la Torah du jour (demande du 26/11/2026 : « le texte de la paracha
 concordant le jour de lecture de la Torah ») :
 
-  data/lecture_torah.json        les lectures : montées, haftarot, titres
-  data/lecture_torah_texte.json  le texte des versets lus
+  data/lecture_torah.json        les lectures : montées, haftarot, titres ; les cinq Meguilot et leurs jours
+  data/lecture_torah_texte.json  le texte des versets lus (Torah, haftarot, Meguilot)
 
 Le calcul du jour (quelle lecture, quel office) est dans web/lecture.js (et son jumeau Kotlin
 LectureTorah.kt, resté dans l'archive de My Hitbodedut) ; ce script ne fait que les données.
@@ -22,6 +22,8 @@ Sources
   traitement qui connaît les ketiv de plusieurs mots (qere ci-dessous) ; le Nom reste en toutes
   lettres, tel que dans l'édition (décision du 04/10 pour les versets, tools/noms_abreges.py) ;
   les marques de paragraphe « (פ) » et « (ס) » sont retirées du texte et gardées à part.
+- Les cinq Meguilot (02/12/2026) : les jours viennent du champ « megillah » des mêmes données d'hebcal (et, pour
+  Israël, de son code : MEGUILOT_ISRAEL) ; le texte, entier, de la même édition, traité de même.
 - Contrôle du texte : chaque verset lu est confronté, lettres seules, à « Miqra according
   to the Masorah » (Codex d'Alep, CC-BY-SA, export Sefaria) ; rien n'en est repris, les écarts
   sont classés dans _meta.verification.
@@ -59,6 +61,9 @@ ALEP = "Miqra according to the Masorah"
 
 TORAH = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"]
 # Les livres des haftarot et leur rayon dans l'export Sefaria.
+# Les cinq Meguilot (décision du propriétaire, 02/12/2026), dans l'ordre de l'année à partir de Nissan.
+MEGUILOT = ["Song of Songs", "Ruth", "Lamentations", "Ecclesiastes", "Esther"]
+
 PROPHETES = {
     "Joshua", "Judges", "I Samuel", "II Samuel", "I Kings", "II Kings", "Isaiah", "Jeremiah", "Ezekiel",
     "Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai",
@@ -69,7 +74,9 @@ PROPHETES = {
 NOTE_ALEP = (
     "Bamidbar 25:19 et 26:1, la numérotation (un seul verset dans les deux codex) ; Chemouel II 6:6 (עזא / עזה), 7:22 "
     "(אדני יהוה / יהוה אלהים), Melakhim II 12:22 (יוזבד / יוזכר), Yechayahou 27:2 (חמד / חמר) et 44:25 (ישכל / יסכל), "
-    "variantes connues de Leningrad face à Alep : le texte reste celui de Leningrad."
+    "variantes connues de Leningrad face à Alep : le texte reste celui de Leningrad. Meguilot (02/12) : Ruth 2:6 "
+    "(משדה / משדי), 4:5 (le qere קניתה / קנית) et Esther 2:6 (נבוכדנאצר / נבוכדנצר), trois graphies qui se lisent de "
+    "même ; Kohélet, Eikha et Esther manquent au Codex d'Alep, que l'édition complète d'après d'autres manuscrits."
 )
 
 NOTE_SFARD = (
@@ -128,7 +135,7 @@ def charge_leyning(cache):
 
 
 def charge_livre(cache, livre, version):
-    cat = "Torah" if livre in TORAH else "Prophets"
+    cat = "Torah" if livre in TORAH else "Writings" if livre in MEGUILOT else "Prophets"
     nom = f"{livre.replace(' ', '_')}__{version.replace(' ', '_').replace(chr(39), '')}.json"
     chemin = os.path.join(cache, nom)
     url = EXPORT.format(cat=cat, livre=urllib.parse.quote(livre), version=urllib.parse.quote(version))
@@ -292,6 +299,9 @@ LIVRES = {
     "Habakkuk": T("חבקוק", "’Habakouk", "Chavakuk"), "Zephaniah": T("צפניה", "Tsefania", "Tzefanya"),
     "Haggai": T("חגי", "’Haggaï", "Chaggai"), "Zechariah": T("זכריה", "Zekharia", "Zecharya"),
     "Malachi": T("מלאכי", "Malakhi", "Malachi"),
+    "Song of Songs": T("שיר השירים", "Chir haChirim", "Shir HaShirim"), "Ruth": T("רות", "Ruth", "Ruth"),
+    "Lamentations": T("איכה", "Eikha", "Eicha"), "Ecclesiastes": T("קהלת", "Kohélet", "Kohelet"),
+    "Esther": T("אסתר", "Esther", "Esther"),
 }
 
 
@@ -725,6 +735,65 @@ def construit(aliyot, fetes, numverses):
     return parachiot, lectures, passages
 
 
+# --------------------------------------------------------------------------------------
+# Les cinq Meguilot (décisions du propriétaire, 02/12/2026 : « le calendrier d'hebcal pour tous les rites »,
+# « hébreu seul avec les te'amim, une fois, comme la haftara »)
+# --------------------------------------------------------------------------------------
+
+MEGUILOT_TITRES = {
+    "Song of Songs": T("שיר השירים", "Chir haChirim", "Shir HaShirim"),
+    "Ruth": T("מגילת רות", "Meguilat Ruth", "Megillat Ruth"),
+    "Lamentations": T("מגילת איכה", "Meguilat Eikha", "Megillat Eicha"),
+    "Ecclesiastes": T("מגילת קהלת", "Meguilat Kohélet", "Megillat Kohelet"),
+    "Esther": T("מגילת אסתר", "Meguilat Esther", "Megillat Esther"),
+}
+
+# Les jours qu'hebcal donne à chaque Meguila (champ « megillah » de holiday-readings.json) : relevés ici pour
+# qu'un changement de l'archive se voie. « Erev Purim » et « Erev Tish'a B'Av » sont la lecture du soir : le même
+# jour juif que « Purim » et « Tish'a B'Av », que le moteur connaît ; ils ne sont pas repris.
+MEGUILOT_HEBCAL = {
+    "Pesach Shabbat Chol ha-Moed": "Song of Songs", "Pesach VII (on Shabbat)": "Song of Songs",
+    "Pesach VIII (on Shabbat)": "Song of Songs",
+    "Shavuot": "Ruth", "Shavuot II": "Ruth", "Shavuot II (on Shabbat)": "Ruth",
+    "Erev Tish'a B'Av": "Lamentations", "Tish'a B'Av": "Lamentations",
+    "Sukkot Shabbat Chol ha-Moed": "Ecclesiastes", "Shmini Atzeret (on Shabbat)": "Ecclesiastes",
+    "Erev Purim": "Esther", "Purim": "Esther", "Shushan Purim": "Esther",
+}
+MEGUILOT_SOIR = ("Erev Purim", "Erev Tish'a B'Av")
+
+# Israël : écrit dans le code d'hebcal (dist/esm/getLeyningForHoliday.js), pas dans ses données. Pessa'h un Chabbat :
+# le septième jour est un vendredi, Chir haChirim se lit le premier jour ; Souccot un Chabbat : le 22 Tichri est
+# Sim'hat Torah, Kohélet se lit le premier jour. null : pas de Meguila ce jour-là en Israël.
+MEGUILOT_ISRAEL = {"Pesach I (on Shabbat)": "Song of Songs", "Sukkot I (on Shabbat)": "Ecclesiastes",
+                   "Shmini Atzeret (on Shabbat)": None}
+
+# Eikha et Kohélet finissent sur une parole dure : l'avant-dernier verset est redit après le dernier (Rachi sur Eikha
+# 5:22 : « מפני שמסיים בדברי תוכחה הוצרך לכפול מקרא שלפניו פעם אחרת, וכן ישעיה ותרי עשר וקהלת »), comme
+# Yechayahou 66:23 dans la haftara de Chabbat Roch 'Hodech.
+MEGUILOT_REDIT = {"Lamentations": "5:21", "Ecclesiastes": "12:13"}
+# L'édition l'écrit elle-même, sans voyelles, à la suite du dernier verset : « …עַד־מְאֹֽד׃<br><small>[השיבנו…]</small> ».
+# La note est retirée du verset ; ses lettres sont comparées au verset redit (main).
+NOTE_REDIT = re.compile(r"<br><small>\[([^\]]*)\]</small>\s*$")
+
+
+def meguilot(fetes, numverses, lectures):
+    """{ titres, jours, israel, passages } : quelle Meguila pour quelle lecture d'hebcal, et ce qu'on y lit."""
+    releve = {cle: e["megillah"] for cle, e in fetes.items() if "megillah" in e}
+    if releve != MEGUILOT_HEBCAL:
+        raise SystemExit(f"Meguilot d'hebcal inattendues : {releve}")
+    jours = {cle: livre for cle, livre in releve.items() if cle not in MEGUILOT_SOIR}
+    for cle in list(jours) + list(MEGUILOT_ISRAEL):
+        if cle not in lectures:
+            raise SystemExit(f"Meguila : lecture inconnue du moteur : {cle}")
+    passages = {}
+    for livre in MEGUILOT:
+        nv = numverses[livre]
+        passages[livre] = [[livre, "1:1", f"{len(nv) - 1}:{nv[-1]}"]]
+        if livre in MEGUILOT_REDIT:
+            passages[livre].append([livre, MEGUILOT_REDIT[livre], MEGUILOT_REDIT[livre]])
+    return {"titres": MEGUILOT_TITRES, "jours": jours, "israel": MEGUILOT_ISRAEL, "passages": passages}
+
+
 def ecrit(chemin, donnees, compact_texte=False):
     with open(chemin, "w", encoding="utf-8") as f:
         if not compact_texte:
@@ -757,8 +826,12 @@ def main(cache):
     inconnus = set(chapitres) - set(TORAH) - PROPHETES
     if inconnus:
         raise SystemExit(f"livres inattendus : {inconnus}")
+    # Les cinq Meguilot, entières.
+    megs = meguilot(fetes, numverses, lectures)
+    for livre in MEGUILOT:
+        chapitres[livre] = set(range(1, len(numverses[livre])))
 
-    livres, paragraphes, compte, milieux, decoupes = {}, {}, {"versets": 0}, [], []
+    livres, paragraphes, compte, milieux, decoupes, redits = {}, {}, {"versets": 0}, [], [], {}
     for livre in TORAH + sorted(set(chapitres) - set(TORAH), key=list(LIVRES).index):
         src = charge_livre(cache, livre, TAAMIM)
         texte = aligne(livre, src["text"], numverses[livre], decoupes)
@@ -771,6 +844,10 @@ def main(cache):
                 raise SystemExit(f"{livre} {c} : {len(versets)} versets contre {numverses[livre][c]} chez hebcal")
             sortie = []
             for v, brut in enumerate(versets, 1):
+                note = NOTE_REDIT.search(brut)
+                if note:
+                    redits[livre] = (f"{c}:{v}", note.group(1))
+                    brut = brut[:note.start()]
                 t, fin, milieu = verset(brut)
                 if milieu:
                     milieux.append(f"{livre} {c}:{v}")
@@ -779,6 +856,16 @@ def main(cache):
                     paragraphes[livre][f"{c}:{v}"] = fin
             livres[livre][str(c)] = sortie
             compte["versets"] += len(sortie)
+
+    # Le verset redit à la fin d'Eikha et de Kohélet : la note de l'édition, après le dernier verset, a les lettres
+    # de l'avant-dernier, celui que les passages redisent.
+    if set(redits) != set(MEGUILOT_REDIT):
+        raise SystemExit(f"versets redits inattendus : {redits}")
+    for livre, (ou, note) in redits.items():
+        c, v = map(int, MEGUILOT_REDIT[livre].split(":"))
+        dernier = f"{len(numverses[livre]) - 1}:{numverses[livre][-1]}"
+        if ou != dernier or lettres(note) != lettres(livres[livre][str(c)][v - 1]):
+            raise SystemExit(f"{livre} : la note de l'édition ({ou}) ne redit pas {MEGUILOT_REDIT[livre]}")
 
     # Seconde édition : les lettres de chaque verset de la Torah contre le Codex d'Alep.
     ecarts, pleines, triviaux, total = [], [], [], 0
@@ -831,12 +918,16 @@ def main(cache):
             "forme": "parachiot : clés de l'énumération Parsha de KosherJava ; alyot/semaine : [montée, livre, début, fin] ; "
                      "haftara : [[livre, début, fin]…] (Ashkenaz et Sfard), haftara_edot quand elle diffère, [] : pas de "
                      "haftara ; alyot_edot de même. lectures : clés d'hebcal (holiday-readings.json), alias : une autre "
-                     "lecture dont on reprend montées et haftara.",
+                     "lecture dont on reprend montées et haftara. meguilot : jours (clé d'une lecture → livre, champ "
+                     "« megillah » d'hebcal), israel (ce qui change en Israël, null : pas de Meguila ce jour-là), "
+                     "passages ([[livre, début, fin]…] : la Meguila entière ; Eikha et Kohélet redisent l'avant-dernier "
+                     "verset, Rachi sur Eikha 5:22), titres.",
         }),
         "livres": {k: LIVRES[k] for k in livres},
         "montees": MONTEES,
         "parachiot": parachiot,
         "lectures": lectures,
+        "meguilot": megs,
     }
     texte = {
         "_meta": dict(meta_commun, **{
@@ -846,11 +937,13 @@ def main(cache):
                            "Marques au milieu d'un verset (פסקא באמצע פסוק), retirées sans plus : " + ", ".join(milieux)
                            + ". Mots écrits et non lus (כתיב ולא קרי), retirés : " + str(len(KETIV_SEUL)) + " versets. "
                            "Versets coupés pour suivre la numérotation d'hebcal (un verset de Leningrad en deux) : "
-                           + ", ".join(decoupes) + ".",
+                           + ", ".join(decoupes) + ". Meguilot : la note de l'édition qui redit l'avant-dernier verset après "
+                           "le dernier (Eikha 5:22, Kohélet 12:14) est retirée du verset ; le verset redit est dans les "
+                           "passages (lecture_torah.json, meguilot).",
             "verification": {
                 "versets": compte["versets"],
                 "numerotation": "Nombre de chapitres et de versets de chaque chapitre identique à numverses.json d'hebcal.",
-                "seconde_edition": f"{total} versets (Torah et haftarot) confrontés, lettres seules, à {ALEP} : "
+                "seconde_edition": f"{total} versets (Torah, haftarot et Meguilot) confrontés, lettres seules, à {ALEP} : "
                                    f"{len(pleines)} ne diffèrent que par un ו ou un י (graphie pleine ou défective, variantes "
                                    f"connues des codex d'Alep et de Leningrad) ; {len(triviaux)} par un ketiv que l'édition d'Alep "
                                    f"écrit sous les voyelles du qere (« ketiv trivial » : נַעֲרָ, שִׁילֹה), ici remplacé par le "

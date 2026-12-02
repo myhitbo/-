@@ -24,7 +24,7 @@
   const { JewishCalendar, DateTime } = KZ;
 
   const NISSAN = 1, SIVAN = 3, AV = 5, TISHREI = 7;
-  const LUNDI = 2, JEUDI = 5, CHABBAT = 7;
+  const LUNDI = 2, JEUDI = 5, VENDREDI = 6, CHABBAT = 7;
 
   /** Les offices où l'on lit : Cha'harit et Min'ha. */
   const OFFICES = ['chaharit', 'minha'];
@@ -327,6 +327,58 @@
     return [];
   }
 
+  // --- Les cinq Meguilot ------------------------------------------------------------------------
+
+  /**
+   * La Meguila lue le jour juif dont [iso] est la journée (le soir d'avant en fait partie : Esther et Eikha se
+   * lisent le soir et le matin) : { livre, cle, titre, jour, passages } ou null. Les jours sont ceux d'hebcal, pour
+   * tous les rites (décision du propriétaire, 02/12/2026) : Chir haChirim le Chabbat de 'Hol hamoed Pessa'h (ou le
+   * dernier jour un Chabbat ; en Israël le premier, quand Pessa'h tombe un Chabbat), Ruth à Chavouot (le second
+   * jour en diaspora), Eikha le 9 Av (le 10 quand le jeûne est repoussé), Kohélet le Chabbat de 'Hol hamoed
+   * Souccot (ou Chemini Atsérèt un Chabbat ; en Israël le premier jour, quand Souccot tombe un Chabbat), Esther à
+   * Pourim. [mukafChoma] : Jérusalem, Esther le 15 Adar, et le vendredi 14 quand le 15 est un Chabbat (Choul'han
+   * Aroukh O.H. 688:6 : « אין קורין המגילה בשבת אלא מקדימים לקרותה בערב שבת »).
+   */
+  function meguila(donnees, iso, { enIsrael = false, mukafChoma = false } = {}) {
+    const M = donnees.meguilot;
+    if (!M) return null;
+    const il = enIsrael, muk = mukafChoma && enIsrael;
+    const jc = cal(iso, il, muk);
+    let cle = cleFete(jc, iso, il, muk);
+    // Jérusalem, Pourim triple : la Meguila le vendredi 14, avec tout le monde.
+    if (muk && !cle && jc.getYomTovIndex() === JewishCalendar.PURIM && jc.getDayOfWeek() === VENDREDI) cle = 'Purim';
+    if (!cle) return null;
+    const livre = il && cle in M.israel ? M.israel[cle] : M.jours[cle];
+    if (!livre) return null;
+    return {
+      livre, cle, titre: M.titres[livre], jour: donnees.lectures[cle].titre,
+      passages: M.passages[livre].map(([l, debut, fin]) => ({ livre: l, debut, fin })),
+    };
+  }
+
+  /** Chabbat ou Yom tov : un jour où l'on n'ouvre pas le téléphone. */
+  function jourChome(iso, il) {
+    const jc = cal(iso, il, false);
+    return jc.getDayOfWeek() === CHABBAT || jc.isYomTovAssurBemelacha();
+  }
+
+  /**
+   * La Meguila à proposer le jour juif [iso] : celle du jour ; sinon Chir haChirim, Ruth ou Kohélet, lues un
+   * Chabbat ou un Yom tov, dès la veille (décision du propriétaire, 02/12/2026), et quand la veille est elle-même
+   * Chabbat ou Yom tov, dès le dernier jour de semaine d'avant : le jour [iso] est suivi de la lecture, ou n'en est
+   * séparé que par des jours chômés. { ...meguila(), date } (date : le jour de la lecture) ou null.
+   */
+  function meguilaProposee(donnees, iso, options = {}) {
+    const il = !!options.enIsrael;
+    for (let k = 0; k <= 3; k++) {
+      const date = ajouteJours(iso, k);
+      const m = meguila(donnees, date, options);
+      if (m) return k === 0 || jourChome(date, il) ? { ...m, date } : null;
+      if (k > 0 && !jourChome(date, il)) return null;
+    }
+    return null;
+  }
+
   /**
    * La paracha de la semaine, pour Chnayim mikra véé'had targoum (décision du propriétaire, 26/11/2026 : « Pas de
    * Yom Tov, on ne lit pas chnayim mikra pour Yom Tov ») : celle du Chabbat qui vient ([iso] même si c'est Chabbat),
@@ -402,6 +454,7 @@
 
   return {
     OFFICES, NUSAH, PARSHIOT, JOINTES, ajouteJours, calendrier, chabbatSuivant, parachaDeLaSemaine, parachaApres,
-    cleFete, speciales, lectures, parachaSemaine, chnayimMikra, plage, reference, versets, nombreVersets, fichierLivre,
+    cleFete, speciales, lectures, parachaSemaine, meguila, meguilaProposee, chnayimMikra, plage, reference, versets,
+    nombreVersets, fichierLivre,
   };
 });
