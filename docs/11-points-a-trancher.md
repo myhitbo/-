@@ -1,6 +1,6 @@
 # 11. Points à trancher
 
-*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Il reste un essai à faire (point 56). Aucun rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
+*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Il reste à décider la suite de l'essai du point 56 (les sources en notes). Aucun rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
 
 La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les halakhot, 31 sur le texte des contextes de haftarot, 3 sur les licences et la forme.
 
@@ -70,7 +70,7 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | fait |
 | 54. Éditions sous CC BY-NC | Les garder ; l'application reste non commerciale | inchangé |
 | 55. Radak et Malbim sans licence déclarée | Les garder | inchangé |
-| 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes | à essayer |
+| 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes | essai fait le 02/12/2026 sur trois contextes ([résultat](essai-notes/README.md)) : 11 % de mots en moins ; à décider : l'étendre ou non |
 
 ## A. Usages : ce que l'application affiche
 

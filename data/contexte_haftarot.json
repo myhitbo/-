@@ -7,7 +7,7 @@
   "exclus": "Travaux universitaires et critique biblique, Wikipédia et encyclopédies générales, sources chrétiennes, Daat Mikra. Un point sans source acceptée est laissé de côté.",
   "outil": "tools/contexte_haftarot.mjs (--sources relit chaque citation sur Sefaria)",
   "etat": "complet",
-  "relecture": "64 contextes : les 105 haftarot affichées ont le leur. Rédigés par ordinateur d'après les sources classiques lues sur Sefaria ; chaque contexte relu contre ses sources par un relecteur automatique indépendant ; chaque citation relue sur Sefaria par l'outil (01/12/2026). Non relus par un rav."
+  "relecture": "64 contextes : les 110 haftarot affichées ont le leur. Rédigés par ordinateur d'après les sources classiques lues sur Sefaria ; chaque contexte relu contre ses sources par un relecteur automatique indépendant ; chaque citation relue sur Sefaria par l'outil (01/12/2026). Non relus par un rav."
  },
  "contextes": [
   {
