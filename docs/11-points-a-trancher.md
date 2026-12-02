@@ -23,7 +23,13 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 11. Zakhor | Edot à partir de 15:1, Ashkenaz et Sfard à partir de 15:2 | inchangé |
 | 12. A'harei Mot et Kedochim | Reposé à la fin : la répartition actuelle est juste pour les trois rites | inchangé |
 | 13. 'Hayé Sarah | 1:1-31. Règle donnée par le propriétaire : l'étendue d'une haftara suit le minhag, non l'Aboudarham | inchangé |
-| 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | à faire |
+| 14. 'Habad et Meguilot | Ajouter les deux : le rite 'Habad et les cinq Meguilot | en cours ; choix du 02/12/2026 ci-dessous |
+| 14a. Rite 'Habad, les lectures | Comme Ashkenaz, sauf les trois haftarot propres à 'Habad dans les données d'hebcal : Tsav (Yirmeyahou 7:21-28 puis 9:22-23), Behar (32:6-22), ha'Hodech (Ye'hezkel 45:18–46:16) | à faire |
+| 14b. Rite 'Habad, les halakhot | Celles d'Ashkenaz et Sfard ; l'étiquette devient « Ashkenaz, Sfard et 'Habad » | à faire |
+| 14c. Meguilot, la place | Seulement à la date : une carte sur l'accueil, pas d'écran à part | à faire |
+| 14d. Meguilot, les dates | Le calendrier d'hebcal pour tous les rites : Esther à Pourim, Eikha le 9 Av, Chir haChirim le Chabbat de 'Hol hamoed Pessa'h (ou le dernier jour un Chabbat), Ruth à Chavouot (second jour en diaspora), Kohélet le Chabbat de 'Hol hamoed Souccot (ou Chemini Atseret un Chabbat) | à faire |
+| 14e. Meguilot, la forme | Hébreu seul avec les te'amim, une fois, comme la haftara | à faire |
+| 14f. Meguilot lues un Chabbat ou un Yom Tov | Chir haChirim, Ruth et Kohélet s'affichent dès la veille | à faire |
 | 15. Vézot haBérakha | La proposer sur l'accueil le jour de Hochaana Rabba et la veille au soir | fait : une carte sur l'accueil, du coucher du soleil du 20 Tichri à celui du 21 ; le lecteur l'ouvre avec ses 7 alyot et le targoum |
 | 16. Abréviations | Les cinq lectures sont confirmées par le propriétaire : 'Olat Tamid, Beit David et Massat Binyamin, Beit Hillel, Chiyouré Knesset haGuedola, Zekhor leAvraham | inchangé |
 | 17. Coquilles du Kaf ha'Haïm numérique | Laissées telles quelles (décidé le 26/11/2026) | inchangé |
