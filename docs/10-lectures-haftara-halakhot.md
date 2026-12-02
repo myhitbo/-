@@ -15,6 +15,7 @@
 - **Encadré « Contexte de la Haftara »** : phrases numérotées ; sous chacune, une pastille « N sources » déplie ses citations. Tout est replié par défaut.
 - **Sources et licences** en bas des Réglages.
 - **Vézot haBérakha à Hochaana Rabba** (01/12/2026) : elle n'est la Paracha d'aucun Chabbat. Du coucher du soleil du 20 Tichri à celui du 21, une carte de l'accueil la propose, et le lecteur l'ouvre avec ses 7 Alyot, le Targoum et la Haftara de Yehochoua. Sa progression ne compte pas dans la Paracha de la semaine.
+- **Mots hébreux avec majuscule** (02/12/2026, décision du propriétaire) : Haftara, Paracha, Alyot, Halakhot, Targoum, Cohen, Mitsva… partout dans l'application, en français, en anglais et en espagnol ; un préfixe garde sa minuscule (« Edot haMizra'h », « 'Hol haMoèd »). La liste est `tools/mots_hebreux.json` ; le contrôle des contextes et les tests refusent une minuscule.
 - **Les cinq Meguilot** (02/12/2026) : à sa date, une carte de l'accueil propose la Meguila ; le lecteur l'affiche entière, en hébreu avec ses Te'amim, une fois. Détail [plus bas](#les-cinq-meguilot-02122026).
 - **Haftarot, décisions du propriétaire** (01/12/2026) : chez les Edot haMizra'h, les versets de « השמים כסאי » et de « מחר חדש » s'ajoutent aussi à 'Hanouka Roch 'Hodech, « השמים כסאי » à Chekalim Roch 'Hodech Adar, « מחר חדש » à ha'Hodech la veille de Roch 'Hodech ; à Roch 'Hodech Av un Chabbat, Ashkenaz et Sfard lisent « השמים כסאי ». Le jumeau Kotlin de My Hitbodedut ne suit plus ces quatre cas : les vecteurs de parité ont changé.
 
