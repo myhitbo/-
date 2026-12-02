@@ -378,8 +378,8 @@ TITRES = {
     "Ta'anit Esther": T("תענית אסתר", "Jeûne d’Esther", "Ta'anit Esther"),
     "Tzom Tammuz": T("שבעה עשר בתמוז", "Jeûne du 17 Tamouz", "Tzom Tammuz"),
     "Tish'a B'Av": T("תשעה באב", "Ticha bèAv", "Tish'a B'Av"),
-    "Rosh Hashana I": T("ראש השנה, יום ראשון", "Roch Hachana, 1er jour", "Rosh Hashana, day 1"),
-    "Rosh Hashana II": T("ראש השנה, יום שני", "Roch Hachana, 2e jour", "Rosh Hashana, day 2"),
+    "Rosh Hashana I": T("ראש השנה, יום ראשון", "Roch haChana, 1er jour", "Rosh HaShana, day 1"),
+    "Rosh Hashana II": T("ראש השנה, יום שני", "Roch haChana, 2e jour", "Rosh HaShana, day 2"),
     "Yom Kippur": T("יום הכיפורים", "Yom Kippour", "Yom Kippur"),
     "Sukkot I": T("סוכות, יום ראשון", "Souccot, 1er jour", "Sukkot, day 1"),
     "Sukkot II": T("סוכות, יום שני", "Souccot, 2e jour", "Sukkot, day 2"),
@@ -542,7 +542,7 @@ def construit(aliyot, fetes, numverses):
     alias("Tish'a B'Av (Mincha)", TITRES["Tish'a B'Av"], "Fast Day (Afternoon)",
           alyot_edot=[["1", "Exodus", "32:11", "32:14"], ["2", "Exodus", "34:1", "34:3"], ["M", "Exodus", "34:4", "34:10"]],
           haftara_edot=[["Hosea", "14:2", "14:10"], ["Micah", "7:18", "7:20"]])
-    # Roch Hachana, Kippour.
+    # Roch haChana, Kippour.
     for c in ("Rosh Hashana I", "Rosh Hashana I (on Shabbat)"):
         fete(c, TITRES["Rosh Hashana I"])
     fete("Rosh Hashana II", TITRES["Rosh Hashana II"])
