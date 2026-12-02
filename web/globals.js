@@ -166,12 +166,53 @@
   }
   /* Hochaana Rabba : du coucher du soleil du 20 Tichri à celui du 21 (le jour juif commence la veille au soir).
      Rend la date de Sim'hat Torah de cette année-là, ou null. */
+  /* Le jour juif en cours, nommé par la date civile de sa journée : après le coucher du soleil, celle de demain */
+  function jourJuif() { const c = city(), t = now(), iso = localISO(t, c.tz); return t >= sunset(iso, c) ? addDays(iso, 1) : iso; }
   function hochaanaRabba() {
-    if (!L) return null; const c = city(), t = now(), iso = localISO(t, c.tz);
-    const jour = t >= sunset(iso, c) ? addDays(iso, 1) : iso, il = isIL();
+    if (!L) return null; const jour = jourJuif(), il = isIL();
     const jc = L.calendrier(jour, il, false, false);
     return jc.getJewishMonth() === TICHRI && jc.getJewishDayOfMonth() === 21 ? addDays(jour, il ? 1 : 2) : null;
   }
+  /* Les cinq Meguilot (décisions du propriétaire, 02/12/2026) : pas d'écran à part, une carte sur l'accueil à leur date ;
+     le texte entier en hébreu, une fois, comme la haftara. Esther et Eikha le jour juif de leur lecture (dès le soir) ;
+     Chir haChirim, Ruth et Kohélet, lues un Chabbat ou un Yom tov, dès la veille (le moteur : meguilaProposee).
+     Dans le lecteur : par = la date de la lecture, alya = 8. Lue : sm.meg, { "date|livre": 1 }. */
+  const MEG = 8;
+  /* Esther : Choul'han Aroukh O.H. 687:1 (le soir et le jour) ; Chir haChirim, Ruth et Kohélet : Rema O.H. 490:9
+     (« ונוהגין לומר שיר השירים בשבת של חול המועד… וכן הדין בסוכות עם קהלת ונוהגין לומר רות בשבועות ») ; le verset
+     redit à la fin d'Eikha et de Kohélet : Rachi sur Eikha 5:22. */
+  const USAGE = "Coutume rapportée par le Rema (O.H. 490:9) ; l'usage varie selon les communautés.";
+  const REDIT = " L'avant-dernier verset est redit après le dernier.";
+  const MEG_NOTES = { Esther: 'Elle se lit le soir et le matin de Pourim, dans un rouleau : ce texte sert à la préparer ou à la suivre.',
+    Lamentations: 'Elle se lit le soir du jeûne.' + REDIT, 'Song of Songs': USAGE, Ruth: USAGE, Ecclesiastes: USAGE + REDIT };
+  function megAll() { try { return JSON.parse(localStorage.getItem('sm.meg') || '{}'); } catch (e) { return {}; } }
+  let memoMeg = null;
+  function meguilaLe(date) {
+    const d = lue('lecture'); if (!d || !L || !d.meguilot || typeof date !== 'string') return null;
+    const o = options(), stamp = [date, o.enIsrael, o.mukafChoma, get('lang')].join('|');
+    if (memoMeg && memoMeg.stamp === stamp) return memoMeg.m;
+    const g = L.meguila(d, date, o); let m = null;
+    if (g) {
+      const parts = g.passages.map(x => ({ livre: x.livre, debut: x.debut, fin: x.fin, count: L.nombreVersets(x.debut, x.fin, d.longueurs[x.livre]) }));
+      const count = parts.reduce((a, x) => a + x.count, 0);
+      m = { date, livre: g.livre, cle: date + '|' + g.livre, name: nom(g.titre), he: g.titre.he, court: nom(d.livres[g.livre]), day: nom(g.jour), parts, count,
+        chapitres: Object.keys(d.longueurs[g.livre]).length, min: Math.max(2, Math.round(count * 0.15)) };
+    }
+    memoMeg = { stamp, m }; return m;
+  }
+  function meguilaProposee() {
+    const d = lue('lecture'); if (!d || !L || !d.meguilot) return null;
+    const g = L.meguilaProposee(d, jourJuif(), options()); return g ? meguilaLe(g.date) : null;
+  }
+  /* La Meguila que le lecteur affiche (alya = 8), ou null */
+  function meguilaLue() { return get('alya') === MEG ? meguilaLe(get('par')) : null; }
+  function meguilaBlocks(m) {
+    const out = [];
+    for (const p of m.parts) { const vs = versesOnce(p); if (!vs) return null; vs.forEach(v => out.push({ kind: 'mikra', n: 1, ref: v.ref, text: v.he, label: m.court })); }
+    return out.length ? out : null;
+  }
+  const megNeeds = (m) => m.parts.map(p => 'texte/' + fichier(p.livre)).filter((x, i, a) => a.indexOf(x) === i);
+
   /* Le contexte d'une haftara (data/contexte_haftarot.json) : celui qui nomme son origine et son premier passage.
      Phrases en français (aussi pour le tunisien et le marocain) ou en anglais ; chaque source avec son lien. */
   function contexte(h) {
@@ -219,7 +260,8 @@
   window.SM_WEEK = (par) => weekFor(par === undefined ? get('par') : par);
   window.SM_ALYOT = () => { const w = state().cur; return w && w.alyot ? w.alyot : null; };
   /* Fin d'une alya dans le lecteur ; la haftara (alya = 7) est notée à part, hors des 7 alyot */
-  window.SM_MARK = function () { const w = weekFor(get('par')); const i = alyaIndex(); if (!w) return; if (i >= 7) progSet(w, progN(w), true); else progSet(w, Math.max(progN(w), i + 1)); };
+  window.SM_MARK = function () { const mg = meguilaLue(); if (mg) { const p = megAll(); if (!p[mg.cle]) { p[mg.cle] = 1; try { localStorage.setItem('sm.meg', JSON.stringify(p)); } catch (e) {} } return; }
+    const w = weekFor(get('par')); const i = alyaIndex(); if (!w) return; if (i >= 7) progSet(w, progN(w), true); else progSet(w, Math.max(progN(w), i + 1)); };
 
   window.SM_G = function () {
     const s = state(), c = s.c, w = s.cur || FALLBACK, R = weekFor(get('par')) || w, al = R.alyot || null, i = alyaIndex();
@@ -242,6 +284,16 @@
     if (out.hasVezot) { const n = progN(VW), min = VW.alyot.reduce((a, x) => a + x.min, 0);
       out.vezot = { name: VW.parasha, he: VW.parashaHe, ref: VW.parashaRef, n, done: n >= 7, label: n >= 7 ? 'lue' : n ? n + '/7 alyot lues' : '7 alyot, ' + min + ' min',
         href: 'V2-Lecteur.dc.html?par=' + VW.shabbatISO + '&alya=' + Math.min(6, n) }; }
+    /* La Meguila du jour (ou de demain, un Chabbat ou un Yom tov) : le texte entier, une fois */
+    const MG = meguilaProposee();
+    out.hasMeguila = !!MG;
+    if (MG) { const jj = jourJuif(), done = !!megAll()[MG.cle];
+      const quand = MG.date !== jj ? dayLabel(MG.date) : jj !== todayIso ? 'ce soir et demain' : "aujourd'hui";
+      out.meguila = { name: MG.name, he: MG.he, note: MEG_NOTES[MG.livre] || '', when: MG.day + ' · ' + quand, done, label: done ? 'lue' : MG.chapitres + ' chapitres, ' + MG.count + ' versets, ' + MG.min + ' min',
+        href: 'V2-Lecteur.dc.html?par=' + MG.date + '&alya=' + MEG }; }
+    /* Dans le lecteur : la Meguila prend la place de l'alya et de la paracha */
+    const ML = meguilaLue();
+    if (ML) { out.alyaName = 'Meguila'; out.readParasha = ML.name; out.doneTitle = ML.name + ' terminée'; out.afterText = 'La Meguila est lue.'; }
     /* Allumage et compte à rebours */
     if (s.cur) {
       const cl = candle(s.cur.shabbatISO, c), left = cl - s.t, n = progN(s.cur);
@@ -285,6 +337,7 @@
     return out.length ? out : null;
   }
   window.SM_BLOCKS = function () {
+    if (get('alya') === MEG) { const m = meguilaLue(); return m ? meguilaBlocks(m) : null; }
     const W = weekFor(get('par')); if (!W || !W.alyot) return null; const i = alyaIndex();
     if (i >= 7) return haftaraBlocks(W);
     const a = W.alyot[i], vs = a && a.v; if (!vs) return null;
@@ -351,6 +404,7 @@
   /* null : rien à attendre ; sinon une promesse, tenue quand le texte de la semaine est chargé */
   window.SM_PREPARE = function (name) {
     if (!window.SM_DONNEES || !lue('lecture')) return null;
+    if (name === 'lecteur' && get('alya') === MEG) { const m = meguilaLue(), n = m ? megNeeds(m).filter(x => !lue(x)) : []; return n.length ? Promise.all(n.map(x => SM_DONNEES.charge(x))) : null; }
     const w = name === 'lecteur' ? weekFor(get('par')) : name === 'imprimer' ? state().cur : null; if (!w) return null;
     const haftara = name === 'imprimer' || alyaIndex() >= 7;
     return ready(w, haftara) ? null : ensure(w, haftara);
@@ -374,6 +428,8 @@
     const w = state().cur; if (!w || window.__smRefreshing) return; window.__smRefreshing = true;
     try {
       await ensure(w, true);
+      /* La Meguila proposée sur l'accueil : son texte, pour l'ouvrir sans attendre */
+      const mg = meguilaProposee(); if (mg) await Promise.all(megNeeds(mg).filter(x => !lue(x)).map(x => SM_DONNEES.charge(x)));
       /* Le contexte des haftarot, s'il est dans cette copie de l'application : chargé une fois, puis affiché */
       if (!lue('contexte')) { try { await SM_DONNEES.charge('contexte'); if (window.SM_RERENDER) SM_RERENDER(); } catch (e) { /* pas encore rédigé */ } }
       if (await yerushalmi(w)) { if (window.SM_RERENDER) SM_RERENDER(); }

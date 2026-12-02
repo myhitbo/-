@@ -120,6 +120,74 @@ test('Hochaana Rabba : Vézot haBérakha est proposée ce jour-là et la veille 
   assert.equal(refs(israel.w.SM_WEEK('2027-10-23').haftara), 'Yehochoua 1:1–18');
 });
 
+test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une fois, lue sans toucher à la paracha', () => {
+  // Décisions du propriétaire (02/12/2026). Pourim 5786 : mardi 03/03/2026 ; Paris, coucher du soleil vers 18 h 35.
+  const a = application({}, '2026-03-02');
+  const a_ = (instant) => { a.w.SM_NOW = Date.parse(instant); return a.w.SM_G(); };
+  assert.equal(a_('2026-03-02T11:00:00Z').hasMeguila, false); // la veille, à midi
+  const soir = a_('2026-03-02T19:30:00Z'); // le soir : le 14 Adar a commencé
+  assert.equal(soir.hasMeguila, true);
+  assert.deepEqual([soir.meguila.name, soir.meguila.he, soir.meguila.when, soir.meguila.label, soir.meguila.done],
+    ['Meguilat Esther', 'מגילת אסתר', 'Pourim · ce soir et demain', '10 chapitres, 167 versets, 25 min', false]);
+  assert.equal(soir.meguila.href, 'V2-Lecteur.dc.html?par=2026-03-03&alya=8');
+  assert.match(soir.meguila.note, /rouleau/);
+  const jour = a_('2026-03-03T11:00:00Z');
+  assert.equal(jour.meguila.when, "Pourim · aujourd'hui");
+  assert.equal(jour.parasha, 'Ki tissa'); // la semaine en cours ne change pas
+  // Le lecteur : chaque verset une fois, sans Targoum ; l'en-tête nomme la Meguila.
+  a.etat.par = '2026-03-03'; a.etat.alya = 8;
+  assert.equal(a.w.SM_PREPARE('lecteur'), null); // le texte est déjà là
+  const b = a.w.SM_BLOCKS();
+  assert.equal(b.length, 167);
+  assert.deepEqual(Array.from(b.slice(0, 2), (x) => `${x.kind} ${x.n} ${x.label} ${x.ref}`), ['mikra 1 Esther 1:1', 'mikra 1 Esther 1:2']);
+  assert.ok(b[0].text.startsWith('וַיְהִ֖י בִּימֵ֣י אֲחַשְׁוֵר֑וֹשׁ'));
+  assert.equal(b[166].ref, '10:3');
+  const G = a.w.SM_G();
+  assert.deepEqual([G.alyaName, G.readParasha, G.doneTitle, G.afterText], ['Meguila', 'Meguilat Esther', 'Meguilat Esther terminée', 'La Meguila est lue.']);
+  // Lue : notée à part, ni dans les 7 alyot ni dans le carnet.
+  a.w.SM_MARK();
+  assert.deepEqual(JSON.parse(a.stock['sm.meg']), { '2026-03-03|Esther': 1 });
+  assert.equal(a.w.SM_DONE.get(), 0);
+  assert.deepEqual([a.w.SM_G().meguila.done, a.w.SM_G().meguila.label, a.w.SM_G().hasCarnet], [true, 'lue', false]);
+  a.etat.par = 0; a.etat.alya = null;
+  assert.equal(a.w.SM_G().alyaName, 'Rishon');
+  // Après le coucher du soleil, le 15 Adar : plus de carte hors de Jérusalem.
+  assert.equal(a_('2026-03-03T19:30:00Z').hasMeguila, false);
+  // Jérusalem : le 15 Adar.
+  const jer = application({ place: 0, city: 'jerusalem' }, '2026-03-03');
+  assert.equal(jer.w.SM_G().hasMeguila, false);
+  jer.date('2026-03-04');
+  assert.equal(jer.w.SM_G().meguila.when, "Pourim à Jérusalem (Chouchan Pourim) · aujourd'hui");
+  assert.equal(application({ place: 0, city: 'telaviv' }, '2026-03-04').w.SM_G().hasMeguila, false);
+
+  // Eikha, jeudi 23/07/2026 : 154 versets, puis l'avant-dernier redit.
+  const av = application({}, '2026-07-23');
+  assert.deepEqual([av.w.SM_G().meguila.name, av.w.SM_G().meguila.label], ['Meguilat Eikha', '5 chapitres, 155 versets, 23 min']);
+  av.etat.par = '2026-07-23'; av.etat.alya = 8;
+  assert.deepEqual(Array.from(av.w.SM_BLOCKS().slice(-2), (x) => x.ref), ['5:22', '5:21']);
+
+  // Chir haChirim, Ruth et Kohélet, lues un Chabbat ou un Yom tov : dès la veille.
+  const cas = [
+    ['2026-04-02', { place: 0, city: 'telaviv' }, null],
+    ['2026-04-03', { place: 0, city: 'telaviv' }, ['Chir haChirim', 'Chabbat ’hol hamoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']],
+    ['2026-04-01', {}, ['Chir haChirim', 'Chabbat ’hol hamoèd Pessa’h · samedi 4 avril', 'V2-Lecteur.dc.html?par=2026-04-04&alya=8']], // diaspora : jeudi et vendredi sont Yom tov
+    ['2026-05-20', {}, null],
+    ['2026-05-21', {}, ['Meguilat Ruth', 'Chavouot, 2e jour · samedi 23 mai', 'V2-Lecteur.dc.html?par=2026-05-23&alya=8']],
+    ['2026-05-21', { place: 0, city: 'telaviv' }, ['Meguilat Ruth', 'Chavouot · vendredi 22 mai', 'V2-Lecteur.dc.html?par=2026-05-22&alya=8']],
+    ['2026-10-02', {}, ['Meguilat Kohélet', 'Chemini Atsérèt · samedi 3 octobre', 'V2-Lecteur.dc.html?par=2026-10-03&alya=8']],
+    ['2026-09-25', { place: 0, city: 'telaviv' }, ['Meguilat Kohélet', 'Souccot, 1er jour · samedi 26 septembre', 'V2-Lecteur.dc.html?par=2026-09-26&alya=8']],
+    ['2026-12-02', {}, null],
+  ];
+  for (const [iso, reglages, attendu] of cas) {
+    const g = application(reglages, iso).w.SM_G();
+    assert.deepEqual(g.hasMeguila ? [g.meguila.name, g.meguila.when, g.meguila.href] : null, attendu, `${iso} ${JSON.stringify(reglages)}`);
+    if (attendu) assert.match(g.meguila.note, /Rema/);
+  }
+  // Les noms suivent la langue : hébreu écrit à l'anglaise.
+  const en = application({ lang: 'en' }, '2026-03-03').w.SM_G();
+  assert.equal(en.meguila.name, 'Megillat Esther');
+});
+
 test('Israël et la diaspora : après Pessa\'h 5789, deux parachiot différentes', () => {
   const il = application({ place: 0, city: 'telaviv', rite: 'ashkenaz' }, '2029-04-04').w, dia = application({ rite: 'ashkenaz' }, '2029-04-04').w;
   assert.deepEqual([il.SM_WEEK(0).shabbatISO, il.SM_WEEK(0).key], ['2029-04-07', 'SHMINI']);
