@@ -208,7 +208,7 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 ## Contexte des haftarot
 
 - **Socle** : `data/contexte_haftarot.json`, le contrôle `tools/contexte_haftarot.mjs` (`--sources` relit chaque citation sur Sefaria ; `--fichier` contrôle un lot en cours de rédaction), l'encadré « Contexte de la haftara » replié sous la haftara de l'accueil.
-- **État au 01/12/2026 : complet.** 64 contextes, 384 phrases, 1 094 sources. Les 105 haftarot que l'application peut afficher (origine et premier passage, tous rites confondus) ont chacune le leur.
+- **État au 02/12/2026 : complet.** 64 contextes, 384 phrases, 1 116 sources. Les 106 haftarot que l'application peut afficher (origine et premier passage, tous rites confondus) ont chacune le leur.
 - **Méthode** (décision du propriétaire, 26/11/2026) : les 7 premiers contextes ont été écrits ici ; les 57 autres par plusieurs agents, en 10 lots de 5 à 7 contextes. Un rédacteur écrit le lot d'après les sources classiques lues sur Sefaria ; un relecteur indépendant relit chaque source en entier, corrige le lot et rend un rapport. Chaque lot est ensuite fusionné, les noms et les rites sont mis sous une seule graphie, et toutes les citations sont relues sur Sefaria par l'outil.
 - **Relecture indépendante.** Aucun rav n'a relu ces textes.
 
@@ -219,7 +219,8 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 | Lots 5 à 10 (32 contextes) | 192 | 131 | 61 | 0 |
 
   Dans les lots 5 à 10, 35 des 61 corrections ne portent que sur la graphie d'un nom en anglais (« Yirmiyahu », « Micha », « Elisha ») ; 26 portent sur le fond, une source ou la forme.
-- **Dernier contrôle** : `node tools/contexte_haftarot.mjs --strict --sources` : 1 094 citations relues sur Sefaria, toutes trouvées ; aucune haftara affichée sans contexte. L'encadré a été ouvert dans Chromium à treize dates, pour les trois rites, en français, en anglais et en hébreu.
+- **Décisions du propriétaire** (01/12/2026, [document 11](11-points-a-trancher.md)) : seize corrections portées dans les contextes, dont la règle « donner les deux explications quand les commentateurs divergent » (huit contextes).
+- **Dernier contrôle** : `node tools/contexte_haftarot.mjs --strict --sources` : 1 116 citations relues sur Sefaria, toutes trouvées ; aucune haftara affichée sans contexte. L'encadré a été ouvert dans Chromium à treize dates, pour les trois rites, en français, en anglais et en hébreu.
 - **Éditions** : 767 citations viennent d'éditions du domaine public et 158 d'éditions CC0. 104 viennent d'éditions sous CC BY-NC (Talmud William Davidson, Rambam, Kitsour et Midrach Rabba de Torat Emet, Mekhilta Beeri) : usage non commercial, comme pour les halakhot. Pour 65 citations (Radak, et un passage du Malbim), Sefaria ne déclare pas de licence : elles restent courtes.
 - **Ce qui reste ouvert** : les questions des relecteurs et les usages à confirmer sont dans le [document 11](11-points-a-trancher.md). Les phrases des 57 contextes rédigés par les agents sont plus longues que celles des 7 premiers (57 mots en médiane contre 36).
 

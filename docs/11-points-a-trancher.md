@@ -32,36 +32,36 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 20. Ouvrages cités de seconde main | Les laisser ainsi | inchangé |
 | 21. Kitsour Yalkout Yossef | La copie Torat Emet suffit | inchangé |
 | 22. Cours du Rav David Yossef | On s'appuie sur la traduction anglaise | inchangé |
-| 23. Deux commentateurs qui divergent | Donner les deux explications, chacune avec son auteur (huit contextes à compléter) | à faire |
+| 23. Deux commentateurs qui divergent | Donner les deux explications, chacune avec son auteur (huit contextes à compléter) | fait |
 | 24. Les deux lectures déjà données | Les garder, selon la règle du point 23 | inchangé |
 | 25. Rachi qui reprend une baraita | Citer Rachi, comme aujourd'hui | inchangé |
 | 26 et 27. Le rapprochement sans source | Garder le constat, sans dire que c'est la raison du choix | inchangé |
-| 28. Balak | Chercher une source séfarade pour la règle des parachiot jointes | à faire |
+| 28. Balak | Chercher une source séfarade pour la règle des parachiot jointes | fait : le Choul'han Aroukh lui-même, O.H. 284:7 |
 | 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou » | inchangé |
-| 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | à faire |
-| 31. Ki Tissa | Dire, avec Rachi, que c'est l'érev rav qui a fait le veau | à faire |
-| 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | à faire |
-| 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | à faire |
-| 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | à faire |
+| 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | fait |
+| 31. Ki Tissa | Dire, avec Rachi, que c'est l'érev rav qui a fait le veau | fait |
+| 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | fait |
+| 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | fait |
+| 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | fait |
 | 35. Metsora | Garder la phrase telle quelle | inchangé |
 | 36. Terouma | Ne pas ajouter « גרים גרורים » | inchangé |
 | 37. Vaéra | Garder la phrase sur les 42 années de famine | inchangé |
-| 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | à faire |
+| 38. Tazria | Dire « selon le midrach » pour « Naaman a tué A'hav » | déjà écrit ainsi |
 | 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
-| 40. Kedochim chez les Edot | Dire ce que lit chaque rite | à faire |
+| 40. Kedochim chez les Edot | Dire ce que lit chaque rite | fait |
 | 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | inchangé |
 | 42. Behar | Garder le rapprochement du Séder Olam | inchangé |
 | 43. Bamidbar | Laisser de côté l'épisode de la femme de Hochéa | inchangé |
-| 44. Nasso | Retirer le compte des vingt ans « aux jours de Yifta'h » | à faire |
+| 44. Nasso | Retirer le compte des vingt ans « aux jours de Yifta'h » | fait |
 | 45. Kora'h | Garder « Kora'h et les siens » | inchangé |
-| 46. Massei | Donner les deux : Ta'anit 5b, puis Rachi sur Yirmeyahou 2:10 | à faire |
-| 47. Vaèt'hanane | Écrire « Romulus, qui fonda Rome » | à faire |
-| 48. Reé | Rachi veut dire : « Je rendrai à David ses bontés » | à faire |
-| 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | à faire |
-| 50. Mikets | Ajouter, d'après Makot 23b, que la voix céleste est connue par tradition | à faire |
+| 46. Massei | Donner les deux : Ta'anit 5b, puis Rachi sur Yirmeyahou 2:10 | fait |
+| 47. Vaèt'hanane | Écrire « Romulus, qui fonda Rome » | fait |
+| 48. Reé | Rachi veut dire : « Je rendrai à David ses bontés » | fait |
+| 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | fait |
+| 50. Mikets | Ajouter, d'après Makot 23b, que la voix céleste est connue par tradition | fait |
 | 51. Ouziya, 'Hizkiya | Chaque contexte suit la graphie du verset qu'il cite | inchangé |
 | 52. Yerov'am | Garder « Yerov'am » | inchangé |
-| 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | à faire |
+| 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | fait |
 | 54. Éditions sous CC BY-NC | Les garder ; l'application reste non commerciale | inchangé |
 | 55. Radak et Malbim sans licence déclarée | Les garder | inchangé |
 | 56. Longueur des phrases | Essayer : retirer les sources du fil de la phrase et les mettre en notes | à essayer |
