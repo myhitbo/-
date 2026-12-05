@@ -127,7 +127,7 @@
     const l = p.lecture, P = d.parachiot[p.paracha], reg = P['alyot_' + o.nusah] || P.alyot;
     const sept = reg.filter(a => /^[1-7]$/.test(a[0]));
     const alyot = sept.map((a, i) => { const n = L.nombreVersets(a[2], a[3], d.longueurs[a[1]]);
-      return { name: window.SM_I18N.fr.alyot[i], heb: HEB[i], verses: span(a[2], a[3]), min: Math.max(3, Math.round(n * 0.4)), count: n,
+      return { name: window.SM_I18N.fr.alyot[i], heb: HEB[i], verses: span(a[2], a[3]), count: n,
         ref: a[1] + ' ' + a[2] + '-' + a[3], livre: a[1], debut: a[2], fin: a[3], get v() { return verses(this); } }; });
     /* Chabbat spécial : le Maftir (et, avec trois Sifrei Torah, la septième montée) qui ne sont pas de la Paracha */
     const base = {}; reg.forEach(a => { base[a[0]] = a.slice(1).join(' '); });
@@ -142,7 +142,7 @@
       /* « Béréchit 32:4 – 36:43 » : le nom du livre est traduit à l'affichage (pref) */
       parashaRef: FR_BOOKS[TORAH.indexOf(sept[0][1])] + ' ' + L.plage(sept[0][2], sept[6][3]).replace('–', ' – '), alyot,
       haftara: { parts, extra, origine: l.haftaraDe, premier: parts.length ? parts[0].livre + ' ' + parts[0].debut + '-' + parts[0].fin : '', ref: parts.map(x => x.ref).join(' ; '),
-        extraRef: extra.map(x => x.label + (/^(fr|tn)$/.test(get('lang') || 'fr') ? ' : ' : ': ') + x.ref).join(/^(fr|tn)$/.test(get('lang') || 'fr') ? ' ; ' : '; '), reasons: l.raisons.map(nom), rite: riteName(o.nusah), min: Math.max(2, Math.round(count * 0.15)), count } };
+        extraRef: extra.map(x => x.label + (/^(fr|tn)$/.test(get('lang') || 'fr') ? ' : ' : ': ') + x.ref).join(/^(fr|tn)$/.test(get('lang') || 'fr') ? ' ; ' : '; '), reasons: l.raisons.map(nom), rite: riteName(o.nusah), count, get min() { return haftaraMin(w); } } };
     if (special) w.special = special;
     return w;
   }
@@ -239,19 +239,57 @@
     return [0, 1, 2, 3, 4, 5, 6].map(i => ({ from: i, to: i, day: i }));
   }
   /* ---------- Temps de lecture ----------
-     Tout part du nombre de mots à lire et de la vitesse choisie dans le lecteur (réglage `spd`) :
-     à ×1, WPM mots à la minute pour le texte hébreu ; le Targoum est lu plus lentement (réglage `tf`, 0,8 = 20 % plus lent).
-     Le même calcul sert au défilement automatique, au temps restant et à toutes les durées affichées :
-     ils ne dépendent donc ni de la taille du texte ni de la largeur de l'écran. */
-  const WPM = 160, SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3], SPEED0 = 2;
-  const wordCount = (s) => { const m = String(s || '').trim(); return m ? m.split(/[\s\u05BE]+/).length : 0; };
+     Le temps se compte en syllabes, lues sur les voyelles du texte : une par voyelle, chourouq compris ; le chva compte
+     quand il se prononce (en tête de mot, le second de deux chvas, sous un dagech fort), pas quand il est muet.
+     S'y ajoutent les pauses que marquent les te'amim, selon le plus fort du mot : Sof Passouq, Etna'hta, puis les
+     « rois » (Segol, Chalchélet, Zaqef, Tip'ha), les « ducs » (Revi'a, Zarqa, Pachta, Yetiv, Tevir) et les plus petits.
+     Le Targoum n'a pas de te'amim : une pause en fin de verset et une petite par mot, la moyenne de l'hébreu.
+     Un texte sans voyelles (Targoum Yerouchalmi en ligne) : 0,6 syllabe par lettre, la moyenne de la Torah et d'Onkelos.
+     À ×1 : SYL syllabes par seconde (étalonnage : docs/05, « Temps de lecture ») ; la vitesse du lecteur (réglage `spd`)
+     multiplie le tout ; le Targoum est lu plus lentement (réglage `tf`, 0,8 = 20 % plus lent).
+     Le même calcul sert au défilement automatique, au temps restant et à toutes les durées affichées (alyot, Haftara,
+     Meguila, rappels, impression) : elles ne dépendent ni de la taille du texte ni de la largeur de l'écran. */
+  const SYL = 4.2, SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3], SPEED0 = 2;
+  const PAUSE = {}, PAUSE_SOF = 0.7, PAUSE_PASEQ = 0.1, PAUSE_MOT = 0.11, SYL_LETTRE = 0.6;
+  [['֑', 0.45], ['֖֒֓֔֕', 0.25], ['֛֚֮֗֘֙', 0.15], ['֜֝֞֟֠֡', 0.1]]
+    .forEach(([cs, p]) => { for (const c of cs) PAUSE[c] = p; });
+  const LETTRE = /[א-ת]/, VOY = /[ֱ-ׇֻ]/, CHVA = 'ְ', DAGESH = 'ּ';
+  function syllabesMot(mot) {
+    const L = []; for (const ch of mot) { if (LETTRE.test(ch)) L.push({ l: ch, s: '' }); else if (L.length) L[L.length - 1].s += ch; }
+    let n = 0;
+    L.forEach((x, i) => {
+      const p = L[i - 1];
+      if (VOY.test(x.s)) n++;
+      else if (x.l === 'ו' && x.s.indexOf(DAGESH) >= 0 && x.s.indexOf(CHVA) < 0) { if (!p || !VOY.test(p.s)) n++; }   /* chourouq */
+      else if (x.s.indexOf(CHVA) >= 0 && i < L.length - 1 && (i === 0 || p.s.indexOf(CHVA) >= 0 || (x.s.indexOf(DAGESH) >= 0 && VOY.test(p.s) && 'בגדכפת'.indexOf(x.l) < 0))) n++;
+    });
+    return n;
+  }
+  /* Secondes à ×1 pour lire un texte une fois, gardées en mémoire (le lecteur les redemande à chaque image) */
+  const memoSec = new Map();
+  function baseSec(text) {
+    const s = String(text || ''); let r = memoSec.get(s); if (r !== undefined) return r;
+    let syl = 0, pause = 0, vocalise = false, mots = 0;
+    for (const m of s.split(/\s+/)) {
+      if (!LETTRE.test(m)) continue; mots++;
+      for (const part of m.split('־')) { const n = syllabesMot(part); syl += n; if (n) vocalise = true; }
+      let w = 0; for (const ch of m) if (PAUSE[ch] > w) w = PAUSE[ch]; pause += w;
+      if (m.indexOf('׀') >= 0) pause += PAUSE_PASEQ;
+    }
+    if (!vocalise) syl = Math.round((s.match(/[א-ת]/g) || []).length * SYL_LETTRE);
+    if (!/[֑-֮]/.test(s)) pause = mots * PAUSE_MOT;
+    if (/[׃:]\s*$/.test(s)) pause += PAUSE_SOF;
+    r = syl / SYL + pause;
+    if (memoSec.size > 20000) memoSec.clear(); memoSec.set(s, r);
+    return r;
+  }
   const speedIndex = () => { const i = get('spd'); return (i === undefined || i === null || !SPEEDS[i]) ? SPEED0 : i; };
   const targumFactor = () => { const t = get('tf'); return (t === undefined || t === null) ? 0.8 : t; };
-  /* Secondes pour lire un texte une fois (au moins une seconde) */
-  const readSec = (text, isTargum) => Math.max(1, wordCount(text) / (WPM * SPEEDS[speedIndex()] / 60 * (isTargum ? targumFactor() : 1)));
+  /* Secondes pour lire un texte une fois, à la vitesse choisie (au moins une seconde) */
+  const readSec = (text, isTargum) => Math.max(1, baseSec(text) / (SPEEDS[speedIndex()] * (isTargum ? targumFactor() : 1)));
   /* Secondes pour une alya : chaque verset deux fois, puis son Targoum (ou ce qui le remplace quand Onkelos ne traduit pas) */
   function alyaSec(a) {
-    if (!a || !a.v) return ((a && a.min) || 0) * 60;
+    if (!a || !a.v) return ((a && a.count) || 0) * (2 * SEC_VERSET_TORAH + SEC_VERSET_TARGOUM / targumFactor()) / SPEEDS[speedIndex()];
     const nt = get('nt') || 'deux'; let s = 0;
     a.v.forEach(v => { s += 2 * readSec(v.he);
       if (!v.nt) { s += readSec(v.onk, true); return; }
@@ -259,8 +297,17 @@
     return s;
   }
   const toMin = (sec) => Math.max(1, Math.round(sec / 60));
+  /* Tant que le texte n'est pas chargé : un verset moyen, en syllabes et en secondes de pause (une lecture, à ×1),
+     mesuré sur toute la Torah (5 847 versets), Onkelos, et les Prophètes et Meguilot embarqués (3 641 versets) */
+  const SEC_VERSET_TORAH = 32.4 / SYL + 2.27, SEC_VERSET_TARGOUM = 33.8 / SYL + 2.26, SEC_VERSET_NAVI = 34.9 / SYL + 2.37;
+  /* Un passage lu une fois (Haftara, Meguila) : sur son texte, sinon sur son nombre de versets */
+  const onceMin = (blocks, count) => toMin(blocks ? blocks.reduce((a, b) => a + readSec(b.text), 0) : count * SEC_VERSET_NAVI / SPEEDS[speedIndex()]);
+  function haftaraMin(W) { const h = W && W.haftara; return h ? onceMin(haftaraBlocks(W), h.count) : 0; }
   window.SM_SPEEDS = SPEEDS;
   window.SM_SPEED_INDEX = speedIndex;
+  window.SM_TEXT_SEC = baseSec;   /* secondes à ×1 pour lire un texte une fois (tests, étalonnage) */
+  window.SM_SYLLABES = (t) => String(t || '').split(/[\s\u05BE]+/).reduce((n, m) => n + syllabesMot(m), 0);
+  window.SM_SYL = SYL;
   window.SM_BLOCK_SEC = (b) => readSec(b.text, b.kind === 'targum');   /* durée d'un bloc du lecteur */
 
   const sessionAt = (n) => { const from = Math.min(6, n); return sessions().find(x => from >= x.from && from <= x.to) || { from, to: 6, day: 6 }; };
@@ -459,7 +506,7 @@
     const al = w.alyot.slice(from); const chars = al.reduce((a, x) => a + x.v.reduce((b, v) => b + v.he.length + (v.onk || '').length, 0), 0);
     const hb = haftaraBlocks(w), hchars = hb ? hb.reduce((a, b) => a + b.text.length, 0) : 0;
     return { from, names: al.map((a, k) => AN(from + k)), range: al.length > 1 ? AN(from) + ' – ' + AN(6) : AN(from), first: AN(from) + ' · ' + al[0].v[0].ref,
-      min: rangeMin(w, from, 6), pages: Math.max(1, Math.ceil((chars + hchars) / 3400)), count: al.length, haftara: hb ? w.haftara.ref : '' };
+      min: rangeMin(w, from, 6) + (hb ? haftaraMin(w) : 0), pages: Math.max(1, Math.ceil((chars + hchars) / 3400)), count: al.length, haftara: hb ? w.haftara.ref : '' };
   };
   const esc = (s) => String(s || '').replace(/[&<>]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[ch]);
   window.SM_PRINT = function (all) {
@@ -540,7 +587,7 @@
       const parts = g.passages.map(x => ({ livre: x.livre, debut: x.debut, fin: x.fin, count: L.nombreVersets(x.debut, x.fin, d.longueurs[x.livre]) }));
       const count = parts.reduce((a, x) => a + x.count, 0);
       m = { date, livre: g.livre, cle: date + '|' + g.livre, name: nom(g.titre), he: g.titre.he, court: nom(d.livres[g.livre]), day: nom(g.jour), parts, count,
-        chapitres: Object.keys(d.longueurs[g.livre]).length, min: Math.max(2, Math.round(count * 0.15)) };
+        chapitres: Object.keys(d.longueurs[g.livre]).length, get min() { return onceMin(meguilaBlocks(this), count); } };
     }
     memoMeg = { stamp, m }; return m;
   }
@@ -610,7 +657,8 @@
       /* Les durées se calculent sur le texte : les rappels aussi */
       if (window.SM_RERENDER) SM_RERENDER(); if (window.SM_SYNC_REMINDERS) SM_SYNC_REMINDERS();
       /* La Meguila proposée sur l'accueil : son texte, pour l'ouvrir sans attendre */
-      const mg = meguilaProposee(); if (mg) await Promise.all(megNeeds(mg).filter(x => !lue(x)).map(x => SM_DONNEES.charge(x)));
+      const mg = meguilaProposee(), mq = mg ? megNeeds(mg).filter(x => !lue(x)) : [];
+      if (mq.length) { await Promise.all(mq.map(x => SM_DONNEES.charge(x))); if (window.SM_RERENDER) SM_RERENDER(); }
       /* Le contexte des Haftarot : chargé une fois, puis affiché */
       if (!lue('contexte')) { try { await SM_DONNEES.charge('contexte'); if (window.SM_RERENDER) SM_RERENDER(); } catch (e) { /* absent de cette copie */ } }
       if (await yerushalmi(w)) { if (window.SM_RERENDER) SM_RERENDER(); }

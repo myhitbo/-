@@ -35,6 +35,8 @@ function application(reglages = {}, iso = '2026-11-26') {
   return { w: fenetre, etat, stock, date: (d) => { fenetre.SM_NOW = Date.parse(`${d}T11:00:00Z`); } };
 }
 const refs = (h) => h.parts.map((p) => p.ref).join(' ; ');
+/** Les minutes affichées pour des blocs du lecteur lus à ×1 (le Targoum 20 % plus lent), comme l'application les arrondit. */
+const minutes = (w, blocs) => Math.max(1, Math.round(blocs.reduce((s, b) => s + w.SM_TEXT_SEC(b.text) / (b.kind === 'targum' ? 0.8 : 1), 0) / 60));
 
 test('la page charge les scripts dans l\'ordre : calendrier, moteur, données, puis l\'application', () => {
   const scripts = [...web('index.html').matchAll(/<script src="([^"]+)"/g)].map((m) => m[1]);
@@ -120,6 +122,31 @@ test('Vézot haBérakha : la lecture de la période jusqu\'à Sim\'hat Torah ; l
   assert.equal(refs(israel.w.SM_WEEK(0).haftara), 'Yehochoua 1:1–18');
 });
 
+test('le temps de lecture : les syllabes du texte, les pauses des te\'amim, le même calcul partout', () => {
+  const { w, etat } = application();
+  // Une syllabe par voyelle ; le chva compte en tête de mot, en second de deux chvas, sous un dagech fort ; le chourouq compte.
+  const syl = { 'בְּרֵאשִׁ֖ית': 3, 'בָּרָ֣א': 2, 'אֱלֹהִ֑ים': 3, 'וַיִּשְׁמְר֖וּ': 4, 'וּמֵ֤ת': 2, 'וַיֵּ֣בְךְּ': 2, 'הַשָּׁמַ֖יִם': 4, 'וַיְדַבֵּ֥ר': 3, 'שְׁנַיִם': 3, 'כָּל־הָאָֽרֶץ׃': 4, 'תִּשְׁמְרוּ': 3, 'מִקְרָא': 2 };
+  for (const [mot, n] of Object.entries(syl)) assert.equal(w.SM_SYLLABES(mot), n, mot);
+  // Les pauses : Sof Passouq, puis Etna'hta, puis Tip'ha, plus que rien ; sans te'amim, une petite pause par mot.
+  const sec = (t) => w.SM_TEXT_SEC(t) - w.SM_SYLLABES(t) / w.SM_SYL;
+  assert.ok(sec('הָאָֽרֶץ׃') > sec('אֱלֹהִ֑ים') && sec('אֱלֹהִ֑ים') > sec('בְּרֵאשִׁ֖ית') && sec('בְּרֵאשִׁ֖ית') > sec('בָּרָ֣א'));
+  assert.equal(Math.round(sec('בָּרָ֣א') * 100), 0);
+  assert.equal(Math.round(sec('אִלֵין פִּתְגָמַיָא׃') * 100), 92); // deux mots d'Onkelos et la fin du verset
+  // Un texte sans voyelles : 0,6 syllabe par lettre.
+  assert.equal(Math.round((w.SM_TEXT_SEC('אלין פתגמיא') - 0.22) * w.SM_SYL), 6);
+  // Une alya : la somme des blocs du lecteur, à ×1, le Targoum 20 % plus lent.
+  etat.par = 0; etat.alya = 0;
+  const A = w.SM_ALYOT(), b = w.SM_BLOCKS();
+  const total = b.reduce((s, x) => s + w.SM_TEXT_SEC(x.text) / (x.kind === 'targum' ? 0.8 : 1), 0);
+  assert.equal(Math.round(A[0].sec), Math.round(total));
+  assert.equal(A[0].min, minutes(w, b));
+  // La vitesse du lecteur divise tout : ×2, deux fois moins de temps.
+  etat.spd = 5; assert.equal(Math.round(w.SM_ALYOT()[0].sec * 2), Math.round(total));
+  // La Haftara : son texte lu une fois.
+  delete etat.spd; etat.alya = 7;
+  assert.equal(w.SM_G().haftara.min, minutes(w, w.SM_BLOCKS()));
+});
+
 test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une fois, lue sans toucher à la paracha', () => {
   // Décisions du propriétaire (02/12/2026). Pourim 5786 : mardi 03/03/2026 ; Paris, coucher du soleil vers 18 h 35.
   const a = application({}, '2026-03-02');
@@ -127,8 +154,9 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
   assert.equal(a_('2026-03-02T11:00:00Z').hasMeguila, false); // la veille, à midi
   const soir = a_('2026-03-02T19:30:00Z'); // le soir : le 14 Adar a commencé
   assert.equal(soir.hasMeguila, true);
-  assert.deepEqual([soir.meguila.name, soir.meguila.he, soir.meguila.when, soir.meguila.label, soir.meguila.done],
-    ['Meguilat Esther', 'מגילת אסתר', 'Pourim · ce soir et demain', '10 chapitres, 167 versets, 25 min', false]);
+  assert.deepEqual([soir.meguila.name, soir.meguila.he, soir.meguila.when, soir.meguila.done], ['Meguilat Esther', 'מגילת אסתר', 'Pourim · ce soir et demain', false]);
+  const minEsther = soir.meguila.label.match(/^10 chapitres, 167 versets, (\d+) min$/);
+  assert.ok(minEsther, soir.meguila.label);
   assert.equal(soir.meguila.href, 'V2-Lecteur.dc.html?par=2026-03-03&alya=8');
   assert.match(soir.meguila.note, /rouleau/);
   const jour = a_('2026-03-03T11:00:00Z');
@@ -142,6 +170,8 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
   assert.deepEqual(Array.from(b.slice(0, 2), (x) => `${x.kind} ${x.n} ${x.label} ${x.ref}`), ['mikra 1 Esther 1:1', 'mikra 1 Esther 1:2']);
   assert.ok(b[0].text.startsWith('וַיְהִ֖י בִּימֵ֣י אֲחַשְׁוֵר֑וֹשׁ'));
   assert.equal(b[166].ref, '10:3');
+  // La durée de la carte est celle du texte lu une fois (le calcul du lecteur).
+  assert.equal(Number(minEsther[1]), minutes(a.w, b));
   const G = a.w.SM_G();
   assert.deepEqual([G.alyaName, G.readParasha, G.doneTitle, G.afterText], ['Meguila', 'Meguilat Esther', 'Meguilat Esther terminée', 'La Meguila est lue.']);
   // Lue : notée à part, ni dans les 7 alyot ni dans le carnet.
@@ -162,8 +192,8 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
 
   // Eikha, jeudi 23/07/2026 : 154 versets, puis l'avant-dernier redit.
   const av = application({}, '2026-07-23');
-  assert.deepEqual([av.w.SM_G().meguila.name, av.w.SM_G().meguila.label], ['Meguilat Eikha', '5 chapitres, 155 versets, 23 min']);
   av.etat.par = '2026-07-23'; av.etat.alya = 8;
+  assert.deepEqual([av.w.SM_G().meguila.name, av.w.SM_G().meguila.label], ['Meguilat Eikha', `5 chapitres, 155 versets, ${minutes(av.w, av.w.SM_BLOCKS())} min`]);
   assert.deepEqual(Array.from(av.w.SM_BLOCKS().slice(-2), (x) => x.ref), ['5:22', '5:21']);
 
   // Chir haChirim, Ruth et Kohélet, lues un Chabbat ou un Yom tov : dès la veille.
