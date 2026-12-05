@@ -47,19 +47,21 @@ SCREENS.accueil = {
       </div></sc-if>
     </div>
     <div role="list" style="position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr))">
+      <sc-if value="{{wk.hasToday}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{wk.today}}"></span></sc-if>
       <span aria-hidden="true" style="position: absolute; top: 30px; height: 2px; border-radius: 1px; background: var(--line2); inset-inline-start: 7.14%; width: 85.72%"></span>
       <span aria-hidden="true" style="{{wk.fill}}"></span>
       <sc-for list="{{pts}}" as="p" hint-placeholder-count="7">
-        <button role="listitem" onClick="{{p.pick}}" aria-label="{{p.aria}}" style="position: relative; min-width: 0; min-height: 66px; padding: 0; border: none; background: none; font-family: inherit; color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer">
+        <button role="listitem" onClick="{{p.pick}}" aria-label="{{p.aria}}" style="position: relative; min-width: 0; min-height: 80px; padding: 0 0 6px; border: none; background: none; font-family: inherit; color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer">
           <span style="{{p.dayStyle}}">{{p.day}}</span>
-          <span style="width: 100%; height: 26px; display: flex; align-items: center; justify-content: center"><span style="{{p.dot}}"></span></span>
+          <span style="width: 100%; height: 26px; display: flex; align-items: center; justify-content: center"><span style="{{p.dot}}"><sc-if value="{{p.read}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span></span>
           <span style="{{p.nameStyle}}">{{p.name}}</span>
+          <span class="count" style="font-size: 10px; line-height: 12px; color: var(--soft)">{{p.min}}</span>
         </button>
       </sc-for>
     </div>
     <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line)">
       <div style="min-width: 0">
-        <p class="cap" style="margin: 0">{{sel.day}} · {{sel.status}}</p>
+        <p class="cap" style="margin: 0">{{sel.day}}{{sel.status}}</p>
         <p class="serif" style="margin: 4px 0 0; font-size: clamp(28px, 9vw, 34px); font-weight: 500; line-height: 1; letter-spacing: -0.01em">{{sel.name}}</p>
         <p style="margin: 4px 0 0"><span lang="he" dir="rtl" style="font-family: 'Frank Ruhl Libre', serif; font-size: 18px; color: var(--soft)">{{sel.heb}}</span></p>
       </div>
@@ -79,7 +81,7 @@ SCREENS.accueil = {
 
   <sc-if value="{{notFinished}}" hint-placeholder-val="{{true}}">
     <div style="display: flex; gap: 10px">
-      <a href="{{readHref}}" style="flex: 1; min-width: 0; height: 56px; border-radius: 28px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 18px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex-shrink: 0"><path d="M6 4l14 8-14 8z" fill="currentColor"></path></svg><span style="overflow: hidden; text-overflow: ellipsis">{{readLabel}}</span><span class="count" style="flex-shrink: 0; font-weight: 500; opacity: 0.7">{{readMin}}</span></a>
+      <a href="{{readHref}}" style="flex: 1; min-width: 0; height: 56px; border-radius: 28px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 18px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex-shrink: 0"><path d="M6 4l14 8-14 8z" fill="currentColor"></path></svg><span style="display: flex; flex-direction: column; align-items: flex-start; min-width: 0; line-height: 1.15"><span style="max-width: 100%; overflow: hidden; text-overflow: ellipsis">{{readLabel}}</span><span class="count" style="font-size: 12.5px; font-weight: 500; opacity: 0.7">{{readMin}}</span></span></a>
       <button onClick="{{markRead}}" aria-label="{{markLabel}}" class="glass" style="flex-shrink: 0; height: 56px; padding: 0 18px; border-radius: 28px; color: var(--text); display: flex; align-items: center; gap: 8px; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg><span>{{t.stRead}}</span></button>
     </div>
   </sc-if>
@@ -224,10 +226,12 @@ class Component extends DCLogic {
     const s = this.st();
     if (!this._x) this._x = { mr: () => this.markRead(), rs: () => this.setState({ done: 2, sel: 2, shown: undefined, toast: false }) };
     const special = !!(window.SM_PLAN && SM_PLAN().special);
-    const a = { ...ALYOT[s.sel], name: SM_ALYA(s.sel), day: special ? SM_TR().beforeST : s.sel === 6 ? SM_TR().shabbat : SM_WEEKDAY(s.sel) };
-    a.day = a.day.charAt(0).toUpperCase() + a.day.slice(1); a.heb = SM_HEB(a.name, a.heb);
     /* Prochaine séance selon le rythme choisi : une alya, plusieurs, ou toute la paracha */
     const t = SM_TR(), F = SM_FMT, plan = window.SM_PLAN ? SM_PLAN() : { rh: 0, from: Math.min(s.done, 6), to: Math.min(s.done, 6), today: new Date().getDay() };
+    /* Le jour de l'Alya choisie : celui de sa séance (2 ou 3 séances, la Paracha d'un coup) ; aucun en lecture libre */
+    const sSel = (plan.sessions || [{ from: s.sel, to: s.sel, day: s.sel }]).find(x => s.sel >= x.from && s.sel <= x.to);
+    const a = { ...ALYOT[s.sel], name: SM_ALYA(s.sel), day: special ? t.beforeST : !sSel ? '' : sSel.day === 6 ? t.shabbat : SM_WEEKDAY(sSel.day) };
+    a.day = a.day ? a.day.charAt(0).toUpperCase() + a.day.slice(1) + ' · ' : ''; a.heb = SM_HEB(a.name, a.heb);
     const from = Math.min(s.done, 6), late = s.done < 7 ? (plan.late || 0) : 0;
     /* En retard : le bouton enchaîne ce qui reste jusqu'à la séance d'aujourd'hui (pas de reproche, un seul geste) */
     const to = Math.max(from, plan.to, late > 0 && plan.dueToday !== undefined ? Math.min(6, plan.dueToday) : -1);
@@ -247,25 +251,30 @@ class Component extends DCLogic {
     const ctxVals = { ctx, ctxLang, ctxChev: chevron(ctxOpen), ctxCap: t.ctxCap, ctxHint: ctx.some(c => c.segs.some(g => g.sup)) ? t.ctxHintNotes : t.ctxHint,
       ctxOpen, ctxAria: String(ctxOpen), ctxLabel: ctxOpen ? t.ctxHide : t.ctxCap, toggleCtx: () => this.setState({ ctx: !ctxOpen }),
       hCap: F(t.haftaraCap, { rite: haftara.rite || '' }), hRead: F(t.readMin, { min: haftara.min || 0 }) };
-    /* La frise de la semaine : un point par Alya, du dimanche au Chabbat ; pleine = lue, contour = à lire maintenant,
-       pointillé = en retard, petit point = à venir ; le jour d'aujourd'hui en couleur. Toucher un point montre son Alya. */
-    const lateTo = from + late - 1, todayIdx = plan.today;
+    /* La frise de la semaine : un point par Alya ; pleine et cochée = lue, contour = à lire maintenant, pointillé = en retard,
+       petit point = à venir. Au-dessus, le jour de chaque séance selon le rythme (une Alya par jour, la Paracha d'un coup,
+       2 ou 3 séances ; rien en lecture libre ni avant Sim'hat Torah) ; une bande marque la séance d'aujourd'hui.
+       Dessous, le nom et la durée. Toucher un point montre son Alya. */
+    const lateTo = from + late - 1, todayIdx = plan.today, sess = plan.special ? [] : (plan.sessions || []);
+    const sToday = sess.find(x => x.day === todayIdx);
     const pts = [0, 1, 2, 3, 4, 5, 6].map(i => { const read = i < s.done, now = !read && i >= from && i <= to, isLate = !read && late > 0 && i <= lateTo, on = i === s.sel;
-      const size = on ? 18 : read || now || isLate ? 14 : 8;
-      const dot = 'display: block; box-sizing: border-box; width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; transition: all .25s ease; ' +
+      const size = read ? 16 : on ? 18 : now || isLate ? 14 : 8;
+      const dot = 'display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; transition: all .25s ease; ' +
         (read ? 'background: var(--accent-line);' : isLate ? 'border: 2px dashed var(--accent-line); background: var(--bg);' : now ? 'border: 3px solid var(--accent-line); background: var(--bg);' : 'background: var(--line2);') +
         (on ? ' box-shadow: 0 0 0 5px var(--hl);' : '');
-      const day = plan.special ? '' : i === 6 ? t.shabbatShort : SM_WEEKDAY(i, 'short').replace('.', '');
-      return { pick: () => this.setState({ sel: i }), dot, day, name: SM_ALYA(i),
-        aria: SM_ALYA(i) + ' · ' + (read ? t.stRead : isLate ? t.stLate : now ? t.stToRead : t.stLater),
-        dayStyle: 'height: 14px; font-size: 10.5px; line-height: 14px; letter-spacing: 0.04em; text-transform: uppercase; ' + (i === todayIdx ? 'font-weight: 800; color: var(--accent);' : 'font-weight: 600; color: var(--soft);'),
+      const se = sess.find(x => x.from === i), inToday = !!sToday && i >= sToday.from && i <= sToday.to;
+      const day = se ? (se.day === 6 ? t.shabbatShort : SM_WEEKDAY(se.day, 'short').replace('.', '')) : '';
+      return { pick: () => this.setState({ sel: i }), dot, read, day, name: SM_ALYA(i), min: ALYOT[i] ? ALYOT[i].min + ' ' + t.min : '',
+        aria: SM_ALYA(i) + ' · ' + (read ? t.stRead : isLate ? t.stLate : now ? t.stToRead : t.stLater) + (ALYOT[i] ? ' · ' + ALYOT[i].min + ' ' + t.min : ''),
+        dayStyle: 'height: 14px; font-size: 10.5px; line-height: 14px; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; ' + (inToday ? 'font-weight: 800; color: var(--accent);' : 'font-weight: 600; color: var(--soft);'),
         nameStyle: 'max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; line-height: 14px; ' + (on ? 'font-weight: 700; color: var(--text);' : read ? 'font-weight: 600; color: var(--text);' : 'font-weight: 500; color: var(--soft);') }; });
     const fillTo = Math.min(s.done, 6);
-    const wk = { cap: s.done >= 7 ? t.weekProgress : t.remaining, big: s.done >= 7 ? '7/7' : s.shown, unit: s.done >= 7 ? '' : t.min,
+    const wk = { hasToday: !!sToday && s.done < 7, today: sToday ? 'position: absolute; top: -4px; bottom: 0; border-radius: 14px; background: var(--hl); opacity: 0.7; inset-inline-start: calc(' + (sToday.from / 7 * 100).toFixed(2) + '% + 2px); width: calc(' + ((sToday.to - sToday.from + 1) / 7 * 100).toFixed(2) + '% - 4px)' : '',
+      cap: s.done >= 7 ? t.weekProgress : t.remaining, big: s.done >= 7 ? '7/7' : s.shown, unit: s.done >= 7 ? '' : t.min,
       line: (s.done >= 7 ? G0.allReadLine || t.doneAll : F(t.wkLine, { n: s.done })) + (late > 0 ? F(late === 1 ? t.wkLate1 : t.wkLateN, { n: late }) : ''),
       fill: 'position: absolute; top: 30px; height: 2px; border-radius: 1px; background: var(--accent-line); inset-inline-start: 7.14%; transition: width .4s ease; width: ' + (fillTo / 7 * 100).toFixed(2) + '%' };
     const readSec = ALYOT.slice(from, to + 1).reduce((a, x) => a + (x.sec || x.min * 60), 0);
-    const progVals = { pts, wk, readMin: '· ' + Math.max(1, Math.round(readSec / 60)) + ' ' + t.min };
+    const progVals = { pts, wk, readMin: Math.max(1, Math.round(readSec / 60)) + ' ' + t.min };
     progVals.yearBar = 'display: block; height: 100%; border-radius: 3px; background: var(--accent-line); width: ' + Math.round(((window.SM_G ? G0.yearDone : 0) || 0) / 54 * 100) + '%';
     return { ...ctxVals, ...progVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode),
       sel: { ...a, status }, today, minLeft: s.shown, markRead: this._x.mr, reset: this._x.rs, readLabel, markLabel: F(t.markRead, { name: SM_ALYA(from) }), toastLine: F(t.toast, { name: s.toastName || '' }), readHref: 'V2-Lecteur.dc.html?par=0&alya=' + from + '&to=' + to,

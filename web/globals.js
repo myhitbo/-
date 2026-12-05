@@ -249,7 +249,7 @@
      multiplie le tout ; le Targoum est lu plus lentement (réglage `tf`, 0,8 = 20 % plus lent).
      Le même calcul sert au défilement automatique, au temps restant et à toutes les durées affichées (alyot, Haftara,
      Meguila, rappels, impression) : elles ne dépendent ni de la taille du texte ni de la largeur de l'écran. */
-  const SYL = 4.2, SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3], SPEED0 = 2;
+  const SYL = 3.95, SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3], SPEED0 = 2;
   const PAUSE = {}, PAUSE_SOF = 0.7, PAUSE_PASEQ = 0.1, PAUSE_MOT = 0.11, SYL_LETTRE = 0.6;
   [['֑', 0.45], ['֖֒֓֔֕', 0.25], ['֛֚֮֗֘֙', 0.15], ['֜֝֞֟֠֡', 0.1]]
     .forEach(([cs, p]) => { for (const c of cs) PAUSE[c] = p; });
@@ -324,7 +324,7 @@
     const due = (rh === 3 || special) ? 0 : sessions().filter(x => x.day < d).reduce((a, x) => Math.max(a, x.to + 1), 0);
     /* dueToday : la dernière Alya à avoir lue ce soir, selon le rythme (pour enchaîner le retard) */
     const dueToday = (rh === 3 || special) ? cur.to : sessions().filter(x => x.day <= d).reduce((a, x) => Math.max(a, x.to), cur.to);
-    return { rh, special, dueToday, from: Math.min(6, n), to: cur.to, day: cur.day, today: special ? -1 : d, late: n >= 7 ? 0 : Math.max(0, due - n), done: n >= 7, min: rangeMin(s.cur, Math.min(6, n), cur.to), names: [0, 1, 2, 3, 4, 5, 6].map(AN) };
+    return { rh, special, dueToday, sessions: rh === 3 ? [] : sessions(), from: Math.min(6, n), to: cur.to, day: cur.day, today: special ? -1 : d, late: n >= 7 ? 0 : Math.max(0, due - n), done: n >= 7, min: rangeMin(s.cur, Math.min(6, n), cur.to), names: [0, 1, 2, 3, 4, 5, 6].map(AN) };
   };
 
   /* Année en cours (depuis le dernier Sim'hat Torah) : parachiyot vraiment terminées, commencées, et celle(s) de la semaine */

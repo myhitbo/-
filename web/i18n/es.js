@@ -39,7 +39,7 @@ window.SM_I18N.es = {
   late1: 'Atrasado: 1 Aliá por recuperar', lateN: 'Atrasado: {n} Aliot por recuperar',
 
   rhythm: 'Ritmo',
-  rh0: 'Una Aliá por día', rh0s: '5 a 12 min · recomendado',
+  rh0: 'Una Aliá por día', rh0s: '5 a 15 min · recomendado',
   rh1: 'Toda la Parashá de una vez', rh1s: 'Alrededor de 1 hora, el día que elijas',
   rh2: '2 o 3 sesiones', rh2s: 'La Parashá repartida en la semana',
   rh3: 'Libre', rh3s: 'Lees cuando quieras, sin meta diaria',
@@ -161,7 +161,7 @@ window.SM_I18N.es = {
 
   /* Bienvenue */
   tagline: "Cada semana, la Parashá dos veces y el Targum una vez, versículo por versículo.",
-  feat1: "Una Aliá por día, unos 5 minutos",
+  feat1: "Una Aliá por día, unos 10 minutos",
   feat2: "Toda la Torá y el Targum en la app, incluso sin conexión",
   feat3: "Un recordatorio, la hora del encendido y la Haftará de tu rito",
   yourRite: "Tu rito",

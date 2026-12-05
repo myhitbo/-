@@ -39,7 +39,7 @@
 
       /* Rythme */
       rhythm: 'Rythme',
-      rh0: 'Une Alya par jour', rh0s: '5 à 12 min · conseillé',
+      rh0: 'Une Alya par jour', rh0s: '5 à 15 min · conseillé',
       rh1: 'Toute la Paracha d\'un coup', rh1s: 'Environ 1 h, le jour de ton choix',
       rh2: '2 ou 3 séances', rh2s: 'La Paracha répartie sur la semaine',
       rh3: 'Libre', rh3s: 'Tu lis quand tu veux, sans échéance par jour',
@@ -165,7 +165,7 @@
 
       /* Bienvenue */
       tagline: "Chaque semaine, la Paracha deux fois et le Targoum une fois, verset par verset.",
-      feat1: "Une Alya par jour, environ 5 minutes",
+      feat1: "Une Alya par jour, environ 10 minutes",
       feat2: "Toute la Torah et le Targoum dans l'app, même sans connexion",
       feat3: "Un rappel, l'heure d'allumage et la Haftara selon ton rite",
       yourRite: "Ton rite",

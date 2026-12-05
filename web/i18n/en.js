@@ -39,7 +39,7 @@ window.SM_I18N.en = {
   late1: 'Behind: 1 Aliyah to catch up', lateN: 'Behind: {n} Aliyot to catch up',
 
   rhythm: 'Pace',
-  rh0: 'One Aliyah a day', rh0s: '5 to 12 min · recommended',
+  rh0: 'One Aliyah a day', rh0s: '5 to 15 min · recommended',
   rh1: 'The whole parashah at once', rh1s: 'About 1 hour, on the day you choose',
   rh2: '2 or 3 sessions', rh2s: 'The parashah spread over the week',
   rh3: 'Free', rh3s: 'Read whenever you like, with no daily target',
@@ -161,7 +161,7 @@ window.SM_I18N.en = {
 
   /* Bienvenue */
   tagline: "Every week, the Parasha twice and the Targum once, verse by verse.",
-  feat1: "One Aliyah a day, about 5 minutes",
+  feat1: "One Aliyah a day, about 10 minutes",
   feat2: "The whole Torah and the Targum in the app, even offline",
   feat3: "A reminder, candle-lighting time and the Haftarah of your rite",
   yourRite: "Your rite",

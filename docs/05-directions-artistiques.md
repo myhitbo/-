@@ -56,3 +56,18 @@ Demande du propriétaire : « Améliore le design de la progression et de la pag
 - **Lecteur** : un trait et un espace séparent deux versets, pour voir où commence le suivant.
 - **Imprimer** : la feuille annonce la Haftara qu'elle contient.
 - Vérifié en clair, en sombre et en hébreu (sens de droite à gauche), à 390×844.
+
+## Deuxième passe : la semaine en une frise (05/12/2026)
+Demande du propriétaire : s'inspirer de sites primés (Awwwards et applications du même style). Trois recherches ont convergé sur une seule idée : montrer la semaine comme une frise, l'échéance en heure exacte, et le rattrapage dans le bouton.
+- **Accueil** : l'échelle verticale des Alyot et la barre en 7 segments sont remplacées par une frise horizontale de 7 points (la semaine). Au-dessus : le temps de lecture restant en grand, « 2/7 Alyot lues · 1 en retard », et à droite l'échéance (« Allumage · ven. 16 h 38 », « dans 2 j 5 h »). Chaque point porte le jour où l'Alya est prévue selon le rythme choisi (une par jour, 2 ou 3 séances, tout d'un coup), une coche si elle est lue, un anneau pour celle du jour, un pointillé si elle est en retard ; une bande claire marque la séance d'aujourd'hui. Toucher un point affiche son nom, ses versets et sa durée.
+- **Bouton** : il lit d'un coup tout ce qui est dû aujourd'hui, retard compris (« Chlichi – Revi'i · 24 min »).
+- **Bienvenue** : une barre en 3 étapes nommées (Langue, Lieu, Rythme), « Retour » en bas à côté de « Continuer vers… », et l'aperçu du rythme donne la durée réelle de chaque séance de la semaine.
+- Choix du propriétaire : garder la frise (« 1 mais améliore la »).
+
+## Temps de lecture (05/12/2026)
+Demande du propriétaire : « Recalcule les temps de lecture plus précisément ».
+- **Ancien calcul** : 160 mots à la minute. Comparé à des enregistrements réels, il donnait des temps environ deux fois trop courts (Vayéchev : 32 min au lieu d'environ 65).
+- **Nouveau calcul** : les syllabes du texte, comptées sur ses voyelles (le chva seulement quand il se prononce), plus les pauses des te'amim selon le plus fort du mot (Sof Passouq 0,7 s, Etna'hta 0,45 s, Segol, Chalchélet, Zaqef, Tip'ha 0,25 s, puis 0,15 s et 0,1 s). Le Targoum, sans te'amim, a une pause de fin de verset et une petite pause par mot. Un texte sans voyelles compte 0,6 syllabe par lettre.
+- **Étalonnage** : 15 enregistrements complets de Chnayim Mikra (deux fois le texte et une fois Onkelos, de Béréchit à Vezot haBerakha). Vitesse retenue : 3,95 syllabes à la seconde à ×1, le Targoum 20 % plus lent. Écart moyen : 6 % (l'ancien calcul : environ 50 %). Ha'azinou et Vezot haBerakha restent 13 à 15 % sous l'enregistrement (texte court, lu plus posément).
+- **Contrôles** : la Meguila d'Esther donne 38 min (enregistrements : 40 à 46 min) ; une Alya prend 4 à 16 min (médiane 8), une Paracha entière 44 à 85 min (médiane 65).
+- Les textes fixes ont été mis à jour : « 5 à 15 min · conseillé » pour une Alya par jour, « environ 10 minutes » sur la page d'accueil de la boutique.

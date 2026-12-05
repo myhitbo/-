@@ -35,7 +35,7 @@
 - Une séance est comptée quand on arrive au bout du texte, à la main comme en défilement automatique. Dans une séance de plusieurs alyot lues à la suite, chaque alya est comptée dès qu'on entre dans la suivante.
 
 ### Vitesse de lecture et durées
-- Tout part du nombre de mots à lire et de la vitesse choisie dans le lecteur : à ×1, 160 mots à la minute pour le texte hébreu ; le Targoum est lu 20 % plus lentement par défaut (réglable : même vitesse, −20 %, −40 %).
+- Tout part des syllabes du texte (lues sur ses voyelles) et des pauses que marquent les te'amim, puis de la vitesse choisie dans le lecteur : à ×1, 3,95 syllabes à la seconde, étalonnées sur des enregistrements complets de Chnayim Mikra (voir docs/05, « Temps de lecture ») ; le Targoum est lu 20 % plus lentement par défaut (réglable : même vitesse, −20 %, −40 %).
 - Huit vitesses, de ×0,5 à ×3 (80 à 480 mots à la minute). La vitesse et le réglage du Targoum sont enregistrés.
 - Défilement automatique : chaque bloc met exactement son temps de lecture à passer sous la ligne de lecture, quelle que soit la taille du texte ou la largeur de l'écran.
 - Le même calcul donne le temps restant dans le lecteur, la durée de chaque alya, la lecture restante de l'accueil, les durées des rappels et de la feuille imprimée.
