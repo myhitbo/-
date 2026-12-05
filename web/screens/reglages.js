@@ -10,7 +10,9 @@ SCREENS.reglages = {
 <main style="position: relative; max-width: 560px; margin: 0 auto; padding: 22px 20px 120px; display: flex; flex-direction: column; gap: 24px">
 <header style="display: flex; flex-direction: column; gap: 4px"><h1 class="serif foil" style="margin: 0; font-size: clamp(36px, 11vw, 52px); font-weight: 500; line-height: 1">{{t.title}}</h1></header>
 <sc-if value="{{hasDraft}}" hint-placeholder-val="{{false}}"><p dir="ltr" style="margin: -8px 0 0; padding: 8px 12px; border-radius: 12px; background: var(--hl); font-size: 12px; color: var(--soft)">{{t.draft}}</p></sc-if>
+<nav aria-label="{{t.grpNav}}" class="scroll" style="position: sticky; top: 0; z-index: 3; margin: -8px -20px -12px; padding: 8px 20px; display: flex; gap: 8px; overflow-x: auto; background: var(--bg)"><sc-for list="{{groups}}" as="g" hint-placeholder-count="4"><button onClick="{{g.go}}" style="flex-shrink: 0; min-height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid var(--line2); background: var(--bg2); color: var(--text); font-family: inherit; font-size: 13px; font-weight: 600">{{g.name}}</button></sc-for></nav>
 
+<h2 id="grp-affichage" class="serif" style="margin: 14px 0 -6px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 26px; font-weight: 500; line-height: 1.1; scroll-margin-top: 70px">{{t.grpDisplay}}</h2>
 <section style="display: flex; flex-direction: column; gap: 10px">
   <h2 class="cap" style="margin: 0">{{t.appearance}}</h2>
   <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
@@ -47,6 +49,7 @@ SCREENS.reglages = {
   </div>
 </section>
 
+<h2 id="grp-lieu" class="serif" style="margin: 14px 0 -6px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 26px; font-weight: 500; line-height: 1.1; scroll-margin-top: 70px">{{t.grpPlace}}</h2>
 <section style="display: flex; flex-direction: column">
   <h2 class="cap" style="margin: 0 0 10px">{{t.place}}</h2>
   <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 8px">
@@ -60,6 +63,7 @@ SCREENS.reglages = {
   <sc-if value="{{remBlocked}}" hint-placeholder-val="{{false}}"><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0 4px"><p style="margin: 0; flex: 1; font-size: 13px; line-height: 1.45; font-weight: 600; color: var(--accent)">{{t.remBlocked}}</p><button onClick="{{askNotify}}" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: var(--pill); color: var(--on-pill); font: 600 14px Inter, sans-serif">{{t.remAllow}}</button></div></sc-if>
 </section>
 
+<h2 id="grp-lecture" class="serif" style="margin: 14px 0 -6px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 26px; font-weight: 500; line-height: 1.1; scroll-margin-top: 70px">{{t.grpReading}}</h2>
 <section aria-label="{{t.rhythm}}" style="display: flex; flex-direction: column; gap: 10px">
   <h2 class="cap" style="margin: 0">{{t.reading}} · {{t.rhythm}}</h2>
   <div role="radiogroup" aria-label="{{t.rhythm}}" style="display: flex; flex-direction: column; gap: 8px">
@@ -89,6 +93,7 @@ SCREENS.reglages = {
     <sc-for list="{{riteOpts}}" as="o" hint-placeholder-count="4"><button role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.dot}}"></span><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; text-align: start"><span style="font-size: 15px; font-weight: 600">{{o.title}}</span><span style="font-size: 12.5px; color: var(--soft)">{{o.sub}}</span></span></button></sc-for>
   </div>
 </section>
+<h2 id="grp-asso" class="serif" style="margin: 14px 0 -6px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 26px; font-weight: 500; line-height: 1.1; scroll-margin-top: 70px">{{t.grpMore}}</h2>
 <sc-if value="{{hasChannelCard}}" hint-placeholder-val="{{false}}">
 <section aria-label="{{t.channel}}" class="glass" style="border-radius: 22px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
   <h2 class="cap" style="margin: 0">{{t.channel}}</h2>
@@ -157,7 +162,10 @@ class Component extends DCLogic {
     const nt = NT[lang] || NT.fr; const ntm = s.nt ?? APP.get('nt'); const donateUrl = (window.SM_CONFIG && SM_CONFIG.donateUrl) || ''; /* Chaînes WhatsApp : celle de la langue de l'app en bouton principal, celles des autres langues en dessous */
     const ch = (window.SM_CONFIG && SM_CONFIG.channelUrl) || ''; const isUrl = (u) => /^https:\/\//.test(u || ''); const channelUrl = typeof ch === 'string' ? ch : (ch[lang] || '');
     const channelOthers = typeof ch === 'string' ? [] : LANGS.filter(l => l.id !== lang && isUrl(ch[l.id])).map(l => ({ url: ch[l.id], name: l.native, dir: l.dir, label: t.channel + ' — ' + l.native }));
-    return { ...reading, ...reminder, donateUrl, hasDonate: isUrl(donateUrl), channelUrl, hasChannel: isUrl(channelUrl), channelOthers, hasChannelOthers: channelOthers.length > 0, hasChannelCard: isUrl(channelUrl) || channelOthers.length > 0, nt, fillCities: (el) => { const L = SM_CITY_LIST(); el.innerHTML = L.map(c => '<option value="' + c.id + '">' + c.name + '</option>').join(''); const on = L.find(c => c.on); if (on) el.value = on.id; }, pickCity: (e) => this.setState({ city: e.target.value }), ntOpts: ['trois', 'yer', 'deux'].map((k, i) => ({ title: nt.o[i], on: k === ntm, pick: () => this.setState({ nt: k }), style: RADIO(k === ntm), dot: DOT(k === ntm) })),
+    /* Les groupes et les pastilles qui y mènent */
+    const T2 = SM_TR(), groups = [['affichage', T2.grpDisplay], ['lieu', T2.grpPlace], ['lecture', T2.grpReading], ['asso', T2.grpMore]].map(([id, name]) => ({ name,
+      go: () => { const el = document.getElementById('grp-' + id), sc = el && el.closest('.scroll'); if (el && sc) sc.scrollTo({ top: el.offsetTop - 64, behavior: 'smooth' }); } }));
+    return { groups, ...reading, ...reminder, donateUrl, hasDonate: isUrl(donateUrl), channelUrl, hasChannel: isUrl(channelUrl), channelOthers, hasChannelOthers: channelOthers.length > 0, hasChannelCard: isUrl(channelUrl) || channelOthers.length > 0, nt, fillCities: (el) => { const L = SM_CITY_LIST(); el.innerHTML = L.map(c => '<option value="' + c.id + '">' + c.name + '</option>').join(''); const on = L.find(c => c.on); if (on) el.value = on.id; }, pickCity: (e) => this.setState({ city: e.target.value }), ntOpts: ['trois', 'yer', 'deux'].map((k, i) => ({ title: nt.o[i], on: k === ntm, pick: () => this.setState({ nt: k }), style: RADIO(k === ntm), dot: DOT(k === ntm) })),
       riteOpts: ['edot', 'sefard', 'ashkenaz', 'habad'].map((k, i) => { const rm = (this.state && this.state.rite) ?? (APP.get('rite') || 'edot'); const o = SM_TR().riteOpts[i];
         return { title: o[0], sub: o[1], on: k === rm, pick: () => this.setState({ rite: k }), style: RADIO(k === rm), dot: DOT(k === rm) }; }), themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), t, hasDraft: !!t.draft, fs,
       smaller: () => this.setState({ fs: Math.max(20, fs - 2) }), bigger: () => this.setState({ fs: Math.min(40, fs + 2) }),

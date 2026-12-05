@@ -163,4 +163,11 @@ window.SM_I18N.en = {
   feat3: "A reminder, candle-lighting time and the Haftarah of your rite",
   yourRite: "Your rite",
   rhPreview: "Your reading days",
+
+  /* Réglages : groupes */
+  grpNav: "Settings groups",
+  grpDisplay: "Display",
+  grpPlace: "Place and reminder",
+  grpReading: "Reading",
+  grpMore: "About",
 };

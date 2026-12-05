@@ -159,4 +159,11 @@ window.SM_I18N.he = {
   feat3: "תזכורת, זמן הדלקת נרות וההפטרה לפי הנוסח שלך",
   yourRite: "הנוסח שלך",
   rhPreview: "ימי הקריאה שלך",
+
+  /* Réglages : groupes */
+  grpNav: "קבוצות הגדרות",
+  grpDisplay: "תצוגה",
+  grpPlace: "מקום ותזכורת",
+  grpReading: "קריאה",
+  grpMore: "אודות",
 };

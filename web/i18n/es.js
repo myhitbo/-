@@ -163,4 +163,11 @@ window.SM_I18N.es = {
   feat3: "Un recordatorio, la hora del encendido y la Haftará de tu rito",
   yourRite: "Tu rito",
   rhPreview: "Tus días de lectura",
+
+  /* Réglages : groupes */
+  grpNav: "Grupos de ajustes",
+  grpDisplay: "Pantalla",
+  grpPlace: "Lugar y recordatorio",
+  grpReading: "Lectura",
+  grpMore: "Acerca de",
 };

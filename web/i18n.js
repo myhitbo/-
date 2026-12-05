@@ -168,6 +168,13 @@
       yourRite: "Ton rite",
       rhPreview: "Tes jours de lecture",
 
+      /* Réglages : groupes */
+      grpNav: "Groupes de réglages",
+      grpDisplay: "Affichage",
+      grpPlace: "Lieu et rappel",
+      grpReading: "Lecture",
+      grpMore: "À propos",
+
       /* Don */
       donate: 'Soutenir l\'app', donateSub: 'L\'app est gratuite et sans publicité. Un don aide à la faire vivre.', donateBtn: 'Faire un don',
       channel: 'Chaîne WhatsApp', channelSub: 'L\'Alya du jour chaque matin, et un message avant Chabbat.', channelBtn: 'Rejoindre la chaîne', channelOther: 'Dans une autre langue'
