@@ -160,6 +160,14 @@
       yearLateN: "{n} Parachiyot à compléter",
       yearWeek: "Semaine {n} sur 54",
 
+      /* Bienvenue */
+      tagline: "Chaque semaine, la Paracha deux fois et le Targoum une fois, verset par verset.",
+      feat1: "Une Alya par jour, environ 5 minutes",
+      feat2: "Toute la Torah et le Targoum dans l'app, même sans connexion",
+      feat3: "Un rappel, l'heure d'allumage et la Haftara selon ton rite",
+      yourRite: "Ton rite",
+      rhPreview: "Tes jours de lecture",
+
       /* Don */
       donate: 'Soutenir l\'app', donateSub: 'L\'app est gratuite et sans publicité. Un don aide à la faire vivre.', donateBtn: 'Faire un don',
       channel: 'Chaîne WhatsApp', channelSub: 'L\'Alya du jour chaque matin, et un message avant Chabbat.', channelBtn: 'Rejoindre la chaîne', channelOther: 'Dans une autre langue'

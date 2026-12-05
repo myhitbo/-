@@ -155,4 +155,12 @@ window.SM_I18N.es = {
   yearLate1: "1 Parashá por completar",
   yearLateN: "{n} Parashiot por completar",
   yearWeek: "Semana {n} de 54",
+
+  /* Bienvenue */
+  tagline: "Cada semana, la Parashá dos veces y el Targum una vez, versículo por versículo.",
+  feat1: "Una Aliá por día, unos 5 minutos",
+  feat2: "Toda la Torá y el Targum en la app, incluso sin conexión",
+  feat3: "Un recordatorio, la hora del encendido y la Haftará de tu rito",
+  yourRite: "Tu rito",
+  rhPreview: "Tus días de lectura",
 };

@@ -155,4 +155,12 @@ window.SM_I18N.en = {
   yearLate1: "1 Parasha to complete",
   yearLateN: "{n} Parashiyot to complete",
   yearWeek: "Week {n} of 54",
+
+  /* Bienvenue */
+  tagline: "Every week, the Parasha twice and the Targum once, verse by verse.",
+  feat1: "One Aliyah a day, about 5 minutes",
+  feat2: "The whole Torah and the Targum in the app, even offline",
+  feat3: "A reminder, candle-lighting time and the Haftarah of your rite",
+  yourRite: "Your rite",
+  rhPreview: "Your reading days",
 };

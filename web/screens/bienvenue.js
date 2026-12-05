@@ -16,10 +16,14 @@ SCREENS.bienvenue = {
 <sc-if value="{{s0}}" hint-placeholder-val="{{true}}">
   <div class="rise" style="display: flex; flex-direction: column; gap: 22px">
     <div><p lang="he" dir="rtl" class="foil" style="margin: 0 0 6px; text-align: left; font-family: 'Frank Ruhl Libre', serif; font-size: 34px">שְׁנַיִם מִקְרָא</p>
-    <h1 class="serif" style="margin: 0; font-size: clamp(32px, 10vw, 44px); font-weight: 500; line-height: 1.05">{{t.welcome}}<br>{{t.whichLang}}</h1></div>
+    <h1 class="serif" style="margin: 0; font-size: clamp(32px, 10vw, 44px); font-weight: 500; line-height: 1.05">{{t.welcome}}<br>{{t.whichLang}}</h1>
+    <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: var(--soft); text-wrap: pretty">{{t.tagline}}</p></div>
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
       <sc-for list="{{langs}}" as="l" hint-placeholder-count="6"><button onClick="{{l.pick}}" aria-pressed="{{l.on}}" style="{{l.style}}"><span dir="{{l.dir}}" style="font-size: 17px; font-weight: 700">{{l.native}}</span><span style="font-size: 12px; color: var(--soft)">{{l.sub}}</span></button></sc-for>
     </div>
+    <ul style="list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+      <sc-for list="{{feats}}" as="f" hint-placeholder-count="3"><li style="display: flex; align-items: center; gap: 12px; font-size: 14px; line-height: 1.4"><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 17px; display: flex; align-items: center; justify-content: center; background: var(--hl); color: var(--accent)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" ref="{{f.icon}}"></svg></span><span>{{f.text}}</span></li></sc-for>
+    </ul>
   </div>
 </sc-if>
 
@@ -31,6 +35,14 @@ SCREENS.bienvenue = {
       <sc-for list="{{places}}" as="p" hint-placeholder-count="2"><button onClick="{{p.pick}}" aria-pressed="{{p.on}}" style="{{p.style}}"><span style="font-size: 17px; font-weight: 700">{{p.name}}</span></button></sc-for>
     </div>
     <label style="display: flex; flex-direction: column; gap: 8px"><span class="cap">{{t.city}}</span><select class="field" aria-label="{{t.city}}" ref="{{fillCities}}" onChange="{{pickCity}}"></select></label>
+    <p style="margin: -6px 0 0; font-size: 13px; line-height: 1.5; color: var(--soft)">{{G.candleLine}}</p>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span class="cap">{{t.yourRite}}</span>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px">
+        <sc-for list="{{rites}}" as="r" hint-placeholder-count="4"><button onClick="{{r.pick}}" aria-pressed="{{r.on}}" style="{{r.style}}"><span style="font-size: 15px; font-weight: 700">{{r.title}}</span><span style="font-size: 11.5px; line-height: 1.3; color: var(--soft); text-align: center">{{r.sub}}</span></button></sc-for>
+      </div>
+      <p style="margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--soft)">{{t.riteHelp}}</p>
+    </div>
   </div>
 </sc-if>
 
@@ -39,6 +51,12 @@ SCREENS.bienvenue = {
     <h1 class="serif" style="margin: 0; font-size: clamp(32px, 10vw, 44px); font-weight: 500; line-height: 1.05">{{t.yourRhythm}}</h1>
     <div role="radiogroup" aria-label="{{t.rhythm}}" style="display: flex; flex-direction: column; gap: 8px">
       <sc-for list="{{rhythms}}" as="r" hint-placeholder-count="4"><button role="radio" aria-checked="{{r.on}}" onClick="{{r.pick}}" style="{{r.style}}"><span style="{{r.dot}}"></span><span style="flex: 1; min-width: 0; text-align: start"><span style="display: block; font-size: 15px; font-weight: 600">{{r.title}}</span><span style="display: block; font-size: 13px; color: var(--soft)">{{r.sub}}</span></span></button></sc-for>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span class="cap">{{t.rhPreview}}</span>
+      <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px">
+        <sc-for list="{{days}}" as="d" hint-placeholder-count="7"><span style="{{d.style}}"><span style="font-size: 12px; font-weight: 700">{{d.name}}</span><span style="font-size: 10.5px">{{d.al}}</span></span></sc-for>
+      </div>
     </div>
     <label style="display: flex; flex-direction: column; gap: 8px"><span class="cap">{{t.remTime}}</span><input class="field" type="time" value="{{remAt}}" onChange="{{pickRemAt}}"></label>
   </div>
@@ -62,10 +80,21 @@ class Component extends DCLogic {
     const lang = s.lang ?? APP.get('lang'), place = s.place ?? APP.get('place'), rh = s.rh ?? (APP.get('rh') ?? 0);
     const card = (on) => 'min-height: 60px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; font-family: inherit; color: var(--text); background: ' + (on ? 'var(--glass)' : 'transparent') + '; border: ' + (on ? '2px solid var(--accent-line)' : '1px solid var(--line2)');
     const t = SM_TR(); const R = [0, 1, 2, 3].map(i => ({ title: t['rh' + i], sub: t['rh' + i + 's'] }));
+    const rite = s.rite ?? (APP.get('rite') || 'edot');
+    /* Les jours de lecture du rythme choisi (comme dans les Réglages : jour unique jeudi, trois séances dimanche, mardi, jeudi) */
+    const plan = rh === 1 ? { 4: [0, 6] } : rh === 2 ? { 0: [0, 2], 2: [3, 4], 4: [5, 6] } : rh === 3 ? {} : { 0: [0, 0], 1: [1, 1], 2: [2, 2], 3: [3, 3], 4: [4, 4], 5: [5, 5], 6: [6, 6] };
+    const ICONES = ['<path d="M4 6h16M4 12h10M4 18h7"></path>', '<path d="M12 3v12m0 0l-4-4m4 4l4-4"></path><path d="M5 21h14"></path>', '<path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path>'];
     return { remAt: s.remAt ?? (APP.get('remAt') || '07:30'), pickRemAt: (e) => { if (e.target.value) this.setState({ remAt: e.target.value }); },
       themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), stepNum: step + 1, stepLabel: SM_FMT(SM_TR().stepOf, { n: step + 1 }),
       dots: [0, 1, 2].map(i => 'height: 6px; border-radius: 3px; transition: width .3s; width: ' + (i === step ? 28 : 6) + 'px; background: ' + (i <= step ? 'var(--accent-line)' : 'var(--line2)')),
       s0: step === 0, s1: step === 1, s2: step === 2, notLast: step < 2, last: step === 2, canBack: step > 0,
+      feats: [t.feat1, t.feat2, t.feat3].map((x, i) => ({ text: x, icon: (el) => { if (el && el.innerHTML !== ICONES[i]) el.innerHTML = ICONES[i]; } })),
+      rites: ['edot', 'sefard', 'ashkenaz', 'habad'].map((k, i) => ({ title: t.riteOpts[i][0], sub: t.riteOpts[i][1], on: k === rite, pick: () => this.setState({ rite: k }),
+        style: card(k === rite) + '; min-height: 70px; padding: 8px 10px' })),
+      days: [0, 1, 2, 3, 4, 5, 6].map(i => { const r = plan[i];
+        return { name: SM_WEEKDAY(i, 'short').replace('.', ''), al: r ? (r[0] === r[1] ? String(r[0] + 1) : (r[0] + 1) + '–' + (r[1] + 1)) : '',
+          style: 'min-width: 0; height: 52px; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; box-sizing: border-box; ' +
+            (r ? 'background: var(--hl); border: 1.5px solid var(--accent-line); color: var(--text);' : 'border: 1px solid var(--line); color: var(--soft);') }; }),
       next: () => this.setState({ step: Math.min(2, step + 1) }), back: () => this.setState({ step: Math.max(0, step - 1) }),
       langs: LANGS.map(l => ({ ...l, on: l.id === lang, pick: () => this.setState({ lang: l.id }), style: card(l.id === lang) })),
       places: [SM_TR().israel, SM_TR().diaspora].map((n, i) => ({ name: n, on: i === place, pick: () => this.setState({ place: i }), style: card(i === place) })),
