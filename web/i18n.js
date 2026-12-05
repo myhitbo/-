@@ -154,6 +154,8 @@
       srcEmbedded: "Tous les textes sont dans l'application, hors connexion ; Sefaria (sefaria.org) ne sert qu'au Targoum Yerouchalmi, en ligne. Application gratuite, sans publicité.",
 
       /* Progression */
+      candleNote: "{city} · allumage {min} min avant le coucher du soleil",
+      shabbatShort: "Chab", stLate: "En retard", wkLine: "{n}/7 Alyot lues", wkLate1: " · 1 en retard", wkLateN: " · {n} en retard", candleCap: "Allumage", inRel: "dans {dur}", stCap: "Sim'hat Torah",
       printWithHaftara: "Avec la Haftara : {ref}", weekToRead: "{n} à lire", weekMinLeft: "{min} min restantes",
       weekAria: "{n} Alyot lues sur 7",
       yearLate1: "Une Paracha à compléter",

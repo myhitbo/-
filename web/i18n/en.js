@@ -150,6 +150,8 @@ window.SM_I18N.en = {
   srcEmbedded: "All texts are inside the app, offline; Sefaria (sefaria.org) is only used for the Targum Yerushalmi, online. Free app, no ads.",
 
   /* Progression */
+  candleNote: "{city} · candles {min} min before sunset",
+  shabbatShort: "Shab", stLate: "Behind", wkLine: "{n}/7 Aliyot read", wkLate1: " · 1 behind", wkLateN: " · {n} behind", candleCap: "Candle lighting", inRel: "in {dur}", stCap: "Simchat Torah",
   printWithHaftara: "With the Haftarah: {ref}", weekToRead: "{n} to read", weekMinLeft: "{min} min left",
   weekAria: "{n} of 7 Aliyot read",
   yearLate1: "1 Parasha to complete",

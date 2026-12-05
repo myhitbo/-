@@ -322,7 +322,9 @@
     const s = state(), n = progN(s.cur), rh = get('rh') || 0, d = dayInWeek(s), cur = sessionAt(n);
     const special = !!(s.cur && s.cur.special);   /* Vezot Haberakha : l'échéance est Sim'hat Torah, pas de jour fixé par alya */
     const due = (rh === 3 || special) ? 0 : sessions().filter(x => x.day < d).reduce((a, x) => Math.max(a, x.to + 1), 0);
-    return { rh, special, from: Math.min(6, n), to: cur.to, day: cur.day, today: special ? -1 : d, late: n >= 7 ? 0 : Math.max(0, due - n), done: n >= 7, min: rangeMin(s.cur, Math.min(6, n), cur.to), names: [0, 1, 2, 3, 4, 5, 6].map(AN) };
+    /* dueToday : la dernière Alya à avoir lue ce soir, selon le rythme (pour enchaîner le retard) */
+    const dueToday = (rh === 3 || special) ? cur.to : sessions().filter(x => x.day <= d).reduce((a, x) => Math.max(a, x.to), cur.to);
+    return { rh, special, dueToday, from: Math.min(6, n), to: cur.to, day: cur.day, today: special ? -1 : d, late: n >= 7 ? 0 : Math.max(0, due - n), done: n >= 7, min: rangeMin(s.cur, Math.min(6, n), cur.to), names: [0, 1, 2, 3, 4, 5, 6].map(AN) };
   };
 
   /* Année en cours (depuis le dernier Sim'hat Torah) : parachiyot vraiment terminées, commencées, et celle(s) de la semaine */
@@ -367,16 +369,20 @@
       if (s.cur.special) {   /* Vezot Haberakha : à finir avant Sim'hat Torah, qui commence la veille au soir */
         const eve = addDays(s.cur.shabbatISO, -1), start = sunset(eve, c), l2 = start - s.t;
         out.candleLine = F(T.stStarts, { date: dayLabel(eve), time: hhmm(start, c.tz), city: window.SM_CITY_NAME(c) });
+        out.candleNote = out.candleLine;
         out.countdown = l2 > 0 ? F(T.stIn, { dur: inDur(l2) }) : T.stNow;
         out.goal = n >= 7 ? T.doneAll : l2 > 0 ? T.goalBeforeST : T.goalSTLast;
         out.friday = false;
+        out.deadline = { cap: T.stCap, when: window.SM_WEEKDAY(dow(eve), 'short') + ' ' + hhmm(start, c.tz), rel: l2 > 0 ? F(T.inRel, { dur: inDur(l2) }) : T.stNow };
       } else {
         out.candleLine = F(left > 0 ? T.candleFri : T.candle, { time: out.candle, city: window.SM_CITY_NAME(c), min: c.off });
+        out.candleNote = F(T.candleNote, { city: window.SM_CITY_NAME(c), min: c.off });
         out.countdown = left > 0 ? F(T.shabbatIn, { dur: inDur(left) }) : T.shabbatShalom;
         out.goal = n >= 7 ? T.doneAll : left > 0 ? T.goalBefore : T.goalShabbat;
         out.friday = left > 0 && left < 30 * 3600e3 && dow(todayIso) === 5 && n < 7;
+        out.deadline = { cap: T.candleCap, when: window.SM_WEEKDAY(dow(addDays(s.cur.shabbatISO, -1)), 'short') + ' ' + out.candle, rel: left > 0 ? F(T.inRel, { dur: inDur(left) }) : T.shabbatShalom };
       }
-    } else { out.candleLine = T.candleNoData; out.countdown = ''; out.goal = ''; out.friday = false; }
+    } else { out.candleLine = out.candleNote = T.candleNoData; out.countdown = ''; out.goal = ''; out.friday = false; out.deadline = { cap: '', when: '', rel: '' }; }
     /* Rattrapage de la semaine passée : jusqu'à mardi soir */
     out.prev = null;
     const P = s.W[s.ci - 1];

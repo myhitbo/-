@@ -146,6 +146,8 @@ window.SM_I18N.he = {
   srcEmbedded: "כל הטקסטים נמצאים באפליקציה, גם בלי חיבור; ספריא (sefaria.org) משמשת רק לתרגום ירושלמי, ברשת. אפליקציה חינמית, ללא פרסומות.",
 
   /* Progression */
+  candleNote: "{city} · הדלקה {min} דק׳ לפני השקיעה",
+  shabbatShort: "שבת", stLate: "באיחור", wkLine: "נקראו {n} מתוך 7", wkLate1: " · אחת באיחור", wkLateN: " · {n} באיחור", candleCap: "הדלקת נרות", inRel: "בעוד {dur}", stCap: "שמחת תורה",
   printWithHaftara: "כולל ההפטרה: {ref}", weekToRead: "{n} לקריאה", weekMinLeft: "נותרו {min} דק׳",
   weekAria: "{n} מתוך 7 עליות נקראו",
   yearLate1: "פרשה אחת להשלים",

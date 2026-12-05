@@ -33,67 +33,53 @@ SCREENS.accueil = {
       <a href="{{G.prev.href}}" style="flex-shrink: 0; height: 48px; padding: 0 20px; border-radius: 24px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; font-size: 15px; font-weight: 600; text-decoration: none">{{t.continue}}</a>
     </section>
   </sc-if>
-  <section aria-label="{{t.weekProgress}}" style="display: flex; flex-direction: column; gap: 8px">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px">
-      <p class="cap" style="margin: 0">{{t.weekProgress}}</p>
-      <p class="count" style="margin: 0; font-size: 13px; font-weight: 700"><span style="font-size: 18px">{{weekDone}}</span><span style="color: var(--soft)">/7</span> <span style="font-weight: 600; color: var(--soft)">· {{weekLeft}}</span></p>
+  <section aria-label="{{t.weekProgress}}" class="glass" style="border-radius: 24px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px">
+      <div style="min-width: 0">
+        <p class="cap" style="margin: 0">{{wk.cap}}</p>
+        <p class="serif count" style="margin: 4px 0 0; font-size: 36px; font-weight: 500; line-height: 1">{{wk.big}}<span style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; margin-inline-start: 4px">{{wk.unit}}</span></p>
+        <p class="count" style="margin: 5px 0 0; font-size: 13px; color: var(--soft)">{{wk.line}}</p>
+      </div>
+      <sc-if value="{{G.deadline.cap}}" hint-placeholder-val="{{true}}"><div style="flex-shrink: 0; text-align: end">
+        <p class="cap" style="margin: 0">{{G.deadline.cap}}</p>
+        <p class="serif count" style="margin: 4px 0 0; font-size: 22px; font-weight: 500; line-height: 1.05">{{G.deadline.when}}</p>
+        <p class="count" style="margin: 5px 0 0; font-size: 13px; font-weight: 600; color: var(--accent)">{{G.deadline.rel}}</p>
+      </div></sc-if>
     </div>
-    <div role="img" aria-label="{{weekAria}}" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px">
-      <sc-for list="{{segs}}" as="g" hint-placeholder-count="7"><span style="{{g.style}}"></span></sc-for>
-    </div>
-  </section>
-  <section aria-label="{{t.weekProgress}}" style="display: flex; gap: 6px; align-items: stretch; margin-top: -6px">
-    <div role="list" style="flex-shrink: 0; width: 70px; display: flex; flex-direction: column">
-      <sc-for list="{{scale}}" as="r" hint-placeholder-count="7">
-        <button role="listitem" onClick="{{r.pick}}" aria-label="{{r.aria}}" style="{{r.style}}"><span style="{{r.markStyle}}">{{r.mark}}</span><span>{{r.name}}</span></button>
+    <div role="list" style="position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr))">
+      <span aria-hidden="true" style="position: absolute; top: 30px; height: 2px; border-radius: 1px; background: var(--line2); inset-inline-start: 7.14%; width: 85.72%"></span>
+      <span aria-hidden="true" style="{{wk.fill}}"></span>
+      <sc-for list="{{pts}}" as="p" hint-placeholder-count="7">
+        <button role="listitem" onClick="{{p.pick}}" aria-label="{{p.aria}}" style="position: relative; min-width: 0; min-height: 66px; padding: 0; border: none; background: none; font-family: inherit; color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer">
+          <span style="{{p.dayStyle}}">{{p.day}}</span>
+          <span style="width: 100%; height: 26px; display: flex; align-items: center; justify-content: center"><span style="{{p.dot}}"></span></span>
+          <span style="{{p.nameStyle}}">{{p.name}}</span>
+        </button>
       </sc-for>
     </div>
-    <svg aria-hidden="true" class="flip" width="58" height="294" viewBox="0 0 58 294" style="flex-shrink: 0; overflow: hidden">
-      <defs>
-        <clipPath id="below"><rect x="-10" y="0" width="80" height="294"></rect></clipPath>
-        <clipPath id="above"><rect x="-10" y="-294" width="80" height="294"></rect></clipPath>
-      </defs>
-      <sc-for list="{{ticks}}" as="k" hint-placeholder-count="29"><line x1="{{k.x1}}" y1="{{k.y}}" x2="14" y2="{{k.y}}" stroke="var(--line2)" stroke-width="1"></line></sc-for>
-      <g class="wave" style="{{waveStyle}}">
-        <path d="M20 -400 L20 -50 C20 -24 46 -24 46 0 C46 24 20 24 20 50 L20 400" fill="none" stroke="var(--line2)" stroke-width="2" clip-path="url(#above)"></path>
-        <path d="M20 -400 L20 -50 C20 -24 46 -24 46 0 C46 24 20 24 20 50 L20 400" fill="none" stroke="var(--accent-line)" stroke-width="3" clip-path="url(#below)"></path>
-        <circle cx="46" cy="0" r="13" fill="var(--text)"></circle>
-        <path d="M41.5 -2 l4.5 -4.5 l4.5 4.5 M41.5 2 l4.5 4.5 l4.5 -4.5" fill="none" stroke="var(--bg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-      </g>
-    </svg>
-    <div style="flex: 1; min-width: 0; padding-left: 8px; display: flex; flex-direction: column; justify-content: center; gap: 16px">
-      <div>
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line)">
+      <div style="min-width: 0">
         <p class="cap" style="margin: 0">{{sel.day}} · {{sel.status}}</p>
-        <p class="serif" style="margin: 4px 0 0; font-size: clamp(30px, 10vw, 46px); font-weight: 500; line-height: 1; letter-spacing: -0.02em">{{sel.name}}</p>
-        <p lang="he" dir="rtl" style="margin: 4px 0 0; text-align: left; font-family: 'Frank Ruhl Libre', serif; font-size: 20px; color: var(--soft)">{{sel.heb}}</p>
+        <p class="serif" style="margin: 4px 0 0; font-size: clamp(28px, 9vw, 34px); font-weight: 500; line-height: 1; letter-spacing: -0.01em">{{sel.name}}</p>
+        <p style="margin: 4px 0 0"><span lang="he" dir="rtl" style="font-family: 'Frank Ruhl Libre', serif; font-size: 18px; color: var(--soft)">{{sel.heb}}</span></p>
       </div>
-      <div style="display: flex; gap: 18px; flex-wrap: wrap">
-        <div><p class="cap" style="margin: 0">{{t.verses}}</p><p style="margin: 3px 0 0; font-size: 16px; font-weight: 600">{{sel.verses}}</p></div>
-        <div><p class="cap" style="margin: 0">{{t.duration}}</p><p style="margin: 3px 0 0; font-size: 16px; font-weight: 600">{{sel.min}} {{t.min}}</p></div>
-      </div>
-      <div>
-        <p class="cap" style="margin: 0">{{t.remaining}}</p>
-        <p class="serif count" style="margin: 2px 0 0; font-size: 34px; font-weight: 500; line-height: 1">{{minLeft}}<span style="font-size: 16px; font-family: Inter, sans-serif; font-weight: 600; margin-inline-start: 4px">{{t.min}}</span></p>
+      <div style="flex-shrink: 0; display: flex; gap: 16px">
+        <div><p class="cap" style="margin: 0">{{t.verses}}</p><p class="count" style="margin: 3px 0 0; font-size: 15px; font-weight: 600; white-space: nowrap">{{sel.verses}}</p></div>
+        <div><p class="cap" style="margin: 0">{{t.duration}}</p><p class="count" style="margin: 3px 0 0; font-size: 15px; font-weight: 600; white-space: nowrap">{{sel.min}} {{t.min}}</p></div>
       </div>
     </div>
   </section>
-
-  <section aria-label="{{t.deadline}}" class="glass" style="margin-top: -8px; border-radius: 22px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap">
-      <p style="margin: 0; font-size: 15px; font-weight: 600">{{G.goal}}</p>
-      <p class="count" style="margin: 0; font-size: 15px; font-weight: 700; color: var(--accent)">{{G.countdown}}</p>
-    </div>
-    <p style="margin: 0; font-size: 13px; line-height: 1.45; color: var(--soft)">{{G.candleLine}}</p>
+  <div style="margin-top: -14px; display: flex; flex-direction: column; gap: 4px; padding: 0 4px">
+    <p style="margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--soft)">{{G.candleNote}}</p>
     <sc-if value="{{G.hochaana}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 14px; font-weight: 600; line-height: 1.45; color: var(--accent)">{{t.hrToday}}</p></sc-if>
-    <sc-if value="{{G.hasLate}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 13px; font-weight: 600; color: var(--accent)">{{G.lateLine}}</p></sc-if>
     <sc-if value="{{G.friday}}" hint-placeholder-val="{{false}}">
-      <a href="V2-Imprimer.dc.html" style="margin-top: 6px; min-height: 44px; display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"></path><rect x="3" y="9" width="18" height="8" rx="2"></rect><path d="M7 14h10v7H7z"></path></svg><span>{{t.printRest}}</span></a>
+      <a href="V2-Imprimer.dc.html" style="min-height: 44px; display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"></path><rect x="3" y="9" width="18" height="8" rx="2"></rect><path d="M7 14h10v7H7z"></path></svg><span>{{t.printRest}}</span></a>
     </sc-if>
-  </section>
+  </div>
 
   <sc-if value="{{notFinished}}" hint-placeholder-val="{{true}}">
     <div style="display: flex; gap: 10px">
-      <a href="{{readHref}}" style="flex: 1; min-width: 0; height: 56px; border-radius: 28px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 18px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"></path></svg>{{readLabel}}</a>
+      <a href="{{readHref}}" style="flex: 1; min-width: 0; height: 56px; border-radius: 28px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 18px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex-shrink: 0"><path d="M6 4l14 8-14 8z" fill="currentColor"></path></svg><span style="overflow: hidden; text-overflow: ellipsis">{{readLabel}}</span><span class="count" style="flex-shrink: 0; font-weight: 500; opacity: 0.7">{{readMin}}</span></a>
       <button onClick="{{markRead}}" aria-label="{{markLabel}}" class="glass" style="flex-shrink: 0; height: 56px; padding: 0 18px; border-radius: 28px; color: var(--text); display: flex; align-items: center; gap: 8px; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg><span>{{t.stRead}}</span></button>
     </div>
   </sc-if>
@@ -221,7 +207,6 @@ ${SM_NAV('accueil')}
   make: function () {
 const THEMES = SM_THEMES, rootVars = SM_ROOTVARS;
 const ALYOT = (window.SM_ALYOT && SM_ALYOT()) || [{"name": "Rishon", "heb": "רִאשׁוֹן", "day": "Dimanche", "verses": "28:10 – 22", "min": 5}, {"name": "Sheni", "heb": "שֵׁנִי", "day": "Lundi", "verses": "29:1 – 17", "min": 6}, {"name": "Shlishi", "heb": "שְׁלִישִׁי", "day": "Mardi", "verses": "29:18 – 30:13", "min": 12}, {"name": "Revi'i", "heb": "רְבִיעִי", "day": "Mercredi", "verses": "30:14 – 27", "min": 5}, {"name": "Hamishi", "heb": "חֲמִישִׁי", "day": "Jeudi", "verses": "30:28 – 31:16", "min": 12}, {"name": "Shishi", "heb": "שִׁשִּׁי", "day": "Vendredi", "verses": "31:17 – 42", "min": 10}, {"name": "Shvi'i", "heb": "שְׁבִיעִי", "day": "Shabbat", "verses": "31:43 – 32:3", "min": 6}];
-const ROWH = 42;
 const READER = 'V2-Lecteur.dc.html';
 
 class Component extends DCLogic {
@@ -238,23 +223,17 @@ class Component extends DCLogic {
   renderVals() {
     const s = this.st();
     if (!this._x) this._x = { mr: () => this.markRead(), rs: () => this.setState({ done: 2, sel: 2, shown: undefined, toast: false }) };
-    const H = ROWH * 7;
-    const yOf = (i) => H - (i + 0.5) * ROWH;
-    const scale = ALYOT.map((a, i) => ({ ...a, i })).reverse().map(a => ({ name: SM_ALYA(a.i), pick: () => this.setState({ sel: a.i }),
-      mark: a.i < s.done ? '✓' : a.i === Math.min(s.done, 6) ? '●' : '', aria: SM_ALYA(a.i) + (a.i < s.done ? ' · ' + SM_TR().stRead : ''),
-      markStyle: 'flex-shrink: 0; width: 12px; margin-inline-end: 4px; font-size: ' + (a.i < s.done ? '12px' : '7px') + '; color: var(--accent); text-align: center',
-      style: 'height: ' + ROWH + 'px; border: none; background: none; padding: 0 4px 0 0; display: flex; align-items: center; justify-content: flex-end; text-align: right; font-family: Inter, sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; ' +
-        (a.i === s.sel ? 'color: var(--text); font-weight: 800; font-size: 12px;' : a.i < s.done ? 'color: var(--accent); font-weight: 600;' : 'color: var(--soft); font-weight: 500;') }));
-    const ticks = []; for (let k = 0; k <= 28; k++) { const y = k * (H / 28); ticks.push({ y: y.toFixed(1), x1: k % 4 === 2 ? 4 : 9 }); }
     const special = !!(window.SM_PLAN && SM_PLAN().special);
     const a = { ...ALYOT[s.sel], name: SM_ALYA(s.sel), day: special ? SM_TR().beforeST : s.sel === 6 ? SM_TR().shabbat : SM_WEEKDAY(s.sel) };
     a.day = a.day.charAt(0).toUpperCase() + a.day.slice(1); a.heb = SM_HEB(a.name, a.heb);
     /* Prochaine séance selon le rythme choisi : une alya, plusieurs, ou toute la paracha */
     const t = SM_TR(), F = SM_FMT, plan = window.SM_PLAN ? SM_PLAN() : { rh: 0, from: Math.min(s.done, 6), to: Math.min(s.done, 6), today: new Date().getDay() };
-    const from = Math.min(s.done, 6), to = Math.max(from, plan.to);
-    const status = s.sel < s.done ? t.stRead : (s.sel >= from && s.sel <= to) ? (plan.rh === 0 && s.sel === plan.today ? t.stToday : t.stToRead) : t.stLater;
+    const from = Math.min(s.done, 6), late = s.done < 7 ? (plan.late || 0) : 0;
+    /* En retard : le bouton enchaîne ce qui reste jusqu'à la séance d'aujourd'hui (pas de reproche, un seul geste) */
+    const to = Math.max(from, plan.to, late > 0 && plan.dueToday !== undefined ? Math.min(6, plan.dueToday) : -1);
+    const status = s.sel < s.done ? t.stRead : (late > 0 && s.sel >= from && s.sel < from + late) ? t.stLate : (s.sel >= from && s.sel <= to) ? (plan.rh === 0 && s.sel === plan.today ? t.stToday : t.stToRead) : t.stLater;
     const today = ALYOT[from];
-    const readLabel = from === to ? F(t.readOne, { name: SM_ALYA(from) }) : (from === 0 && to === 6) ? t.readAll : (to === 6 && plan.rh === 1) ? t.readRest : F(t.readRange, { a: SM_ALYA(from), b: SM_ALYA(to) });
+    const readLabel = from === to ? F(t.readOne, { name: SM_ALYA(from) }) : (from === 0 && to === 6) ? t.readAll : (to === 6 && plan.rh === 1) ? t.readRest : SM_ALYA(from) + ' – ' + SM_ALYA(to);   /* deux noms et la durée : « Lire » se lit dans le bouton ▶ */
     /* La Haftara et son contexte : des phrases numérotées ; sous chacune, ses sources (en notes), repliées. Tout est replié par défaut. */
     const G0 = window.SM_G ? SM_G() : {}, haftara = G0.haftara || {};
     const ctxOpen = !!(this.state && this.state.ctx), ctxSrc = (this.state && this.state.ctxSrc) || {};
@@ -268,13 +247,27 @@ class Component extends DCLogic {
     const ctxVals = { ctx, ctxLang, ctxChev: chevron(ctxOpen), ctxCap: t.ctxCap, ctxHint: ctx.some(c => c.segs.some(g => g.sup)) ? t.ctxHintNotes : t.ctxHint,
       ctxOpen, ctxAria: String(ctxOpen), ctxLabel: ctxOpen ? t.ctxHide : t.ctxCap, toggleCtx: () => this.setState({ ctx: !ctxOpen }),
       hCap: F(t.haftaraCap, { rite: haftara.rite || '' }), hRead: F(t.readMin, { min: haftara.min || 0 }) };
-    /* La semaine en sept segments : lues (pleines), prochaine séance (contour), à venir (fond) */
-    const segs = [0, 1, 2, 3, 4, 5, 6].map(i => ({ style: 'height: 8px; border-radius: 4px; box-sizing: border-box; ' +
-      (i < s.done ? 'background: var(--accent-line);' : (i >= from && i <= to) ? 'border: 2px solid var(--accent-line); background: var(--hl);' : 'background: var(--line);') }));
-    const weekLeft = s.done >= 7 ? t.stRead : F(t.weekToRead, { n: 7 - s.done });
-    const progVals = { segs, weekDone: s.done, weekLeft, weekAria: F(t.weekAria, { n: s.done }) };
+    /* La frise de la semaine : un point par Alya, du dimanche au Chabbat ; pleine = lue, contour = à lire maintenant,
+       pointillé = en retard, petit point = à venir ; le jour d'aujourd'hui en couleur. Toucher un point montre son Alya. */
+    const lateTo = from + late - 1, todayIdx = plan.today;
+    const pts = [0, 1, 2, 3, 4, 5, 6].map(i => { const read = i < s.done, now = !read && i >= from && i <= to, isLate = !read && late > 0 && i <= lateTo, on = i === s.sel;
+      const size = on ? 18 : read || now || isLate ? 14 : 8;
+      const dot = 'display: block; box-sizing: border-box; width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; transition: all .25s ease; ' +
+        (read ? 'background: var(--accent-line);' : isLate ? 'border: 2px dashed var(--accent-line); background: var(--bg);' : now ? 'border: 3px solid var(--accent-line); background: var(--bg);' : 'background: var(--line2);') +
+        (on ? ' box-shadow: 0 0 0 5px var(--hl);' : '');
+      const day = plan.special ? '' : i === 6 ? t.shabbatShort : SM_WEEKDAY(i, 'short').replace('.', '');
+      return { pick: () => this.setState({ sel: i }), dot, day, name: SM_ALYA(i),
+        aria: SM_ALYA(i) + ' · ' + (read ? t.stRead : isLate ? t.stLate : now ? t.stToRead : t.stLater),
+        dayStyle: 'height: 14px; font-size: 10.5px; line-height: 14px; letter-spacing: 0.04em; text-transform: uppercase; ' + (i === todayIdx ? 'font-weight: 800; color: var(--accent);' : 'font-weight: 600; color: var(--soft);'),
+        nameStyle: 'max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; line-height: 14px; ' + (on ? 'font-weight: 700; color: var(--text);' : read ? 'font-weight: 600; color: var(--text);' : 'font-weight: 500; color: var(--soft);') }; });
+    const fillTo = Math.min(s.done, 6);
+    const wk = { cap: s.done >= 7 ? t.weekProgress : t.remaining, big: s.done >= 7 ? '7/7' : s.shown, unit: s.done >= 7 ? '' : t.min,
+      line: (s.done >= 7 ? G0.allReadLine || t.doneAll : F(t.wkLine, { n: s.done })) + (late > 0 ? F(late === 1 ? t.wkLate1 : t.wkLateN, { n: late }) : ''),
+      fill: 'position: absolute; top: 30px; height: 2px; border-radius: 1px; background: var(--accent-line); inset-inline-start: 7.14%; transition: width .4s ease; width: ' + (fillTo / 7 * 100).toFixed(2) + '%' };
+    const readSec = ALYOT.slice(from, to + 1).reduce((a, x) => a + (x.sec || x.min * 60), 0);
+    const progVals = { pts, wk, readMin: '· ' + Math.max(1, Math.round(readSec / 60)) + ' ' + t.min };
     progVals.yearBar = 'display: block; height: 100%; border-radius: 3px; background: var(--accent-line); width: ' + Math.round(((window.SM_G ? G0.yearDone : 0) || 0) / 54 * 100) + '%';
-    return { ...ctxVals, ...progVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode), scale, ticks, waveStyle: 'transform: translateY(' + yOf(s.sel) + 'px)',
+    return { ...ctxVals, ...progVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode),
       sel: { ...a, status }, today, minLeft: s.shown, markRead: this._x.mr, reset: this._x.rs, readLabel, markLabel: F(t.markRead, { name: SM_ALYA(from) }), toastLine: F(t.toast, { name: s.toastName || '' }), readHref: 'V2-Lecteur.dc.html?par=0&alya=' + from + '&to=' + to,
       finished: s.done >= 7, notFinished: s.done < 7, showToast: s.toast, toastName: s.toastName || '', toastMin: s.toastMin || 0 };
   }
