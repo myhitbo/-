@@ -151,6 +151,7 @@ window.SM_I18N.en = {
 
   /* Progression */
   candleNote: "{city} · candles {min} min before sunset",
+  stepLang: "Language", stepPlace: "Place & rite", stepRhythm: "Pace", continueTo: "Next: {step}", rhLine: "{parasha} this week: {n} sessions, {min} min in all.", rhLine1: "{parasha} this week: one {min}-min session.", rhLineFree: "{parasha} this week: {min} min in all, at your pace.",
   shabbatShort: "Shab", stLate: "Behind", wkLine: "{n}/7 Aliyot read", wkLate1: " · 1 behind", wkLateN: " · {n} behind", candleCap: "Candle lighting", inRel: "in {dur}", stCap: "Simchat Torah",
   printWithHaftara: "With the Haftarah: {ref}", weekToRead: "{n} to read", weekMinLeft: "{min} min left",
   weekAria: "{n} of 7 Aliyot read",

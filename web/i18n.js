@@ -155,6 +155,7 @@
 
       /* Progression */
       candleNote: "{city} · allumage {min} min avant le coucher du soleil",
+      stepLang: "Langue", stepPlace: "Lieu et rite", stepRhythm: "Rythme", continueTo: "Suivant : {step}", rhLine: "{parasha} cette semaine : {n} séances, {min} min en tout.", rhLine1: "{parasha} cette semaine : une séance de {min} min.", rhLineFree: "{parasha} cette semaine : {min} min en tout, à ton rythme.",
       shabbatShort: "Chab", stLate: "En retard", wkLine: "{n}/7 Alyot lues", wkLate1: " · 1 en retard", wkLateN: " · {n} en retard", candleCap: "Allumage", inRel: "dans {dur}", stCap: "Sim'hat Torah",
       printWithHaftara: "Avec la Haftara : {ref}", weekToRead: "{n} à lire", weekMinLeft: "{min} min restantes",
       weekAria: "{n} Alyot lues sur 7",

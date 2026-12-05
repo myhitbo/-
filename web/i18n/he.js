@@ -147,6 +147,7 @@ window.SM_I18N.he = {
 
   /* Progression */
   candleNote: "{city} · הדלקה {min} דק׳ לפני השקיעה",
+  stepLang: "שפה", stepPlace: "מקום ונוסח", stepRhythm: "קצב", continueTo: "הבא: {step}", rhLine: "{parasha} השבוע: {n} מפגשים, {min} דק׳ בסך הכול.", rhLine1: "{parasha} השבוע: מפגש אחד של {min} דק׳.", rhLineFree: "{parasha} השבוע: {min} דק׳ בסך הכול, בקצב שלך.",
   shabbatShort: "שבת", stLate: "באיחור", wkLine: "נקראו {n} מתוך 7", wkLate1: " · אחת באיחור", wkLateN: " · {n} באיחור", candleCap: "הדלקת נרות", inRel: "בעוד {dur}", stCap: "שמחת תורה",
   printWithHaftara: "כולל ההפטרה: {ref}", weekToRead: "{n} לקריאה", weekMinLeft: "נותרו {min} דק׳",
   weekAria: "{n} מתוך 7 עליות נקראו",

@@ -151,6 +151,7 @@ window.SM_I18N.es = {
 
   /* Progression */
   candleNote: "{city} · encendido {min} min antes de la puesta del sol",
+  stepLang: "Idioma", stepPlace: "Lugar y rito", stepRhythm: "Ritmo", continueTo: "Siguiente: {step}", rhLine: "{parasha} esta semana: {n} sesiones, {min} min en total.", rhLine1: "{parasha} esta semana: una sesión de {min} min.", rhLineFree: "{parasha} esta semana: {min} min en total, a tu ritmo.",
   shabbatShort: "Shab", stLate: "Atrasada", wkLine: "{n}/7 Aliot leídas", wkLate1: " · 1 atrasada", wkLateN: " · {n} atrasadas", candleCap: "Encendido", inRel: "en {dur}", stCap: "Simjat Torá",
   printWithHaftara: "Con la Haftará: {ref}", weekToRead: "{n} por leer", weekMinLeft: "quedan {min} min",
   weekAria: "{n} de 7 Aliot leídas",
