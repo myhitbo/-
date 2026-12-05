@@ -19,7 +19,7 @@ const DONNEES = Object.entries(fichiers()).filter(([fichier]) => fichier !== 'co
 function application(reglages = {}, iso = '2026-11-26') {
   const stock = {};
   const fenetre = {
-    console, Intl, Date, Math, JSON, Promise, setTimeout, clearTimeout,
+    console, Intl, Date, Math, JSON, Promise, setTimeout: () => 0, clearTimeout: () => {},
     navigator: { onLine: false },
     localStorage: { getItem: (k) => (k in stock ? stock[k] : null), setItem: (k, v) => { stock[k] = String(v); }, removeItem: (k) => { delete stock[k]; } },
     document: { createElement: () => ({}), head: { appendChild: () => {} }, getElementById: () => null },
@@ -31,14 +31,16 @@ function application(reglages = {}, iso = '2026-11-26') {
   vm.createContext(fenetre);
   for (const nom of ['vendor/kosher-zmanim-0.9.0.min.js', 'lecture.js', 'donnees.js']) vm.runInContext(web(nom), fenetre, { filename: nom });
   vm.runInContext(DONNEES, fenetre, { filename: 'data' });
-  vm.runInContext(web('globals.js'), fenetre, { filename: 'globals.js' });
+  for (const nom of ['config.js', 'i18n.js', 'i18n/en.js', 'i18n/es.js', 'i18n/he.js', 'i18n/tn.js', 'sefaria.js', 'globals.js']) vm.runInContext(web(nom), fenetre, { filename: nom });
   return { w: fenetre, etat, stock, date: (d) => { fenetre.SM_NOW = Date.parse(`${d}T11:00:00Z`); } };
 }
 const refs = (h) => h.parts.map((p) => p.ref).join(' ; ');
 
 test('la page charge les scripts dans l\'ordre : calendrier, moteur, données, puis l\'application', () => {
   const scripts = [...web('index.html').matchAll(/<script src="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(scripts, ['vendor/kosher-zmanim-0.9.0.min.js', 'lecture.js', 'donnees.js', 'data/lecture.js', 'sefaria.js', 'globals.js', 'runtime.js', 'screens.js', 'ecrans.js']);
+  assert.deepEqual(scripts, ['vendor/kosher-zmanim-0.9.0.min.js', 'lecture.js', 'donnees.js', 'data/lecture.js', 'config.js', 'i18n.js', 'i18n/en.js', 'i18n/es.js',
+    'i18n/he.js', 'i18n/tn.js', 'sefaria.js', 'globals.js', 'runtime.js', 'screens/_shared.js', 'screens/accueil.js', 'screens/lecteur.js', 'screens/reglages.js',
+    'screens/bienvenue.js', 'screens/annee.js', 'screens/imprimer.js', 'screens/sources.js', 'ecrans.js']);
 });
 
 test('jeudi 26/11/2026 : Vayichla\'h, ses 7 alyot, la haftara d\'Ovadia', () => {
@@ -46,7 +48,7 @@ test('jeudi 26/11/2026 : Vayichla\'h, ses 7 alyot, la haftara d\'Ovadia', () => 
   assert.equal(w.SM_OK(), true);
   const s = w.SM_WEEK(0), G = w.SM_G();
   assert.equal(s.shabbatISO, '2026-11-28');
-  assert.deepEqual([G.parasha, G.parashaHe, G.parashaRef], ['Vayichla’h', 'וישלח', 'Berèchit 32:4 – 36:43']);
+  assert.deepEqual([G.parasha, G.parashaHe, G.parashaRef], ["Vayichla'h", 'וישלח', 'Béréchit 32:4 – 36:43']);
   assert.deepEqual(Array.from(s.alyot, (a) => `${a.name} ${a.verses} ${a.count}`), ['Rishon 32:4 – 13 10', 'Sheni 32:14 – 30 17', 'Shlishi 32:31 – 33:5 8', "Revi'i 33:6 – 20 15", 'Hamishi 34:1 – 35:11 42', 'Shishi 35:12 – 36:19 37', "Shvi'i 36:20 – 43 24"]);
   assert.equal(s.parashaIndex, 7); // la 8e paracha de l'année (écran Année)
   assert.deepEqual([G.haftara.ref, G.haftara.rite, G.haftara.hasReason, G.haftara.hasExtra], ['Ovadia 1:1–21', "Edot haMizra'h", false, false]);
@@ -74,7 +76,7 @@ test('jeudi 26/11/2026 : Vayichla\'h, ses 7 alyot, la haftara d\'Ovadia', () => 
 test('la haftara ne compte pas dans les 7 alyot', () => {
   const { w, stock } = application();
   w.APP.set('par', 0); w.APP.set('alya', 7); w.SM_G(); w.SM_MARK();
-  assert.deepEqual(JSON.parse(stock['sm.prog'])['2026-11-28'], { n: 0, name: 'Vayichla’h', he: 'וישלח', h: 1 });
+  assert.deepEqual(JSON.parse(stock['sm.prog'])['2026-11-28'], { n: 0, name: "Vayichla'h", he: 'וישלח', idx: [7], h: 1 });
   assert.equal(w.SM_G().haftara.done, true);
   w.APP.set('alya', 2); w.SM_MARK();
   assert.equal(JSON.parse(stock['sm.prog'])['2026-11-28'].n, 3);
@@ -82,42 +84,40 @@ test('la haftara ne compte pas dans les 7 alyot', () => {
   assert.equal(w.SM_DONE.get(), 3);
 });
 
-test('jamais une lecture de Yom tov : la semaine de Souccot mène à Berèchit, avec sa date', () => {
-  for (const place of [0, 1]) {
+test('jamais une lecture de Yom tov : pendant Souccot, Vézot haBérakha jusqu\'à Sim\'hat Torah, puis Berèchit', () => {
+  // Souccot 5787 : Sim'hat Torah le samedi 03/10/2026 en Israël, le dimanche 04/10 en diaspora (décision du propriétaire, 05/12/2026).
+  for (const [place, st] of [[0, '2026-10-03'], [1, '2026-10-04']]) {
     const { w } = application({ place, city: place ? 'paris' : 'telaviv' }, '2026-09-29');
-    assert.deepEqual([w.SM_WEEK(0).shabbatISO, w.SM_WEEK(0).key], ['2026-10-10', 'BERESHIS']);
-    assert.ok(Array.from(w.SM_NEXT(), (n) => n.name).includes('Noa’h'));
+    const s = w.SM_WEEK(0);
+    assert.deepEqual([s.shabbatISO, s.key, s.special, s.parashaIndex], [st, 'VZOS_HABERACHA', 'st', 53]);
+    assert.deepEqual(Array.from(w.SM_NEXT(), (n) => n.name).slice(0, 2), ['Béréchit', "Noa'h"]);
   }
 });
 
-test('Hochaana Rabba : Vézot haBérakha est proposée ce jour-là et la veille au soir, et se lit avec ses 7 alyot', () => {
-  // Décision du propriétaire (01/12/2026). Hochaana Rabba 5788 : vendredi 22/10/2027.
-  const a = application({}, '2027-10-21');
+test('Vézot haBérakha : la lecture de la période jusqu\'à Sim\'hat Torah ; le jour de Hochaana Rabba, l\'accueil le rappelle', () => {
+  // Hochaana Rabba 5788 : vendredi 22/10/2027 ; Sim'hat Torah le dimanche 24/10 en diaspora, le samedi 23 en Israël.
+  const a = application({}, '2027-10-19');
   const a_ = (instant) => { a.w.SM_NOW = Date.parse(instant); return a.w.SM_G(); };
-  assert.equal(a_('2027-10-21T11:00:00Z').hasVezot, false); // la veille, à midi
-  const soir = a_('2027-10-21T20:00:00Z'); // la veille au soir, après le coucher du soleil
-  assert.equal(soir.hasVezot, true);
-  const jour = a_('2027-10-22T11:00:00Z');
-  assert.equal(jour.hasVezot, true);
-  assert.equal(jour.parasha, 'Berèchit'); // la semaine en cours reste celle de Berèchit
-  assert.deepEqual([jour.vezot.name, jour.vezot.he, jour.vezot.n, jour.vezot.done], ['Vézot haBérakha', 'וזאת הברכה', 0, false]);
-  // Sa « semaine » porte la date de Sim'hat Torah : le 23 Tichri en diaspora, le 22 en Israël.
-  assert.equal(jour.vezot.href, 'V2-Lecteur.dc.html?par=2027-10-24&alya=0');
-  const W = a.w.SM_WEEK('2027-10-24');
-  assert.equal(W.parasha, 'Vézot haBérakha');
+  const mardi = a_('2027-10-19T11:00:00Z');
+  assert.equal(mardi.parasha, 'Vezot Haberakha');
+  assert.match(mardi.countdown, /^Sim'hat Torah dans /);
+  assert.equal(mardi.hochaana, false);
+  assert.equal(a_('2027-10-21T11:00:00Z').hochaana, false); // la veille, à midi
+  assert.equal(a_('2027-10-21T20:00:00Z').hochaana, true); // la veille au soir, après le coucher du soleil
+  assert.equal(a_('2027-10-22T11:00:00Z').hochaana, true);
+  assert.equal(a_('2027-10-22T20:00:00Z').hochaana, false); // Chemini Atsérèt
+  a_('2027-10-22T11:00:00Z');
+  const W = a.w.SM_WEEK(0);
+  assert.equal(W.shabbatISO, '2027-10-24');
   assert.deepEqual(Array.from(W.alyot, (x) => x.ref), ['Deuteronomy 33:1-33:7', 'Deuteronomy 33:8-33:12', 'Deuteronomy 33:13-33:17',
     'Deuteronomy 33:18-33:21', 'Deuteronomy 33:22-33:26', 'Deuteronomy 33:27-33:29', 'Deuteronomy 34:1-34:12']);
   assert.equal(refs(W.haftara), 'Yehochoua 1:1–9'); // Edot ; Ashkenaz et Sfard vont jusqu'à 1:18
-  // La lire ne compte pas dans la paracha de la semaine.
-  a.etat.par = '2027-10-24'; a.etat.alya = 0; a.w.SM_MARK();
-  assert.equal(a.w.SM_G().vezot.n, 1);
-  assert.equal(a.w.SM_DONE.get(), 0);
-  a.etat.par = 0; a.etat.alya = null;
-  // Après le coucher du soleil, c'est Chemini Atseret : la carte disparaît.
-  assert.equal(a_('2027-10-22T20:00:00Z').hasVezot, false);
+  // Lue en entier : le rappel de Hochaana Rabba s'efface.
+  a.w.SM_DONE.set(7);
+  assert.equal(a.w.SM_G().hochaana, false);
   const israel = application({ place: 0, city: 'jerusalem', rite: 'ashkenaz' }, '2027-10-22');
-  assert.equal(israel.w.SM_G().vezot.href, 'V2-Lecteur.dc.html?par=2027-10-23&alya=0');
-  assert.equal(refs(israel.w.SM_WEEK('2027-10-23').haftara), 'Yehochoua 1:1–18');
+  assert.equal(israel.w.SM_WEEK(0).shabbatISO, '2027-10-23');
+  assert.equal(refs(israel.w.SM_WEEK(0).haftara), 'Yehochoua 1:1–18');
 });
 
 test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une fois, lue sans toucher à la paracha', () => {
@@ -133,7 +133,7 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
   assert.match(soir.meguila.note, /rouleau/);
   const jour = a_('2026-03-03T11:00:00Z');
   assert.equal(jour.meguila.when, "Pourim · aujourd'hui");
-  assert.equal(jour.parasha, 'Ki tissa'); // la semaine en cours ne change pas
+  assert.equal(jour.parasha, 'Ki Tissa'); // la semaine en cours ne change pas
   // Le lecteur : chaque verset une fois, sans Targoum ; l'en-tête nomme la Meguila.
   a.etat.par = '2026-03-03'; a.etat.alya = 8;
   assert.equal(a.w.SM_PREPARE('lecteur'), null); // le texte est déjà là
@@ -148,7 +148,7 @@ test('les Meguilot : une carte sur l\'accueil à leur date, le texte entier une 
   a.w.SM_MARK();
   assert.deepEqual(JSON.parse(a.stock['sm.meg']), { '2026-03-03|Esther': 1 });
   assert.equal(a.w.SM_DONE.get(), 0);
-  assert.deepEqual([a.w.SM_G().meguila.done, a.w.SM_G().meguila.label, a.w.SM_G().hasCarnet], [true, 'lue', false]);
+  assert.deepEqual([a.w.SM_G().meguila.done, a.w.SM_G().meguila.label, a.w.SM_G().hasCarnet], [true, 'Lue', false]);
   a.etat.par = 0; a.etat.alya = null;
   assert.equal(a.w.SM_G().alyaName, 'Rishon');
   // Après le coucher du soleil, le 15 Adar : plus de carte hors de Jérusalem.
@@ -217,10 +217,10 @@ test('trois Sifrei Torah (Chabbat Roch \'Hodech \'Hanouka) : les 7 alyot restent
 
 test('les noms selon la langue : hébreu écrit à la manière du français, de l\'anglais, ou en hébreu', () => {
   const lit = (lang) => { const { w } = application({ lang }); const G = w.SM_G(); return [G.parasha, G.parashaRef, G.haftara.ref]; };
-  assert.deepEqual(lit('fr'), ['Vayichla’h', 'Berèchit 32:4 – 36:43', 'Ovadia 1:1–21']);
+  assert.deepEqual(lit('fr'), ["Vayichla'h", 'Béréchit 32:4 – 36:43', 'Ovadia 1:1–21']);
   assert.deepEqual(lit('en'), ['Vayishlach', 'Bereshit 32:4 – 36:43', 'Ovadia 1:1–21']);
-  assert.deepEqual(lit('es'), lit('en'));
-  assert.deepEqual(lit('tn'), lit('fr'));
+  assert.deepEqual(lit('es').slice(1), lit('en').slice(1)); // les noms des Parachiyot ont leur graphie espagnole (Vaishlaj)
+  assert.deepEqual(lit('tn'), lit('he')); // le tounsi s'écrit en lettres hébraïques
   assert.deepEqual(lit('he'), ['וישלח', 'בראשית 32:4 – 36:43', 'עובדיה 1:1–21']);
 });
 
@@ -303,6 +303,8 @@ test('toute une année, en Israël et en diaspora, pour les trois rites : chaque
         const s = app.w.SM_WEEK(0);
         assert.equal(s.alyot.length, 7, s.shabbatISO);
         assert.ok(s.haftara.parts.length >= 1 && s.haftara.ref, s.shabbatISO);
+        // Vézot haBérakha : la « semaine » porte la date de Sim'hat Torah, qui n'est pas forcément un Chabbat
+        if (s.special) { assert.equal(s.parashaIndex, 53, s.shabbatISO); continue; }
         assert.ok(s.parashaIndex >= 0 && s.parashaIndex <= 52, s.shabbatISO);
         assert.equal(new Date(`${s.shabbatISO}T12:00:00Z`).getUTCDay(), 6);
       }

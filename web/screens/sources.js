@@ -20,7 +20,7 @@ SCREENS.sources = {
       <sc-if value="{{x.noUrl}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 13px">{{t.srcLicense}} : <span style="font-weight: 600">{{x.license}}</span>{{x.note}}</p></sc-if>
     </div>
   </sc-for>
-  <p style="margin: 0; font-size: 13px; line-height: 1.5; color: var(--soft)">{{t.srcSefaria}} <a href="https://www.sefaria.org" target="_blank" rel="noopener" style="font-weight: 600">sefaria.org</a></p>
+  <p style="margin: 0; font-size: 13px; line-height: 1.5; color: var(--soft)">{{t.srcEmbedded}}</p>
 </section>
 <section style="display: flex; flex-direction: column; gap: 8px">
   <h2 class="cap" style="margin: 0">{{t.srcFonts}}</h2>
@@ -33,18 +33,19 @@ SCREENS.sources = {
 `,
   make: function () {
 const THEMES = SM_THEMES, rootVars = SM_ROOTVARS;
-/* Éditions utilisées si les textes embarqués ne les indiquent pas encore (voir docs/09-licences-textes.md) */
-const DEFAULTS = { mikra: { title: 'Miqra according to the Masorah', license: 'CC-BY-SA' }, onk: { title: 'Sifsei Chachomim Chumash, Metsudah Publications, 2009', license: 'CC-BY-NC' }, yer: { title: 'Targum Jerusalem on Torah', license: 'Public Domain' } };
-const LICENSES = { 'CC-BY-SA': ['CC BY-SA', 'https://creativecommons.org/licenses/by-sa/3.0/'], 'CC-BY-NC': ['CC BY-NC', 'https://creativecommons.org/licenses/by-nc/4.0/'], 'CC-BY': ['CC BY', 'https://creativecommons.org/licenses/by/3.0/'], 'CC0': ['CC0', 'https://creativecommons.org/publicdomain/zero/1.0/'] };
+/* Les textes et leurs licences (docs/09-licences-textes.md, docs/13-lectures-haftara-halakhot.md) : tout est embarqué */
+const LICENSES = { 'CC-BY-SA': ['CC BY-SA', 'https://creativecommons.org/licenses/by-sa/3.0/'], 'CC-BY-NC': ['CC BY-NC', 'https://creativecommons.org/licenses/by-nc/4.0/'],
+  'CC-BY-NC-SA-2.5': ['CC BY-NC-SA 2.5', 'licences/CC-BY-NC-SA-2.5.txt'], 'BSD-2': ['BSD 2-Clause', 'licences/BSD-2-hebcal-leyning.txt'], 'LGPL-3.0': ['LGPL-3.0', 'vendor/LICENCES.txt'] };
 class Component extends DCLogic {
   renderVals() {
     const mode = this.props.mode || 'clair', t = SM_TR();
-    const w = window.SM_WEEK ? SM_WEEK(0) : null; const src = Object.assign({}, DEFAULTS, (w && w.src) || {});
-    const row = (name, m, extra) => { const lic = LICENSES[m.license];
-      return { name, edition: m.title + (extra ? ' — ' + extra : ''), license: lic ? lic[0] : (m.license === 'Public Domain' || m.license === 'PD') ? t.srcPD : (m.license || '—'),
-        url: lic ? lic[1] : '', hasUrl: !!lic, noUrl: !lic, note: m.license === 'CC-BY-NC' ? ' (' + t.srcNC + ')' : '' }; };
+    const row = (name, title, license, extra) => { const lic = LICENSES[license];
+      return { name, edition: title + (extra ? ' — ' + extra : ''), license: lic ? lic[0] : (license === 'Public Domain') ? t.srcPD : (license || '—'),
+        url: lic ? lic[1] : '', hasUrl: !!lic, noUrl: !lic, note: /NC/.test(license) ? ' (' + t.srcNC + ')' : '' }; };
     return { themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode),
-      texts: [row(t.srcMikra, src.mikra), row(t.srcOnk, src.onk), row(t.srcYer, src.yer, t.srcYerNote)] };
+      texts: [row(t.srcMikra2, t.srcMikraEd, 'Public Domain'), row(t.srcOnk, t.srcOnkEd, 'Public Domain'), row(t.srcYer, 'Targum Jerusalem on Torah', 'Public Domain', t.srcYerNote),
+        row(t.srcReadings, '@hebcal/leyning 10.1.0, © 2020 hebcal', 'BSD-2'), row(t.srcCalendar, 'kosher-zmanim 0.9.0 (luxon, big.js : MIT)', 'LGPL-3.0'),
+        row(t.srcHalakhot, t.srcHalakhotEd, 'CC-BY-NC-SA-2.5'), row(t.srcContexte, t.srcContexteEd, 'CC-BY-NC')] };
   }
 }
 

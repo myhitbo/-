@@ -82,6 +82,13 @@ SCREENS.reglages = {
     <sc-for list="{{ntOpts}}" as="o" hint-placeholder-count="3"><button role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.dot}}"></span><span style="flex: 1; min-width: 0; text-align: start; font-size: 15px; font-weight: 600">{{o.title}}</span></button></sc-for>
   </div>
 </section>
+<section aria-label="{{t.riteTitle}}" style="display: flex; flex-direction: column; gap: 10px">
+  <h2 class="cap" style="margin: 0">{{t.riteTitle}}</h2>
+  <p style="margin: 0; font-size: 13px; line-height: 1.5; color: var(--soft)">{{t.riteHelp}}</p>
+  <div role="radiogroup" aria-label="{{t.riteTitle}}" style="display: flex; flex-direction: column; gap: 8px">
+    <sc-for list="{{riteOpts}}" as="o" hint-placeholder-count="4"><button role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.dot}}"></span><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; text-align: start"><span style="font-size: 15px; font-weight: 600">{{o.title}}</span><span style="font-size: 12.5px; color: var(--soft)">{{o.sub}}</span></span></button></sc-for>
+  </div>
+</section>
 <sc-if value="{{hasChannelCard}}" hint-placeholder-val="{{false}}">
 <section aria-label="{{t.channel}}" class="glass" style="border-radius: 22px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
   <h2 class="cap" style="margin: 0">{{t.channel}}</h2>
@@ -150,7 +157,9 @@ class Component extends DCLogic {
     const nt = NT[lang] || NT.fr; const ntm = s.nt ?? APP.get('nt'); const donateUrl = (window.SM_CONFIG && SM_CONFIG.donateUrl) || ''; /* Chaînes WhatsApp : celle de la langue de l'app en bouton principal, celles des autres langues en dessous */
     const ch = (window.SM_CONFIG && SM_CONFIG.channelUrl) || ''; const isUrl = (u) => /^https:\/\//.test(u || ''); const channelUrl = typeof ch === 'string' ? ch : (ch[lang] || '');
     const channelOthers = typeof ch === 'string' ? [] : LANGS.filter(l => l.id !== lang && isUrl(ch[l.id])).map(l => ({ url: ch[l.id], name: l.native, dir: l.dir, label: t.channel + ' — ' + l.native }));
-    return { ...reading, ...reminder, donateUrl, hasDonate: isUrl(donateUrl), channelUrl, hasChannel: isUrl(channelUrl), channelOthers, hasChannelOthers: channelOthers.length > 0, hasChannelCard: isUrl(channelUrl) || channelOthers.length > 0, nt, fillCities: (el) => { const L = SM_CITY_LIST(); el.innerHTML = L.map(c => '<option value="' + c.id + '">' + c.name + '</option>').join(''); const on = L.find(c => c.on); if (on) el.value = on.id; }, pickCity: (e) => this.setState({ city: e.target.value }), ntOpts: ['trois', 'yer', 'deux'].map((k, i) => ({ title: nt.o[i], on: k === ntm, pick: () => this.setState({ nt: k }), style: RADIO(k === ntm), dot: DOT(k === ntm) })), themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), t, hasDraft: !!t.draft, fs,
+    return { ...reading, ...reminder, donateUrl, hasDonate: isUrl(donateUrl), channelUrl, hasChannel: isUrl(channelUrl), channelOthers, hasChannelOthers: channelOthers.length > 0, hasChannelCard: isUrl(channelUrl) || channelOthers.length > 0, nt, fillCities: (el) => { const L = SM_CITY_LIST(); el.innerHTML = L.map(c => '<option value="' + c.id + '">' + c.name + '</option>').join(''); const on = L.find(c => c.on); if (on) el.value = on.id; }, pickCity: (e) => this.setState({ city: e.target.value }), ntOpts: ['trois', 'yer', 'deux'].map((k, i) => ({ title: nt.o[i], on: k === ntm, pick: () => this.setState({ nt: k }), style: RADIO(k === ntm), dot: DOT(k === ntm) })),
+      riteOpts: ['edot', 'sefard', 'ashkenaz', 'habad'].map((k, i) => { const rm = (this.state && this.state.rite) ?? (APP.get('rite') || 'edot'); const o = SM_TR().riteOpts[i];
+        return { title: o[0], sub: o[1], on: k === rm, pick: () => this.setState({ rite: k }), style: RADIO(k === rm), dot: DOT(k === rm) }; }), themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), t, hasDraft: !!t.draft, fs,
       smaller: () => this.setState({ fs: Math.max(20, fs - 2) }), bigger: () => this.setState({ fs: Math.min(40, fs + 2) }),
       modes: ['clair', 'sombre', 'texte', 'parchemin'].map(m => { const th = THEMES[m]; const on = m === mode; return { name: t[m], on, pick: () => this.setState({ mode: m }), style: 'height: 72px; min-width: 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 0 2px; font-family: inherit; background: ' + th['--bg'] + '; color: ' + th['--text'] + '; border: ' + (on ? '2px solid var(--accent-line)' : '1px solid ' + th['--line2']) }; }),
       langs: LANGS.map(l => ({ ...l, on: l.id === lang, pick: () => this.setState({ lang: l.id }), style: card(l.id === lang) })),

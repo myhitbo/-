@@ -73,6 +73,12 @@ SCREENS.lecteur = {
       <span class="count" style="min-width: 28px; text-align: center; font-weight: 700">{{fs}}</span>
       <button onClick="{{bigger}}" aria-label="{{t.bigger}}" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--line2); background: transparent; color: var(--text); font-size: 18px">A+</button>
     </div>
+    <sc-if value="{{hasUne}}" hint-placeholder-val="{{true}}">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <span class="cap" style="flex: 1">{{t.uneLabel}}</span>
+      <sc-for list="{{uneChips}}" as="u" hint-placeholder-count="2"><button onClick="{{u.pick}}" aria-pressed="{{u.aria}}" aria-label="{{u.title}}" style="{{u.style}}">{{u.name}}</button></sc-for>
+    </div>
+    </sc-if>
   </div>
   </div>
 </sc-if>
@@ -95,7 +101,10 @@ SCREENS.lecteur = {
 const THEMES = SM_THEMES, rootVars = SM_ROOTVARS;
 const LINE = 0.34;
 const HFONTS = [["frank", "Frank Ruhl", "'Frank Ruhl Libre', serif"], ["david", "David", "'David Libre', serif"], ["noto", "Noto", "'Noto Serif Hebrew', serif"], ["heebo", "Heebo", "Heebo, sans-serif"]];
-const BLOCKS = window.SM_BLOCKS() || [{"kind": "mikra", "n": 1, "heb": "יח", "ref": "29:18", "text": "וַיֶּאֱהַב יַעֲקֹב אֶת־רָחֵל וַיֹּאמֶר אֶעֱבָדְךָ שֶׁבַע שָׁנִים בְּרָחֵל בִּתְּךָ הַקְּטַנָּה׃"}, {"kind": "mikra", "n": 2, "heb": "יח", "ref": "29:18", "text": "וַיֶּאֱהַב יַעֲקֹב אֶת־רָחֵל וַיֹּאמֶר אֶעֱבָדְךָ שֶׁבַע שָׁנִים בְּרָחֵל בִּתְּךָ הַקְּטַנָּה׃"}, {"kind": "targum", "n": 3, "heb": "יח", "ref": "29:18", "text": "וּרְחֵים יַעֲקֹב יָת רָחֵל וַאֲמַר אֶפְלְחִנָּךְ שְׁבַע שְׁנִין בְּרָחֵל בְּרַתָּךְ זְעֵירְתָּא׃"}, {"kind": "mikra", "n": 1, "heb": "יט", "ref": "29:19", "text": "וַיֹּאמֶר לָבָן טוֹב תִּתִּי אֹתָהּ לָךְ מִתִּתִּי אֹתָהּ לְאִישׁ אַחֵר שְׁבָה עִמָּדִי׃"}, {"kind": "mikra", "n": 2, "heb": "יט", "ref": "29:19", "text": "וַיֹּאמֶר לָבָן טוֹב תִּתִּי אֹתָהּ לָךְ מִתִּתִּי אֹתָהּ לְאִישׁ אַחֵר שְׁבָה עִמָּדִי׃"}, {"kind": "targum", "n": 3, "heb": "יט", "ref": "29:19", "text": "וַאֲמַר לָבָן טָב דְּאֶתֵּן יָתַהּ לָךְ מִדְּאֶתֵּן יָתַהּ לִגְבַר אָחֳרָן תִּיב עִמִּי׃"}, {"kind": "mikra", "n": 1, "heb": "כ", "ref": "29:20", "text": "וַיַּעֲבֹד יַעֲקֹב בְּרָחֵל שֶׁבַע שָׁנִים וַיִּהְיוּ בְעֵינָיו כְּיָמִים אֲחָדִים בְּאַהֲבָתוֹ אֹתָהּ׃"}, {"kind": "mikra", "n": 2, "heb": "כ", "ref": "29:20", "text": "וַיַּעֲבֹד יַעֲקֹב בְּרָחֵל שֶׁבַע שָׁנִים וַיִּהְיוּ בְעֵינָיו כְּיָמִים אֲחָדִים בְּאַהֲבָתוֹ אֹתָהּ׃"}, {"kind": "targum", "n": 3, "heb": "כ", "ref": "29:20", "text": "וּפְלַח יַעֲקֹב בְּרָחֵל שְׁבַע שְׁנִין וַהֲווֹ בְּעֵינוֹהִי כְּיוֹמִין קַלִּילִין בִּדְרָחֵים יָתַהּ׃"}, {"kind": "mikra", "n": 1, "heb": "כא", "ref": "29:21", "text": "וַיֹּאמֶר יַעֲקֹב אֶל־לָבָן הָבָה אֶת־אִשְׁתִּי כִּי מָלְאוּ יָמָי וְאָבוֹאָה אֵלֶיהָ׃"}, {"kind": "mikra", "n": 2, "heb": "כא", "ref": "29:21", "text": "וַיֹּאמֶר יַעֲקֹב אֶל־לָבָן הָבָה אֶת־אִשְׁתִּי כִּי מָלְאוּ יָמָי וְאָבוֹאָה אֵלֶיהָ׃"}, {"kind": "targum", "n": 3, "heb": "כא", "ref": "29:21", "text": "וַאֲמַר יַעֲקֹב לְלָבָן הַב יָת אִתְּתִי אֲרֵי שְׁלִימוּ יוֹמֵי וְאֵיעוֹל לְוָתַהּ׃"}, {"kind": "mikra", "n": 1, "heb": "כב", "ref": "29:22", "text": "וַיֶּאֱסֹף לָבָן אֶת־כָּל־אַנְשֵׁי הַמָּקוֹם וַיַּעַשׂ מִשְׁתֶּה׃"}, {"kind": "mikra", "n": 2, "heb": "כב", "ref": "29:22", "text": "וַיֶּאֱסֹף לָבָן אֶת־כָּל־אַנְשֵׁי הַמָּקוֹם וַיַּעַשׂ מִשְׁתֶּה׃"}, {"kind": "targum", "n": 3, "heb": "כב", "ref": "29:22", "text": "וּכְנַשׁ לָבָן יָת כָּל אֱנָשֵׁי אַתְרָא וַעֲבַד מִשְׁתְּיָא׃"}];
+/* Le texte de la séance (ou de la Haftara, ou de la Meguila) ; s'il manque, on le dit : jamais un texte d'exemple à la place. */
+const TEXTE = window.SM_BLOCKS ? window.SM_BLOCKS() : null;
+const BLOCKS = TEXTE || [{ kind: 'mikra', n: 1, ref: '', text: '', label: SM_TR().noText }];
+const MODE_LECTURE = window.SM_MODE ? SM_MODE() : 'alyot';   /* 'alyot', 'haftara' ou 'meguila' */
 const MODE = 'clair';
 const PORTION = window.SM_PORTION ? SM_PORTION() : null;   /* séance ouverte : alyot from..to, ordre de lecture */
 class Component extends DCLogic {
@@ -115,6 +124,7 @@ class Component extends DCLogic {
        lues à la suite, chaque alya est comptée dès qu'on entre dans la suivante. */
     const lastB = blocks[blocks.length - 1];
     const atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 2 || (!!lastB && line >= lastB.offsetTop + lastB.offsetHeight + 16);
+    if (!PORTION && TEXTE && MODE_LECTURE !== 'alyot' && atEnd && !this.ended && window.SM_MARK) { this.ended = true; SM_MARK(); }
     if (PORTION && window.SM_MARK) {
       if (atEnd) { if (!this.ended) { this.ended = true; SM_MARK(); } }
       else if (PORTION.order !== 3 && BLOCKS[cur] && BLOCKS[cur].al > (this.marked ?? PORTION.from)) { this.marked = BLOCKS[cur].al; SM_MARK(this.marked); }
@@ -186,7 +196,7 @@ class Component extends DCLogic {
     const vTotal = BLOCKS.reduce((m, b) => Math.max(m, b.vi || 0), 0) || BLOCKS.filter(b => b.n === 1).length;
     const vCur = B.vi || Math.max(1, BLOCKS.slice(0, s.cur + 1).filter(b => b.n === 1).length);
     const G0 = window.SM_G ? SM_G() : {}; const N = PORTION ? PORTION.names : [];
-    const doneTitle = !PORTION ? F(t.doneOne, { name: G0.alyaName || '' }) : PORTION.from === PORTION.to ? F(t.doneOne, { name: N[PORTION.from] }) :
+    const doneTitle = !PORTION ? (G0.doneTitle || F(t.doneOne, { name: G0.alyaName || '' })) : PORTION.from === PORTION.to ? F(t.doneOne, { name: N[PORTION.from] }) :
       (PORTION.from === 0 && PORTION.to === 6) ? t.doneAll : F(t.doneRange, { a: N[PORTION.from], b: N[PORTION.to] });
     const hrefs = { clair: '#mode=clair', sombre: '#mode=sombre', texte: '#mode=texte', parchemin: '#mode=parchemin' };
     return { themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), blocks, setEl: c.h.setEl, toggle: (e) => { if (e && e.stopPropagation) e.stopPropagation(); c.h.toggle(); }, slower: c.h.slower, faster: c.h.faster,
@@ -198,7 +208,10 @@ class Component extends DCLogic {
       panel: !!st.panel, togglePanel: x.togglePanel, toggleChrome: x.toggleChrome, smaller: x.smaller, bigger: x.bigger, fs,
       modeCards: ['clair', 'sombre', 'texte', 'parchemin'].map(m => { const t = THEMES[m]; const on = m === mode; return { name: SM_TR()[m], on, href: hrefs[m], style: 'height: 72px; min-width: 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none; background: ' + t['--bg'] + '; color: ' + t['--text'] + '; border: ' + (on ? '2px solid var(--accent-line)' : '1px solid ' + t['--line2']) }; }),
       fontChips: HFONTS.map(f => ({ name: f[1], on: f[0] === fontId, pick: () => this.setState({ font: f[0] }), sample: 'font-family: ' + f[2] + '; font-size: 20px; line-height: 1.3', style: 'flex-shrink: 0; width: 64px; height: 60px; border-radius: 16px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text); font-family: Inter, sans-serif; background: ' + (f[0] === fontId ? 'var(--hl)' : 'transparent') + '; border: ' + (f[0] === fontId ? '2px solid var(--accent-line)' : '1px solid var(--line2)') })),
-      hint: isText && !chrome && !st.panel, finished: !!st.finished, again: x.again };
+      hint: isText && !chrome && !st.panel, finished: !!st.finished, again: x.again,
+      hasUne: !!PORTION && PORTION.order === 0, uneChips: [[false, '×2', t.une2], [true, '×1', t.une1]].map(u => { const on = !!APP.get('une') === u[0];
+        return { name: u[1], title: u[2], aria: String(on), pick: (e) => { if (e && e.stopPropagation) e.stopPropagation(); if (on) return; APP.set('une', u[0]); if (window.SM_REMOUNT) SM_REMOUNT(); },
+          style: 'min-width: 56px; height: 44px; border-radius: 22px; font-family: Inter, sans-serif; font-size: 15px; font-weight: 700; color: var(--text); background: ' + (on ? 'var(--hl)' : 'transparent') + '; border: ' + (on ? '2px solid var(--accent-line)' : '1px solid var(--line2)') }; }) };
   }
 }
 

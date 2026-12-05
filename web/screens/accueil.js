@@ -75,6 +75,7 @@ SCREENS.accueil = {
       <p class="count" style="margin: 0; font-size: 15px; font-weight: 700; color: var(--accent)">{{G.countdown}}</p>
     </div>
     <p style="margin: 0; font-size: 13px; line-height: 1.45; color: var(--soft)">{{G.candleLine}}</p>
+    <sc-if value="{{G.hochaana}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 14px; font-weight: 600; line-height: 1.45; color: var(--accent)">{{t.hrToday}}</p></sc-if>
     <sc-if value="{{G.hasLate}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 13px; font-weight: 600; color: var(--accent)">{{G.lateLine}}</p></sc-if>
     <sc-if value="{{G.friday}}" hint-placeholder-val="{{false}}">
       <a href="V2-Imprimer.dc.html" style="margin-top: 6px; min-height: 44px; display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"></path><rect x="3" y="9" width="18" height="8" rx="2"></rect><path d="M7 14h10v7H7z"></path></svg><span>{{t.printRest}}</span></a>
@@ -93,6 +94,72 @@ SCREENS.accueil = {
       <p style="margin: 0; color: var(--soft); font-size: 14px">{{G.allReadLine}}</p>
     </div>
   </sc-if>
+
+<sc-if value="{{G.hasMeguila}}" hint-placeholder-val="{{false}}">
+    <section aria-label="{{t.meguila}}" class="glass" style="border-radius: 22px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+      <p class="cap" style="margin: 0">{{G.meguila.when}}</p>
+      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
+        <h2 class="serif" style="margin: 0; font-size: 24px; font-weight: 500; line-height: 1.15">{{G.meguila.name}}</h2>
+        <span lang="he" dir="rtl" style="flex-shrink: 0; font-family: 'Frank Ruhl Libre', serif; font-size: 18px; color: var(--soft)">{{G.meguila.he}}</span>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--soft)">{{G.meguila.note}}</p>
+      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+        <a href="{{G.meguila.href}}" style="min-height: 44px; padding: 0 20px; border-radius: 22px; display: inline-flex; align-items: center; background: var(--text); color: var(--bg); font-size: 15px; font-weight: 600; text-decoration: none">{{t.read}}</a>
+        <span style="flex: 1; min-width: 0; font-size: 13px; color: var(--soft)">{{G.meguila.label}}</span>
+      </div>
+    </section>
+  </sc-if>
+
+  <section aria-label="{{t.haftaraAndHalakhot}}" style="display: flex; flex-direction: column">
+    <sc-if value="{{G.hasHaftara}}" hint-placeholder-val="{{true}}">
+      <a href="{{G.haftara.href}}" style="min-height: 64px; padding: 10px 0; display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); color: var(--text); text-decoration: none">
+        <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+          <span class="cap">{{hCap}}</span>
+          <span class="serif" style="font-size: 22px; font-weight: 500; line-height: 1.15">{{G.haftara.ref}}</span>
+          <sc-if value="{{G.haftara.hasReason}}" hint-placeholder-val="{{false}}"><span style="font-size: 12px; color: var(--soft)">{{G.haftara.reason}}</span></sc-if>
+          <sc-if value="{{G.haftara.hasExtra}}" hint-placeholder-val="{{false}}"><span style="font-size: 12px; color: var(--soft)">{{G.haftara.extra}}</span></sc-if>
+        </span>
+        <sc-if value="{{G.haftara.todo}}" hint-placeholder-val="{{true}}"><span style="flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--accent)">{{hRead}}</span></sc-if>
+        <sc-if value="{{G.haftara.done}}" hint-placeholder-val="{{false}}"><span style="flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--soft)">{{t.stRead}}</span></sc-if>
+      </a>
+    </sc-if>
+    <sc-if value="{{G.haftara.hasContexte}}" hint-placeholder-val="{{false}}">
+      <button onClick="{{toggleCtx}}" aria-expanded="{{ctxAria}}" style="align-self: flex-start; min-height: 44px; padding: 0; border: none; background: none; color: var(--accent); font-family: inherit; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><span>{{ctxLabel}}</span><span style="{{ctxChev}}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></span></button>
+      <sc-if value="{{ctxOpen}}" hint-placeholder-val="{{false}}">
+        <div class="glass" style="border-radius: 20px; padding: 14px 16px 4px; margin-bottom: 12px; display: flex; flex-direction: column">
+          <p class="cap" style="margin: 0">{{ctxCap}}</p>
+          <p style="margin: 2px 0 8px; font-size: 12px; line-height: 1.45; color: var(--soft)">{{ctxHint}}</p>
+          <sc-for list="{{ctx}}" as="c" hint-placeholder-count="5">
+            <div style="display: flex; gap: 10px; padding-top: 10px; border-top: 1px solid var(--line)">
+              <span class="count" aria-hidden="true" style="flex-shrink: 0; width: 18px; padding-top: 3px; font-size: 12px; font-weight: 700; color: var(--accent)">{{c.n}}</span>
+              <div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+                <p lang="{{ctxLang}}" style="margin: 0; font-size: 15px; line-height: 1.6"><sc-for list="{{c.segs}}" as="g" hint-placeholder-count="1"><span>{{g.t}}</span><sc-if value="{{g.sup}}" hint-placeholder-val="{{false}}"><sup style="font-size: 10.5px; line-height: 0; font-weight: 700; color: var(--accent); padding: 0 1px 0 2px">{{g.sup}}</sup></sc-if></sc-for></p>
+                <button onClick="{{c.toggle}}" aria-expanded="{{c.aria}}" style="align-self: flex-start; min-height: 44px; padding: 0; border: none; background: none; font-family: inherit; display: inline-flex; align-items: center"><span style="padding: 4px 10px; border-radius: 12px; border: 1px solid var(--line2); background: var(--bg2); color: var(--accent); font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px"><span>{{c.label}}</span><span style="{{c.chev}}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></span></span></button>
+                <sc-if value="{{c.open}}" hint-placeholder-val="{{false}}">
+                  <div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 12px">
+                    <sc-for list="{{c.sources}}" as="q" hint-placeholder-count="2">
+                      <div style="border-radius: 12px; background: var(--hl); padding: 8px 12px; display: flex; flex-direction: column; gap: 2px">
+                        <span style="display: flex; align-items: baseline; gap: 6px"><sc-if value="{{q.note}}" hint-placeholder-val="{{false}}"><span aria-hidden="true" style="flex-shrink: 0; font-size: 12px; font-weight: 700; color: var(--accent)">{{q.note}}</span></sc-if><a href="{{q.lien}}" style="font-size: 12.5px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere">{{q.ref}}</a></span>
+                        <sc-if value="{{q.hasCitation}}" hint-placeholder-val="{{true}}"><p lang="he" dir="rtl" style="margin: 0; font-family: 'Frank Ruhl Libre', serif; font-size: 17px; line-height: 1.7; color: var(--text)">{{q.citation}}</p></sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+    </sc-if>
+    <a href="V2-Halakhot.dc.html" style="min-height: 64px; padding: 10px 0; display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none">
+      <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+        <span class="cap">{{t.halakhotCap}}</span>
+        <span class="serif" style="font-size: 22px; font-weight: 500; line-height: 1.15">{{t.halakhotTitle}}</span>
+        <span style="font-size: 12px; color: var(--soft)">{{t.halakhotSub}}</span>
+      </span>
+      <span class="flip" style="flex-shrink: 0; display: inline-flex; color: var(--soft)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></span>
+    </a>
+  </section>
 
   <sc-if value="{{G.hasCarnet}}" hint-placeholder-val="{{false}}">
     <section aria-label="{{t.notebook}}" style="display: flex; flex-direction: column">
@@ -174,7 +241,20 @@ class Component extends DCLogic {
     const status = s.sel < s.done ? t.stRead : (s.sel >= from && s.sel <= to) ? (plan.rh === 0 && s.sel === plan.today ? t.stToday : t.stToRead) : t.stLater;
     const today = ALYOT[from];
     const readLabel = from === to ? F(t.readOne, { name: SM_ALYA(from) }) : (from === 0 && to === 6) ? t.readAll : (to === 6 && plan.rh === 1) ? t.readRest : F(t.readRange, { a: SM_ALYA(from), b: SM_ALYA(to) });
-    return { next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode), scale, ticks, waveStyle: 'transform: translateY(' + yOf(s.sel) + 'px)',
+    /* La Haftara et son contexte : des phrases numérotées ; sous chacune, ses sources (en notes), repliées. Tout est replié par défaut. */
+    const G0 = window.SM_G ? SM_G() : {}, haftara = G0.haftara || {};
+    const ctxOpen = !!(this.state && this.state.ctx), ctxSrc = (this.state && this.state.ctxSrc) || {};
+    const chevron = (on) => 'display: inline-flex; flex-shrink: 0; transition: transform .2s ease; transform: rotate(' + (on ? 180 : 0) + 'deg)';
+    const ctxLang = ((haftara.contexte || [])[0] || {}).lang || 'fr';
+    const ctx = (haftara.contexte || []).map((c, i) => { const on = !!ctxSrc[i], n = c.sources.length;
+      const fin = (x) => (ctxLang === 'fr' ? x.replace(/ ([;:?!»])/g, ' $1').replace(/« /g, '« ') : x);
+      return { n: i + 1, text: fin(c.text), segs: (c.segs || [{ t: c.text, sup: '' }]).map(g => ({ t: fin(g.t), sup: g.sup })), sources: c.sources, open: on, aria: String(on), chev: chevron(on),
+        label: F(c.notes ? (n > 1 ? t.ctxNotesN : t.ctxNotes1) : (n > 1 ? t.ctxSourcesN : t.ctxSources1), { n }),
+        toggle: () => { const o = (this.state && this.state.ctxSrc) || {}; this.setState({ ctxSrc: Object.assign({}, o, { [i]: !o[i] }) }); } }; });
+    const ctxVals = { ctx, ctxLang, ctxChev: chevron(ctxOpen), ctxCap: t.ctxCap, ctxHint: ctx.some(c => c.segs.some(g => g.sup)) ? t.ctxHintNotes : t.ctxHint,
+      ctxOpen, ctxAria: String(ctxOpen), ctxLabel: ctxOpen ? t.ctxHide : t.ctxCap, toggleCtx: () => this.setState({ ctx: !ctxOpen }),
+      hCap: F(t.haftaraCap, { rite: haftara.rite || '' }), hRead: F(t.readMin, { min: haftara.min || 0 }) };
+    return { ...ctxVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode), scale, ticks, waveStyle: 'transform: translateY(' + yOf(s.sel) + 'px)',
       sel: { ...a, status }, today, minLeft: s.shown, markRead: this._x.mr, reset: this._x.rs, readLabel, markLabel: F(t.markRead, { name: SM_ALYA(from) }), toastLine: F(t.toast, { name: s.toastName || '' }), readHref: 'V2-Lecteur.dc.html?par=0&alya=' + from + '&to=' + to,
       finished: s.done >= 7, notFinished: s.done < 7, showToast: s.toast, toastName: s.toastName || '', toastMin: s.toastMin || 0 };
   }
