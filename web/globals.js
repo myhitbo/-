@@ -343,7 +343,7 @@
     const st = simhatTorah(todayIso, 1, isIL()), stPrev = simhatTorah(addDays(todayIso, -1), -1, isIL());
     const p = progAll(); const avail = {}; weeks().forEach(x => avail[x.shabbatISO] = x);
     out.carnet = Object.keys(p).sort().filter(iso => p[iso].n < 7 && (!s.cur || iso < s.cur.shabbatISO) && (!out.prev || iso !== P.shabbatISO) && (!stPrev || iso > stPrev))
-      .map(iso => ({ name: pn(p[iso]), n: p[iso].n, label: F(T.nOf7, { n: p[iso].n }), href: avail[iso] && avail[iso].alyot ? 'V2-Lecteur.dc.html?par=' + iso + '&alya=' + Math.min(6, p[iso].n) : '', canRead: !!(avail[iso] && avail[iso].alyot) }));
+      .map(iso => ({ name: pn(p[iso]), n: p[iso].n, label: F(T.nOf7, { n: p[iso].n }), bar: 'display: block; height: 100%; border-radius: 3px; background: var(--accent-line); width: ' + Math.round(p[iso].n / 7 * 100) + '%', href: avail[iso] && avail[iso].alyot ? 'V2-Lecteur.dc.html?par=' + iso + '&alya=' + Math.min(6, p[iso].n) : '', canRead: !!(avail[iso] && avail[iso].alyot) }));
     out.hasCarnet = out.carnet.length > 0;
     out.stLabel = st ? F(T.completeBeforeST, { date: dayLabel(st, 1) }) : T.completeBeforeST0;
     /* Série : semaines terminées d'affilée */

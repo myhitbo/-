@@ -148,4 +148,11 @@ window.SM_I18N.en = {
   srcContexte: "Context of the Haftarot",
   srcContexteEd: "Classical sources read on Sefaria: public domain, CC0, and a few CC BY-NC editions",
   srcEmbedded: "All texts are inside the app, offline; Sefaria (sefaria.org) is only used for the Targum Yerushalmi, online. Free app, no ads.",
+
+  /* Progression */
+  weekToRead: "{n} to read", weekMinLeft: "{min} min left",
+  weekAria: "{n} of 7 Aliyot read",
+  yearLate1: "1 Parasha to complete",
+  yearLateN: "{n} Parashiyot to complete",
+  yearWeek: "Week {n} of 54",
 };

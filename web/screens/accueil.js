@@ -33,10 +33,19 @@ SCREENS.accueil = {
       <a href="{{G.prev.href}}" style="flex-shrink: 0; height: 48px; padding: 0 20px; border-radius: 24px; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; font-size: 15px; font-weight: 600; text-decoration: none">{{t.continue}}</a>
     </section>
   </sc-if>
-  <section aria-label="{{t.weekProgress}}" style="display: flex; gap: 6px; align-items: stretch">
+  <section aria-label="{{t.weekProgress}}" style="display: flex; flex-direction: column; gap: 8px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px">
+      <p class="cap" style="margin: 0">{{t.weekProgress}}</p>
+      <p class="count" style="margin: 0; font-size: 13px; font-weight: 700"><span style="font-size: 18px">{{weekDone}}</span><span style="color: var(--soft)">/7</span> <span style="font-weight: 600; color: var(--soft)">· {{weekLeft}}</span></p>
+    </div>
+    <div role="img" aria-label="{{weekAria}}" style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px">
+      <sc-for list="{{segs}}" as="g" hint-placeholder-count="7"><span style="{{g.style}}"></span></sc-for>
+    </div>
+  </section>
+  <section aria-label="{{t.weekProgress}}" style="display: flex; gap: 6px; align-items: stretch; margin-top: -6px">
     <div role="list" style="flex-shrink: 0; width: 70px; display: flex; flex-direction: column">
       <sc-for list="{{scale}}" as="r" hint-placeholder-count="7">
-        <button role="listitem" onClick="{{r.pick}}" aria-label="{{r.name}}" style="{{r.style}}"><span>{{r.name}}</span></button>
+        <button role="listitem" onClick="{{r.pick}}" aria-label="{{r.aria}}" style="{{r.style}}"><span style="{{r.markStyle}}">{{r.mark}}</span><span>{{r.name}}</span></button>
       </sc-for>
     </div>
     <svg aria-hidden="true" class="flip" width="58" height="294" viewBox="0 0 58 294" style="flex-shrink: 0; overflow: hidden">
@@ -166,7 +175,9 @@ SCREENS.accueil = {
       <h2 class="cap" style="margin: 0 0 4px">{{G.stLabel}}</h2>
       <sc-for list="{{G.carnet}}" as="k" hint-placeholder-count="2">
         <a href="{{k.href}}" style="min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); color: var(--text); text-decoration: none">
-          <span class="serif" style="font-size: 20px; font-weight: 500">{{k.name}}</span><span style="font-size: 13px; color: var(--soft)">{{k.label}}</span>
+          <span class="serif" style="flex: 1; min-width: 0; font-size: 20px; font-weight: 500">{{k.name}}</span>
+          <span style="flex-shrink: 0; width: 64px; height: 5px; border-radius: 3px; background: var(--line)"><span style="{{k.bar}}"></span></span>
+          <span class="count" style="flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--soft)">{{k.label}}</span>
         </a>
       </sc-for>
     </section>
@@ -179,6 +190,7 @@ SCREENS.accueil = {
     <a href="V2-Annee.dc.html" class="glass" style="border-radius: 22px; padding: 16px; display: flex; flex-direction: column; gap: 6px; color: var(--text); text-decoration: none">
       <p class="cap" style="margin: 0">{{t.thisYear}}</p>
       <p class="serif" style="margin: 0; font-size: 32px; font-weight: 500; line-height: 1">{{G.yearDone}}<span style="font-size: 20px; color: var(--soft)">/54</span> <span style="font-family: Inter, sans-serif; font-size: 13px; font-weight: 500; color: var(--soft)">{{t.finishedPl}}</span></p>
+      <span style="display: block; height: 5px; border-radius: 3px; background: var(--line); margin-top: 10px"><span style="{{yearBar}}"></span></span>
     </a>
   </section>
 
@@ -229,6 +241,8 @@ class Component extends DCLogic {
     const H = ROWH * 7;
     const yOf = (i) => H - (i + 0.5) * ROWH;
     const scale = ALYOT.map((a, i) => ({ ...a, i })).reverse().map(a => ({ name: SM_ALYA(a.i), pick: () => this.setState({ sel: a.i }),
+      mark: a.i < s.done ? '✓' : a.i === Math.min(s.done, 6) ? '●' : '', aria: SM_ALYA(a.i) + (a.i < s.done ? ' · ' + SM_TR().stRead : ''),
+      markStyle: 'flex-shrink: 0; width: 12px; margin-inline-end: 4px; font-size: ' + (a.i < s.done ? '12px' : '7px') + '; color: var(--accent); text-align: center',
       style: 'height: ' + ROWH + 'px; border: none; background: none; padding: 0 4px 0 0; display: flex; align-items: center; justify-content: flex-end; text-align: right; font-family: Inter, sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; ' +
         (a.i === s.sel ? 'color: var(--text); font-weight: 800; font-size: 12px;' : a.i < s.done ? 'color: var(--accent); font-weight: 600;' : 'color: var(--soft); font-weight: 500;') }));
     const ticks = []; for (let k = 0; k <= 28; k++) { const y = k * (H / 28); ticks.push({ y: y.toFixed(1), x1: k % 4 === 2 ? 4 : 9 }); }
@@ -254,7 +268,13 @@ class Component extends DCLogic {
     const ctxVals = { ctx, ctxLang, ctxChev: chevron(ctxOpen), ctxCap: t.ctxCap, ctxHint: ctx.some(c => c.segs.some(g => g.sup)) ? t.ctxHintNotes : t.ctxHint,
       ctxOpen, ctxAria: String(ctxOpen), ctxLabel: ctxOpen ? t.ctxHide : t.ctxCap, toggleCtx: () => this.setState({ ctx: !ctxOpen }),
       hCap: F(t.haftaraCap, { rite: haftara.rite || '' }), hRead: F(t.readMin, { min: haftara.min || 0 }) };
-    return { ...ctxVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode), scale, ticks, waveStyle: 'transform: translateY(' + yOf(s.sel) + 'px)',
+    /* La semaine en sept segments : lues (pleines), prochaine séance (contour), à venir (fond) */
+    const segs = [0, 1, 2, 3, 4, 5, 6].map(i => ({ style: 'height: 8px; border-radius: 4px; box-sizing: border-box; ' +
+      (i < s.done ? 'background: var(--accent-line);' : (i >= from && i <= to) ? 'border: 2px solid var(--accent-line); background: var(--hl);' : 'background: var(--line);') }));
+    const weekLeft = s.done >= 7 ? t.stRead : F(t.weekToRead, { n: 7 - s.done });
+    const progVals = { segs, weekDone: s.done, weekLeft, weekAria: F(t.weekAria, { n: s.done }) };
+    progVals.yearBar = 'display: block; height: 100%; border-radius: 3px; background: var(--accent-line); width: ' + Math.round(((window.SM_G ? G0.yearDone : 0) || 0) / 54 * 100) + '%';
+    return { ...ctxVals, ...progVals, next: window.SM_NEXT ? SM_NEXT().map(w => ({ ...w, locked: !w.canRead })) : [], themeClass: 'th-' + s.mode, isParch: s.mode === 'parchemin', rootStyle: rootVars(s.mode), scale, ticks, waveStyle: 'transform: translateY(' + yOf(s.sel) + 'px)',
       sel: { ...a, status }, today, minLeft: s.shown, markRead: this._x.mr, reset: this._x.rs, readLabel, markLabel: F(t.markRead, { name: SM_ALYA(from) }), toastLine: F(t.toast, { name: s.toastName || '' }), readHref: 'V2-Lecteur.dc.html?par=0&alya=' + from + '&to=' + to,
       finished: s.done >= 7, notFinished: s.done < 7, showToast: s.toast, toastName: s.toastName || '', toastMin: s.toastMin || 0 };
   }

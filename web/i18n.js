@@ -153,6 +153,13 @@
       srcContexteEd: "Sources classiques lues sur Sefaria : domaine public, CC0, et quelques éditions CC BY-NC",
       srcEmbedded: "Tous les textes sont dans l'application, hors connexion ; Sefaria (sefaria.org) ne sert qu'au Targoum Yerouchalmi, en ligne. Application gratuite, sans publicité.",
 
+      /* Progression */
+      weekToRead: "{n} à lire", weekMinLeft: "{min} min restantes",
+      weekAria: "{n} Alyot lues sur 7",
+      yearLate1: "Une Paracha à compléter",
+      yearLateN: "{n} Parachiyot à compléter",
+      yearWeek: "Semaine {n} sur 54",
+
       /* Don */
       donate: 'Soutenir l\'app', donateSub: 'L\'app est gratuite et sans publicité. Un don aide à la faire vivre.', donateBtn: 'Faire un don',
       channel: 'Chaîne WhatsApp', channelSub: 'L\'Alya du jour chaque matin, et un message avant Chabbat.', channelBtn: 'Rejoindre la chaîne', channelOther: 'Dans une autre langue'
