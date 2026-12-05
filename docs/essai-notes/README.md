@@ -1,6 +1,6 @@
 # Essai : les sources en notes (point 56)
 
-*2 décembre 2026.* Le point 56 du [document 11](../11-points-a-trancher.md) : les phrases des contextes de Haftarot sont longues. Décision du propriétaire : « Essaie en retirant les sources et en les mettant en annotation foot note ». Voici l'essai, sur trois contextes. **Rien n'a changé dans l'application** : elle lit toujours les 64 contextes d'origine ; les trois contextes récrits sont dans [`contextes.json`](contextes.json), à côté.
+*2 décembre 2026.* Le point 56 du [document 14](../14-points-a-trancher.md) : les phrases des contextes de Haftarot sont longues. Décision du propriétaire : « Essaie en retirant les sources et en les mettant en annotation foot note ». Voici l'essai, sur trois contextes. **Rien n'a changé dans l'application** : elle lit toujours les 64 contextes d'origine ; les trois contextes récrits sont dans [`contextes.json`](contextes.json), à côté.
 
 ## Ce qui a été fait
 
@@ -43,6 +43,6 @@ L'encadré sait afficher les notes : une phrase qui contient `{a}`, `{b}`… les
 
 ## Ce qui a été décidé
 
-Le propriétaire a choisi « Notes partout », sans rien couper d'autre (02/12/2026) : les 64 contextes sont passés en notes ([document 10](../10-lectures-haftara-halakhot.md#contexte-des-haftarot)). En relisant l'essai, deux défauts ont été corrigés : à Massé, les deux explications (Ta'anit 5b, puis Rachi) sont rétablies ; à Vayéra et Vayéchev, « selon 'Hazal », « selon le Midrach » et « d'après la Guemara » sont remis. Les Sages du Talmud gardent aussi leur nom (« Rav et Chemouel »).
+Le propriétaire a choisi « Notes partout », sans rien couper d'autre (02/12/2026) : les 64 contextes sont passés en notes ([document 13](../13-lectures-haftara-halakhot.md#contexte-des-haftarot)). En relisant l'essai, deux défauts ont été corrigés : à Massé, les deux explications (Ta'anit 5b, puis Rachi) sont rétablies ; à Vayéra et Vayéchev, « selon 'Hazal », « selon le Midrach » et « d'après la Guemara » sont remis. Les Sages du Talmud gardent aussi leur nom (« Rav et Chemouel »).
 
 Ci-dessous, l'essai tel qu'il a été présenté.

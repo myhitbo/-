@@ -1,6 +1,6 @@
 // Les vecteurs de parité du moteur des lectures (test/vecteurs_lecture_torah.json) : la réponse de
 // web/lecture.js, jour par jour, sous la forme que LectureTorahTest.kt relit dans le projet d'origine
-// (même calcul côté Kotlin, docs/09-cahier-de-reprise.md § 7).
+// (même calcul côté Kotlin, docs/12-cahier-de-reprise.md § 7).
 // Régénérer, seulement après un changement voulu du calcul : node tools/vecteurs_lecture.mjs
 
 import { readFileSync, writeFileSync } from 'node:fs';

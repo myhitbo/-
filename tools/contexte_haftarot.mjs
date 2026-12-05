@@ -1,4 +1,4 @@
-// Le contexte des haftarot (docs/09-cahier-de-reprise.md § 6) : le contrôle de data/contexte_haftarot.json.
+// Le contexte des haftarot (docs/12-cahier-de-reprise.md § 6) : le contrôle de data/contexte_haftarot.json.
 //
 //   node tools/contexte_haftarot.mjs              contrôle hors ligne : forme, sources, noms, couverture
 //   node tools/contexte_haftarot.mjs --strict     échoue aussi si une haftara affichée n'a pas son contexte

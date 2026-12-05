@@ -1,4 +1,4 @@
-# Projet Chnayim mikra : cahier de reprise
+# 12. Projet Chnayim Mikra : cahier de reprise
 
 *État au 26 novembre 2026.* Ce travail a été commencé par erreur dans l'application My Hitbodedut. Il en sort, et ce fichier sert à le reprendre dans le projet Chnayim mikra.
 

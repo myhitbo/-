@@ -679,7 +679,7 @@ def construit(aliyot, fetes, numverses):
         e.setdefault("haftara_habad", lectures["Shabbat HaChodesh"]["haftara_habad"])
     # De même, Edot, au Chabbat Chekalim de Roch 'Hodech Adar et au Chabbat de 'Hanouka qui est Roch 'Hodech
     # Tévèt : le premier et le dernier verset de « השמים כסאי » après la haftara (décisions du propriétaire,
-    # 01/12/2026, points 1 et 2 de docs/11-points-a-trancher.md ; laissés de côté jusque-là faute de source
+    # 01/12/2026, points 1 et 2 de docs/14-points-a-trancher.md ; laissés de côté jusque-là faute de source
     # dans le Kitsour Yalkout Yossef).
     for c in ("Shabbat Shekalim (on Rosh Chodesh)", "Shabbat Rosh Chodesh Chanukah"):
         e = lectures[c]

@@ -2,7 +2,7 @@
    la lecture avec ses montées libellées, son maftir et sa haftara.
 
    Repris du projet My Hitbodedut (web/src/js/lecture-torah.js, 26/11/2026 ; son jumeau Kotlin
-   LectureTorah.kt reste dans l'archive, docs/09-cahier-de-reprise.md § 7). Le calcul n'a pas changé :
+   LectureTorah.kt reste dans l'archive, docs/12-cahier-de-reprise.md § 7). Le calcul n'a pas changé :
    test/lecture-torah.test.mjs le compare jour par jour à @hebcal/leyning, la référence, et aux
    vecteurs de parité (test/vecteurs_lecture_torah.json).
 

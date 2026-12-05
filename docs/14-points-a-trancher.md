@@ -1,6 +1,6 @@
-# 11. Points à trancher
+# 14. Points à trancher
 
-*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Deux décisions du 2 décembre s'y ajoutent : les sources en notes partout (point 56) et les majuscules aux mots hébreux (point 57) ; toutes deux sont faites. Aucun Rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un Rav. Les décisions déjà prises sont dans le [document 10](10-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
+*État au 2 décembre 2026.* Les 56 points ont été tranchés par le propriétaire, un par un, les 1er et 2 décembre 2026 : la table ci-dessous donne chaque décision et son état dans l'application. Deux décisions du 2 décembre s'y ajoutent : les sources en notes partout (point 56) et les majuscules aux mots hébreux (point 57) ; toutes deux sont faites. Aucun Rav n'a été consulté. Plus bas, la liste telle qu'elle a été posée : tout ce qui attendait une décision du propriétaire ou l'avis d'un Rav. Les décisions déjà prises sont dans le [document 13](13-lectures-haftara-halakhot.md#décisions-du-propriétaire-2611-et-01122026).
 
 La liste compte 56 points : 15 sur ce que l'application affiche, 7 sur les Halakhot, 31 sur le texte des contextes de Haftarot, 3 sur les licences et la forme.
 

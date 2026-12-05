@@ -1,6 +1,6 @@
-# 10. Lectures, Haftara et Halakhot — ce qui est repris dans ce dépôt
+# 13. Lectures, Haftara et Halakhot — ce qui est repris dans ce dépôt
 
-*État au 26 novembre 2026.* Le travail décrit dans le [cahier de reprise](09-cahier-de-reprise.md) est maintenant dans ce dépôt et branché dans l'application de test.
+*État au 26 novembre 2026.* Le travail décrit dans le [cahier de reprise](12-cahier-de-reprise.md) est maintenant dans ce dépôt et branché dans l'application de test.
 
 ## Ce qui a changé dans l'application
 
@@ -222,14 +222,14 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 | Lots 5 à 10 (32 contextes) | 192 | 131 | 61 | 0 |
 
   Dans les lots 5 à 10, 35 des 61 corrections ne portent que sur la graphie d'un nom en anglais (« Yirmiyahu », « Micha », « Elisha ») ; 26 portent sur le fond, une source ou la forme.
-- **Décisions du propriétaire** (01/12/2026, [document 11](11-points-a-trancher.md)) : seize corrections portées dans les contextes, dont la règle « donner les deux explications quand les commentateurs divergent » (huit contextes).
+- **Décisions du propriétaire** (01/12/2026, [document 14](14-points-a-trancher.md)) : seize corrections portées dans les contextes, dont la règle « donner les deux explications quand les commentateurs divergent » (huit contextes).
 - **Dernier contrôle** : `node tools/contexte_haftarot.mjs --strict --sources` : 1 116 citations relues sur Sefaria, toutes trouvées ; aucune Haftara affichée sans contexte. L'encadré a été ouvert dans Chromium à treize dates, pour les trois rites, en français, en anglais et en hébreu.
 - **Éditions** : 767 citations viennent d'éditions du domaine public et 158 d'éditions CC0. 104 viennent d'éditions sous CC BY-NC (Talmud William Davidson, Rambam, Kitsour et Midrach Rabba de Torat Emet, Mekhilta Beeri) : usage non commercial, comme pour les Halakhot. Pour 65 citations (Radak, et un passage du Malbim), Sefaria ne déclare pas de licence : elles restent courtes.
-- **Ce qui reste ouvert** : les questions des relecteurs et les usages à confirmer sont dans le [document 11](11-points-a-trancher.md). Même en notes, les phrases des 57 contextes rédigés par les agents restent plus longues que celles des 7 premiers (en médiane, un peu plus de 50 mots contre 36).
+- **Ce qui reste ouvert** : les questions des relecteurs et les usages à confirmer sont dans le [document 14](14-points-a-trancher.md). Même en notes, les phrases des 57 contextes rédigés par les agents restent plus longues que celles des 7 premiers (en médiane, un peu plus de 50 mots contre 36).
 
 ## Les cinq Meguilot (02/12/2026)
 
-Décisions du propriétaire ([document 11](11-points-a-trancher.md), lignes 14c à 14f) : pas d'écran à part, une carte sur l'accueil à la date ; le calendrier d'hebcal pour tous les rites ; l'hébreu seul avec les Te'amim, une fois, comme la Haftara ; Chir haChirim, Ruth et Kohélet dès la veille.
+Décisions du propriétaire ([document 14](14-points-a-trancher.md), lignes 14c à 14f) : pas d'écran à part, une carte sur l'accueil à la date ; le calendrier d'hebcal pour tous les rites ; l'hébreu seul avec les Te'amim, une fois, comme la Haftara ; Chir haChirim, Ruth et Kohélet dès la veille.
 
 | Meguila | Jour de lecture | La carte s'affiche |
 |---|---|---|

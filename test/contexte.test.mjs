@@ -1,4 +1,4 @@
-// Le contexte des haftarot (docs/09-cahier-de-reprise.md § 6) : data/contexte_haftarot.json respecte les règles
+// Le contexte des haftarot (docs/12-cahier-de-reprise.md § 6) : data/contexte_haftarot.json respecte les règles
 // du propriétaire — 4 à 6 phrases en français et en anglais, chacune avec sa source, sources 'harédi uniquement,
 // noms hébreux — et l'application trouve le contexte de la haftara qu'elle affiche. La relecture des citations
 // à leur source se fait à part, avec le réseau : node tools/contexte_haftarot.mjs --sources

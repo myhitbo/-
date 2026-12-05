@@ -3,7 +3,7 @@
 « Chnayim Mikra : les Halakhot » (demande du propriétaire, 26/11/2026 : « Fais un recueil
 d'Halachot pour shnem Mikra »), le recueil de l'application Shnayim Mikra.
 
-Repris du projet My Hitbodedut (docs/09-cahier-de-reprise.md § 5 et 7), où il était un livre de
+Repris du projet My Hitbodedut (docs/12-cahier-de-reprise.md § 5 et 7), où il était un livre de
 la bibliothèque ; ici le livre est écrit seul, dans data/livre_chnayim_mikra.json.
 
 Chaque Halakha repose sur des sources lues le 26/11/2026, citées mot pour mot en hébreu. Le recueil

@@ -1,8 +1,19 @@
 /* Shnayim Mikra — le Targoum Yerouchalmi des versets sans Targoum Onkelos (« Réouven, Chimon… »), pris sur
-   Sefaria quand le téléphone est en ligne. Tout le reste du texte est embarqué (web/data/) : sans réseau,
+   Sefaria quand le téléphone est en ligne ; et les noms des Parachiyot (EN, FR). Tout le reste du texte est embarqué (web/data/) : sans réseau,
    ces versets se lisent simplement trois fois. Appelé par SM_REFRESH (web/globals.js), puis gardé (sm.yer). */
 (function (root) {
   const API = 'https://www.sefaria.org/api';
+  /* Les noms des 54 Parachiyot : anglais de Sefaria (EN) et français de l'interface (FR, i18n.js : SM_PARASHA) */
+  const EN = ["Bereshit","Noach","Lech-Lecha","Vayera","Chayei Sara","Toldot","Vayetzei","Vayishlach","Vayeshev","Miketz","Vayigash","Vayechi",
+    "Shemot","Vaera","Bo","Beshalach","Yitro","Mishpatim","Terumah","Tetzaveh","Ki Tisa","Vayakhel","Pekudei",
+    "Vayikra","Tzav","Shmini","Tazria","Metzora","Achrei Mot","Kedoshim","Emor","Behar","Bechukotai",
+    "Bamidbar","Nasso","Beha'alotcha","Sh'lach","Korach","Chukat","Balak","Pinchas","Matot","Masei",
+    "Devarim","Vaetchanan","Eikev","Re'eh","Shoftim","Ki Teitzei","Ki Tavo","Nitzavim","Vayeilech","Ha'Azinu","V'Zot HaBerachah"];
+  const FR = ["Béréchit","Noa'h","Lekh Lekha","Vayéra","'Hayé Sarah","Toledot","Vayétsé","Vayichla'h","Vayéchev","Mikets","Vayigach","Vayé'hi",
+    "Chemot","Vaéra","Bo","Bechala'h","Yitro","Michpatim","Terouma","Tetsavé","Ki Tissa","Vayakhel","Pekoudé",
+    "Vayikra","Tsav","Chemini","Tazria","Metsora","A'harei Mot","Kedochim","Emor","Behar","Be'houkotaï",
+    "Bamidbar","Nasso","Behaalotekha","Chela'h","Kora'h","'Houkat","Balak","Pin'has","Matot","Massé'i",
+    "Devarim","Vaet'hanan","Ekev","Reé","Choftim","Ki Tetsé","Ki Tavo","Nitsavim","Vayélekh","Haazinou","Vezot Haberakha"];
   /* « Targum Jerusalem » (fragments) d'abord, sinon « Targum Jonathan » */
   const TITRES = ['Targum Jerusalem, ', 'Targum Jonathan on '];
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -33,6 +44,6 @@
     }
     return '';
   }
-  const API_OBJ = { yerushalmi };
+  const API_OBJ = { yerushalmi, EN, FR };
   if (typeof module !== 'undefined' && module.exports) module.exports = API_OBJ; else root.SM_SEFARIA = API_OBJ;
 })(typeof window !== 'undefined' ? window : globalThis);

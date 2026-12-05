@@ -1,12 +1,21 @@
 /* Shnayim Mikra — mini runtime: templates {{ }}, sc-for, sc-if, DOM patching, router, settings */
 (function () {
-  const DEF = { mode: 'clair', lang: 'fr', font: 'frank', fs: 25, place: 0, city: null, nt: 'deux', rite: 'edot', une: false, onboarded: false };
+  const DEF = { mode: 'clair', lang: 'fr', font: 'frank', fs: 25, place: 0, city: null, nt: 'deux', rh: 0, rhDay: 4, rhN: 3, order: 0, rem: true, remAt: '07:30', spd: 2, tf: 0.8, rite: 'edot', une: false, onboarded: false };
   let data; try { data = Object.assign({}, DEF, JSON.parse(localStorage.getItem('sm.settings') || '{}')); } catch (e) { data = Object.assign({}, DEF); }
+  if (data.font === 'rashi') data.font = 'frank'; /* police retirée (pas de Rachi dans cette version) */
+  if (data.lang === 'ma') data.lang = 'fr';       /* langue retirée (darija) */
   const APP = window.APP = {
     get: (k) => (k === 'done' && window.SM_DONE) ? SM_DONE.get() : data[k],
-    set: (k, v) => { if (k === 'done' && window.SM_DONE) { SM_DONE.set(v); return; } if (data[k] === v) return; data[k] = v; try { localStorage.setItem('sm.settings', JSON.stringify(data)); } catch (e) {} if (k === 'mode') rerenderWithProps(); if (k === 'place' || k === 'rite' || k === 'city') { schedule(); if (window.SM_REFRESH) SM_REFRESH(); } if (k === 'nt' || k === 'lang') schedule(); }
+    set: (k, v) => { if (k === 'done' && window.SM_DONE) { SM_DONE.set(v); return; } if (data[k] === v) return; data[k] = v; try { localStorage.setItem('sm.settings', JSON.stringify(data)); } catch (e) {} if (k === 'mode') rerenderWithProps(); if (k === 'place' || k === 'rite') { schedule(); if (window.SM_REFRESH) SM_REFRESH(); } if (k === 'city' || k === 'nt') schedule();
+      if (k === 'mode') syncTheme();
+      if (REMIND.indexOf(k) >= 0 && window.SM_SYNC_REMINDERS) SM_SYNC_REMINDERS();
+      if (k === 'lang') schedule(); }
   };
-  const SYNC = ['mode', 'lang', 'font', 'fs', 'place', 'city', 'nt', 'rite', 'done'];
+  /* Réglages qui changent les rappels */
+  const REMIND = ['rem', 'remAt', 'rh', 'rhDay', 'rhN', 'city', 'place', 'lang', 'spd', 'tf', 'onboarded'];
+  /* Couleur des barres du téléphone, accordée à l'apparence choisie (app Android) */
+  function syncTheme() { try { const th = (window.SM_THEMES || {})[data.mode]; if (window.SMAndroid && SMAndroid.theme && th) SMAndroid.theme(th['--bg'], data.mode === 'sombre'); } catch (e) {} }
+  const SYNC = ['mode', 'lang', 'font', 'fs', 'place', 'city', 'nt', 'rite', 'rh', 'rhDay', 'rhN', 'order', 'rem', 'remAt', 'spd', 'tf', 'done'];
 
   window.DCLogic = class {
     constructor(props) { this.props = props; this.state = undefined; }
@@ -60,13 +69,14 @@
   }
 
   const root = () => document.getElementById('app');
-  let cur = null, tplEl = null, pending = false;
+  let cur = null, curName = '', tplEl = null, pending = false;
   function schedule() { if (pending) return; pending = true; requestAnimationFrame(() => { pending = false; draw(); }); }
-  function draw() { if (!cur) return; refs = []; const vals = Object.assign({}, cur.props, { G: window.SM_G ? SM_G() : {} }, cur.renderVals()); const out = []; tplEl.childNodes.forEach(c => render(c, vals, out));
+  function draw() { if (!cur) return; refs = []; const rtl = !!(window.SM_RTL && SM_RTL()); if (document.documentElement.dir !== (rtl ? 'rtl' : 'ltr')) { document.documentElement.dir = rtl ? 'rtl' : 'ltr'; document.documentElement.lang = ({ tn: 'ajt' })[data.lang] || data.lang || 'fr'; }
+    const vals = Object.assign({}, cur.props, { G: window.SM_G ? SM_G() : {}, t: window.SM_TR ? SM_TR() : {}, dir: rtl ? 'rtl' : 'ltr' }, cur.renderVals()); const out = []; tplEl.childNodes.forEach(c => render(c, vals, out));
     patchChildren(root(), out); refs.forEach(([fn, el]) => fn(el.__target || el)); }
   function rerenderWithProps() { if (cur) { cur.props = Object.assign({}, cur.props, { mode: APP.get('mode') }); schedule(); } }
 
-  const MAP = { Accueil: 'accueil', Lecteur: 'lecteur', Annee: 'annee', Groupes: 'groupes', Reglages: 'reglages', Imprimer: 'imprimer', Bienvenue: 'bienvenue', Halakhot: 'halakhot' };
+  const MAP = { Accueil: 'accueil', Lecteur: 'lecteur', Annee: 'annee', Reglages: 'reglages', Imprimer: 'imprimer', Sources: 'sources', Bienvenue: 'bienvenue', Halakhot: 'halakhot' };
   function mount(name) {
     const S = window.SCREENS[name] || window.SCREENS.accueil;
     if (cur && cur.componentWillUnmount) cur.componentWillUnmount();
@@ -75,7 +85,7 @@
     const C = S.make(); cur = new C({ mode: APP.get('mode') });
     draw(); window.scrollTo(0, 0);
     if (cur.componentDidMount) cur.componentDidMount();
-    document.title = S.title;
+    document.title = S.title; curName = window.SCREENS[name] ? name : 'accueil';
   }
   /* Sans les données embarquées (web/data/, écrites par tools/construit_donnees.js), rien à lire : on le dit. */
   function absentes() {
@@ -95,13 +105,17 @@
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     const href = a.getAttribute('href');
+    /* Lien vers un site : dans l'app Android, il s'ouvre dans le navigateur du téléphone */
+    if (/^https?:/.test(href)) { if (window.SMAndroid && SMAndroid.open) { e.preventDefault(); SMAndroid.open(href); } return; }
     if (href.startsWith('#mode=')) { e.preventDefault(); APP.set('mode', href.slice(6)); return; }
     const m = href.match(/V2-([A-Za-z]+)/);
-    if (m && MAP[m[1]]) { e.preventDefault(); const target = MAP[m[1]]; const q = href.match(/alya=(\d)/); const pq = href.match(/par=([^&]+)/); if (target === 'lecteur') { APP.set('par', pq ? (/^\d{4}-/.test(pq[1]) ? pq[1] : Number(pq[1])) : 0); APP.set('alya', q ? Number(q[1]) : null); } if (cur && document.title === 'Bienvenue' && target === 'accueil') APP.set('onboarded', true); location.hash = '#/' + target; return; }
+    if (m && MAP[m[1]]) { e.preventDefault(); const target = MAP[m[1]]; const q = href.match(/alya=(\d)/); const tq = href.match(/to=(\d)/); const pq = href.match(/par=([^&]+)/); if (target === 'lecteur') { APP.set('alyaTo', tq ? Number(tq[1]) : null); APP.set('par', pq ? (/^\d{4}-/.test(pq[1]) ? pq[1] : Number(pq[1])) : 0); APP.set('alya', q ? Number(q[1]) : null); } if (cur && curName === 'bienvenue' && target === 'accueil') { APP.set('onboarded', true); if (APP.get('rem') !== false && window.SMAndroid && SMAndroid.askNotify) SMAndroid.askNotify(); } location.hash = '#/' + target; return; }
     if (href === '#' || href === '') e.preventDefault();
   });
   window.addEventListener('hashchange', route);
-  window.addEventListener('DOMContentLoaded', () => { route(); if (window.SM_REFRESH) setTimeout(() => SM_REFRESH(), 1500); });
+  window.addEventListener('DOMContentLoaded', () => { route(); syncTheme(); if (window.SM_SYNC_REMINDERS) SM_SYNC_REMINDERS(); if (window.SM_REFRESH) setTimeout(() => SM_REFRESH(), 1500); });
+  /* Android prévient quand l'autorisation des notifications change */
+  window.SM_NOTIFY_CHANGED = () => { if (window.SM_SYNC_REMINDERS) SM_SYNC_REMINDERS(); schedule(); };
   window.SM_RERENDER = schedule;
   window.SM_REMOUNT = route;
 })();
