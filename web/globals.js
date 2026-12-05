@@ -142,7 +142,7 @@
       /* « Béréchit 32:4 – 36:43 » : le nom du livre est traduit à l'affichage (pref) */
       parashaRef: FR_BOOKS[TORAH.indexOf(sept[0][1])] + ' ' + L.plage(sept[0][2], sept[6][3]).replace('–', ' – '), alyot,
       haftara: { parts, extra, origine: l.haftaraDe, premier: parts.length ? parts[0].livre + ' ' + parts[0].debut + '-' + parts[0].fin : '', ref: parts.map(x => x.ref).join(' ; '),
-        extraRef: extra.map(x => x.label + ' : ' + x.ref).join(' ; '), reasons: l.raisons.map(nom), rite: riteName(o.nusah), min: Math.max(2, Math.round(count * 0.15)), count } };
+        extraRef: extra.map(x => x.label + (/^(fr|tn)$/.test(get('lang') || 'fr') ? ' : ' : ': ') + x.ref).join(/^(fr|tn)$/.test(get('lang') || 'fr') ? ' ; ' : '; '), reasons: l.raisons.map(nom), rite: riteName(o.nusah), min: Math.max(2, Math.round(count * 0.15)), count } };
     if (special) w.special = special;
     return w;
   }
