@@ -224,18 +224,18 @@ Fichiers à reprendre :
 
 ## 8. Questions ouvertes et prochaines étapes
 
-- [ ] Choisir le dépôt et les plateformes du projet Chnayim mikra (Android, site, iPhone). Rien n'est encore porté sur iPhone.
-- [ ] Faire vérifier les 31 halakhot par un relecteur indépendant, citation par citation.
-- [ ] Chercher les réponses du Rav Binyamin 'Hota et les ajouter au recueil.
-- [ ] Revérifier la licence du Kitsour Yalkout Yossef pour ce projet.
-- [ ] Rédiger le contexte des haftarot (section 6), puis le faire vérifier.
-- [ ] Trancher les usages séfarades laissés de côté faute de source dans le KYY :
-  - « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech ;
-  - Chekalim à Roch 'Hodech Adar ;
-  - ha'Hodech la veille d'un Roch 'Hodech dimanche.
-- [ ] Confirmer Mikha 7:18-20 après « שובה » au 9 Av à Min'ha chez les Edot.
-- [ ] Dire si les communautés nord-africaines de France ont un usage propre pour 'Hol hamoed en diaspora.
-- [ ] Dire si l'on veut ce qui n'est pas inclus : variantes 'Habad, lecture du soir de Sim'hat Torah, Meguilot.
+Mis à jour le 05/12/2026. Les décisions prises point par point sont dans le [document 14](14-points-a-trancher.md).
+
+- [x] Dépôt et plateformes : le dépôt est celui-ci ; Android est fait (APK de test publié à chaque envoi sur main, AAB pour Google Play dès que la clé de signature est configurée, voir le [document 10](10-publication.md)), ainsi que le site public. **Reste : rien n'est porté sur iPhone.**
+- [x] Les Halakhot ont été relues par un script (chaque citation cherchée mot pour mot dans sa source) et par des relecteurs indépendants. **Reste : les montrer à un Rav** (document 14, section B).
+- [x] Les réponses du Rav Binyamin 'Hota sont dans le recueil (2 réponses écrites, [document 13](13-lectures-haftara-halakhot.md#rav-binyamin-hota)).
+- [x] La licence du Kitsour Yalkout Yossef a été vérifiée (26/11/2026, document 13).
+- [x] Le contexte des Haftarot est rédigé, avec ses sources en notes, et relu. **Reste : les questions des relecteurs** (document 14, section C).
+- [x] Les usages séfarades laissés de côté sont tranchés : « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech, Chekalim à Roch 'Hodech Adar, ha'Hodech la veille de Roch 'Hodech (document 14, points 1 à 3).
+- [ ] Confirmer Mikha 7:18-20 après « שובה » au 9 Av à Min'ha chez les Edot. L'écran n'affiche jamais de lecture de jeûne : la question ne compte que pour le moteur des lectures partagé avec My Hitbodedut.
+- [ ] Dire si les communautés nord-africaines de France ont un usage propre pour 'Hol hamoed en diaspora. Même remarque : l'écran n'affiche pas de lecture de fête.
+- [x] Le rite 'Habad et les cinq Meguilot sont ajoutés (document 14, point 14). La lecture du soir de Sim'hat Torah n'est pas ajoutée : l'écran ne montre pas de lecture de fête.
+- [x] Les temps de lecture sont étalonnés sur des enregistrements réels ([document 5](05-directions-artistiques.md#temps-de-lecture-05122026)).
 
 ## Annexe : les 31 halakhot (premier jet, non vérifié)
 
