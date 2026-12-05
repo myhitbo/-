@@ -11,7 +11,8 @@ Application Android en version de test (lecteur seul), en préparation pour Goog
 - `web/` — l'application (écrans, textes, polices) : voir [web/README.md](web/README.md)
 - `android/` — l'enveloppe Android (affichage, rappels, impression)
 - `chaine/` — chaînes WhatsApp (une par langue) : liste des chaînes, textes des messages, divré Torah, page où copier le message du jour de chaque chaîne
-- `tools/` — téléchargement des textes (Sefaria) et des polices, icônes, images de la fiche Play, messages des chaînes
+- `tools/` — construction des données (lectures, texte, Targoum, Halakhot, contexte des Haftarot), polices, icônes, images de la fiche Play, messages des chaînes
+- `data/` — les sources de vérité des textes embarqués ; `tools/construit_donnees.js` en écrit `web/data/`
 
 Depuis le 26/11/2026, l'application contient hors connexion toute la Torah, le Targoum Onkelos, les Haftarot selon le rite avec leur contexte, un recueil de 83 Halakhot et, depuis le 02/12/2026, les cinq Meguilot ([détail](docs/13-lectures-haftara-halakhot.md)).
 
@@ -19,7 +20,7 @@ Depuis le 26/11/2026, l'application contient hors connexion toute la Torah, le T
 
 ```sh
 npm install                      # dépendances de test (hebcal)
-npm test                         # 50 tests, sans réseau
+npm test                         # 51 tests, sans réseau
 node tools/construit_donnees.js  # écrit web/data/ ; puis ouvrir web/index.html
 ```
 
@@ -39,7 +40,7 @@ L'APK de test est compilé par GitHub Actions à chaque fusion dans `main` et pu
 | 6 | [Autres aspects de l'app](docs/06-autres-aspects.md) | Propositions |
 | 7 | [Mise en place de 21st.dev UI Build](docs/07-setup-21st-dev.md) | Guide |
 | 8 | [Valeur pratique](docs/08-valeur-pratique.md) | En cours |
-| 9 | [Licences des textes et demande à Metsudah](docs/09-licences-textes.md) | Décidé, lettre à envoyer |
+| 9 | [Licences des textes et demande à Metsudah](docs/09-licences-textes.md) | Mis à jour le 05/12/2026 : textes du domaine public, lettre plus nécessaire |
 | 10 | [Publication sur Google Play](docs/10-publication.md) | Marche à suivre |
 | 11 | [Chaînes WhatsApp de l'association, une par langue](docs/11-chaine-whatsapp.md) | Décidé, prêt à lancer |
 | — | [Fiche Google Play : textes, bannière, captures](docs/fiche-google-play/textes.md) | Prêt à copier |

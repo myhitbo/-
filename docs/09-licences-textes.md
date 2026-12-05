@@ -1,5 +1,17 @@
 # 9. Licences des textes et demande d'autorisation à Metsudah
 
+## Mise à jour (5 décembre 2026, fusion avec la branche des lectures)
+
+Depuis la fusion, l'application n'appelle plus Sefaria pour la Torah ni pour l'Onkelos : tout est embarqué, et les éditions ont changé.
+
+| Texte | Édition embarquée | Licence |
+|---|---|---|
+| Torah, Haftarot et Meguilot (hébreu) | « Tanach with Ta'amei Hamikra » (tanach.us, codex de Leningrad), par l'export de Sefaria | Domaine public |
+| Targoum Onkelos | Torat Emet (toratemetfreeware.com), par l'export de Sefaria | Domaine public |
+| Targoum Yerouchalmi | Targum Jerusalem on Torah, lu en ligne pour les versets qu'Onkelos ne traduit pas | Domaine public |
+
+L'Onkelos de Metsudah (CC BY-NC) n'est donc plus utilisé : **la lettre à Metsudah n'est plus nécessaire** pour le texte de l'app. Restent sous licence non commerciale, à garder en tête pour les parrainages : le Kitsour Yalkout Yossef cité dans les Halakhot (CC BY-NC-SA 2.5) et quelques éditions citées dans le contexte des Haftarot (CC BY-NC). L'écran Sources de l'app donne la liste à jour ; le détail est dans le [document 13](13-lectures-haftara-halakhot.md#licences-des-textes-cités).
+
 ## Décision (24 novembre 2026)
 - On **garde le Targoum Onkelos de l'édition Metsudah**.
 - L'app sort gratuite, sans publicité, avec des **dons libres seulement**.

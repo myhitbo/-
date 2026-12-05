@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Prépare les messages des chaînes WhatsApp de l'association, jour par jour : une chaîne par langue.
-   Usage : node tools/make_channel.js <dossier de sortie> [fichier text.js]
-   (lancer d'abord `node tools/fetch_sefaria.js`, qui écrit web/data/text.js).
+   Usage : node tools/make_channel.js <dossier de sortie>
+   Les textes sont ceux de l'app, embarqués (data/, moteur des lectures web/lecture.js) : rien à télécharger.
    Écrit <sortie>/messages.js et y copie la page chaine/index.html, où l'on copie le message du jour de chaque chaîne.
 
    Les chaînes sont décrites dans chaine/config.json (langue, calendrier Israël ou diaspora, villes de l'allumage) ;
@@ -20,7 +20,6 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..'), web = path.join(root, 'web'), src = path.join(root, 'chaine');
 const out = path.resolve(process.argv[2] || path.join(root, '_site', 'chaine'));
-const data = path.resolve(process.argv[3] || path.join(web, 'data', 'text.js'));
 const TX = require(path.join(src, 'textes.js')), CFG = JSON.parse(fs.readFileSync(path.join(src, 'config.json'), 'utf8'));
 const CALS = ['diaspora', 'israel'];
 const fail = (m) => { console.error(m); process.exit(1); };
@@ -28,9 +27,13 @@ const fail = (m) => { console.error(m); process.exit(1); };
 /* ---------- L'app, chargée dans un bac à part ; S = ses réglages (langue, lieu) ---------- */
 const w = { console, setTimeout: () => 0, clearTimeout: () => {} }; w.window = w; const ctx = vm.createContext(w);
 const S = { lang: 'fr', place: 1 }; w.APP = { get: (k) => S[k] };
-for (const f of [data, 'config.js', 'i18n.js', 'i18n/en.js', 'i18n/es.js', 'i18n/he.js', 'i18n/tn.js', 'sefaria.js', 'globals.js'])
-  vm.runInContext(fs.readFileSync(path.isAbsolute(f) ? f : path.join(web, f), 'utf8'), ctx, { filename: f });
-if (!w.SM_TEXT || !w.SM_TEXT.diaspora) fail('Pas de textes dans ' + data + ' : lancer d\'abord node tools/fetch_sefaria.js');
+/* Le moteur des lectures et toutes les données de l'app (texte, Targoum), chargées d'avance */
+const { fichiers, script } = require(path.join(root, 'tools', 'construit_donnees.js'));
+for (const f of ['vendor/kosher-zmanim-0.9.0.min.js', 'lecture.js', 'donnees.js']) vm.runInContext(fs.readFileSync(path.join(web, f), 'utf8'), ctx, { filename: f });
+vm.runInContext(Object.values(fichiers()).map(([nom, contenu]) => script(nom, contenu)).join(''), ctx, { filename: 'data' });
+for (const f of ['config.js', 'i18n.js', 'i18n/en.js', 'i18n/es.js', 'i18n/he.js', 'i18n/tn.js', 'sefaria.js', 'globals.js'])
+  vm.runInContext(fs.readFileSync(path.join(web, f), 'utf8'), ctx, { filename: f });
+if (!w.SM_OK || !w.SM_OK()) fail('Données de l\'app absentes (data/).');
 
 /* ---------- Les chaînes (chaine/config.json) et leur adresse (web/config.js) ---------- */
 const links = (w.SM_CONFIG || {}).channelUrl || {};
@@ -66,7 +69,9 @@ function dvarFile(lang) {
 /* ---------- Jours et répartition des alyot, pour un calendrier ---------- */
 function plan(cal) {
   S.place = cal === 'israel' ? 0 : 1;
-  const weeks = ((w.SM_TEXT[cal] || {}).weeks || []).slice().sort((a, b) => a.shabbatISO < b.shabbatISO ? -1 : 1);
+  /* Les semaines de la semaine dernière à dans cinq semaines, Vézot haBérakha comprise */
+  const today = new Date().toISOString().slice(0, 10); w.SM_NOW = at(today);
+  const weeks = w.SM_WEEKS().filter(x => x.shabbatISO >= addDays(today, -7) && x.shabbatISO <= addDays(today, 35));
   if (!weeks.length) return null;
   const days = [], byIso = {}, P = {};
   for (let d = addDays(weeks[0].shabbatISO, -6); d <= weeks[weeks.length - 1].shabbatISO; d = addDays(d, 1)) {
@@ -132,7 +137,7 @@ function render(ch, pl) {
 }
 
 const plans = {}, planOf = (cal) => (cal in plans ? plans[cal] : (plans[cal] = plan(cal)));
-const result = { builtAt: new Date().toISOString(), textAt: w.SM_TEXT.builtAt || '', appUrl: CFG.appUrl || '', channels: [] };
+const result = { builtAt: new Date().toISOString(), textAt: '', appUrl: CFG.appUrl || '', channels: [] };
 for (const ch of CHANNELS) {
   const pl = planOf(ch.cal); if (!pl) fail('Aucune semaine dans les textes pour le calendrier « ' + ch.cal + ' ».');
   result.channels.push({ id: ch.id, name: ch.name, lang: ch.lang, cal: ch.cal, url: ch.url, days: render(ch, pl) });

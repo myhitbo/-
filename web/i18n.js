@@ -16,15 +16,15 @@
 
       /* Accueil */
       shabbat: 'Shabbat', parashaOfWeek: 'Paracha de la semaine', catchUp: 'Rattrapage',
-      prevUntil: 'À rattraper · jusqu\'à mardi {time}', prevLine: '{n}/7 alyot lues · encore {left}',
+      prevUntil: 'À rattraper · jusqu\'à mardi {time}', prevLine: '{n}/7 Alyot lues · encore {left}',
       weekProgress: 'Avancée de la semaine', verses: 'Versets', duration: 'Durée', remaining: 'Lecture restante',
       deadline: 'Échéance', printRest: 'Pas fini ? Imprime le reste pour Chabbat matin',
       markRead: 'Marquer {name} comme lue (lue dans mon Houmash)',
-      allRead: 'Les 7 alyot de {parasha} sont lues. Shabbat Shalom.',
+      allRead: 'Les 7 Alyot de {parasha} sont lues. Shabbat Shalom.',
       notebook: 'Carnet de rattrapage', completeBeforeST: 'À compléter avant Sim\'hat Torah ({date})', completeBeforeST0: 'À compléter avant Sim\'hat Torah',
-      nOf7: '{n}/7 alyot',
+      nOf7: '{n}/7 Alyot',
       streak: 'Série', weeks: 'semaines', thisYear: 'Cette année', finishedPl: 'terminées',
-      nextParashiyot: 'Prochaines parachiyot', readAhead: 'Lire en avance', shabbatDate: 'Shabbat {date}',
+      nextParashiyot: 'Prochaines Parachiyot', readAhead: 'Lire en avance', shabbatDate: 'Shabbat {date}',
       toast: 'Yasher koah ! {name} est lue',
       beforeST: 'Avant Sim\'hat Torah', goalBeforeST: 'Objectif : finir avant Sim\'hat Torah', goalSTLast: 'Sim\'hat Torah : dernier moment pour terminer',
       stStarts: 'Sim\'hat Torah commence {date} au soir, à {time} · {city}', stIn: 'Sim\'hat Torah dans {dur}', stNow: 'Sim\'hat Torah', stDate: 'Sim\'hat Torah, {date}',
@@ -33,15 +33,15 @@
       candleNoData: 'Allumage selon ta ville (textes en cours de téléchargement)',
       shabbatIn: 'Chabbat dans {dur}', shabbatShalom: 'Chabbat Chalom',
       durDH: '{d} j {h} h', durHM: '{h} h {m}', durM: '{m} min',
-      readOne: 'Lire {name}', readRange: 'Lire {a} – {b}', readAll: 'Lire la paracha', readRest: 'Lire la suite',
+      readOne: 'Lire {name}', readRange: 'Lire {a} – {b}', readAll: 'Lire la Paracha', readRest: 'Lire la suite',
       stRead: 'Lue', stToday: 'Aujourd\'hui', stToRead: 'À lire', stLater: 'À venir',
-      late1: 'En retard : 1 alya à rattraper', lateN: 'En retard : {n} alyot à rattraper',
+      late1: 'En retard : 1 Alya à rattraper', lateN: 'En retard : {n} Alyot à rattraper',
 
       /* Rythme */
       rhythm: 'Rythme',
-      rh0: 'Une alya par jour', rh0s: '5 à 12 min · conseillé',
-      rh1: 'Toute la paracha d\'un coup', rh1s: 'Environ 1 h, le jour de ton choix',
-      rh2: '2 ou 3 séances', rh2s: 'La paracha répartie sur la semaine',
+      rh0: 'Une Alya par jour', rh0s: '5 à 12 min · conseillé',
+      rh1: 'Toute la Paracha d\'un coup', rh1s: 'Environ 1 h, le jour de ton choix',
+      rh2: '2 ou 3 séances', rh2s: 'La Paracha répartie sur la semaine',
       rh3: 'Libre', rh3s: 'Tu lis quand tu veux, sans échéance par jour',
       rhDay: 'Jour de lecture', rhCount: 'Nombre de séances',
       rhN2: '2 séances', rhN2s: 'lundi et jeudi', rhN3: '3 séances', rhN3s: 'dimanche, mardi et jeudi',
@@ -49,16 +49,16 @@
       order: 'Ordre de lecture',
       or0: 'Verset, verset, Targoum', or0s: 'Chaque verset deux fois, puis son Targoum',
       or1: 'Par paragraphe', or1s: 'Chaque paragraphe (petou\'ha ou setouma) deux fois, puis son Targoum',
-      or2: 'Par alya', or2s: 'L\'alya deux fois, puis son Targoum',
-      or3: 'Tout, puis tout le Targoum', or3s: 'Toute la séance deux fois, puis tout son Targoum (toute la paracha si tu la lis d\'un coup)',
+      or2: 'Par Alya', or2s: 'L\'Alya deux fois, puis son Targoum',
+      or3: 'Tout, puis tout le Targoum', or3s: 'Toute la séance deux fois, puis tout son Targoum (toute la Paracha si tu la lis d\'un coup)',
 
       /* Lecteur */
       read1: '1ʳᵉ lecture', read2: '2ᵉ lecture', targum: 'Targoum',
       read3nt: '3ᵉ lecture · pas de Targoum', yer: 'Targoum Yerouchalmi',
       verseOf: 'Verset {n} sur {total}', minLeft: '{n} min restantes',
       doneOne: '{name} terminé', doneRange: '{a} – {b} terminés', doneAll: 'Paracha terminée',
-      nextOne: 'Prochaine alya : {name}, {min} min.', nextRange: 'Prochaine séance : {a} – {b}, {min} min.',
-      nextNone: 'La paracha est terminée. Shabbat Shalom !',
+      nextOne: 'Prochaine Alya : {name}, {min} min.', nextRange: 'Prochaine séance : {a} – {b}, {min} min.',
+      nextNone: 'La Paracha est terminée. Shabbat Shalom !',
       display: 'Affichage', displayText: 'Affichage du texte', slower: 'Plus lent', faster: 'Plus rapide',
       auto: 'Auto', pause: 'Pause', autoRead: 'Lecture auto', targumSpeed: 'Vitesse du Targoum',
       fontLabel: 'Police', sizeLabel: 'Taille', smaller: 'Texte plus petit', bigger: 'Texte plus grand',
@@ -68,7 +68,7 @@
 
       /* Bienvenue */
       welcome: 'Bienvenue.', whichLang: 'Quelle langue ?', whereLive: 'Où vis-tu ?',
-      whereHelp: 'Pour la bonne paracha de la semaine et l\'heure d\'allumage des bougies.',
+      whereHelp: 'Pour la bonne Paracha de la semaine et l\'heure d\'allumage des bougies.',
       yourRhythm: 'Ton rythme', letsGo: 'C\'est parti', changeAnytime: 'Modifiable à tout moment dans les Réglages.', stepOf: 'Étape {n} sur 3',
 
       /* Année */
@@ -79,8 +79,8 @@
       printKicker: 'Pour lire sans téléphone', printTitle: 'Imprimer pour Shabbat',
       printNote: 'Sans téléphone le Chabbat : la lecture reste possible le matin, avant le repas.',
       printBtn: 'Imprimer ou PDF', content: 'Contenu', previewA4: 'Aperçu de la page A4',
-      printRestOpt: 'Ce qu\'il me reste', printAllOpt: 'Toute la paracha',
-      printSub: '{range} · {min} min · ~{pages} p.', printSubAll: '7 alyot · {min} min · ~{pages} p.', printSubWait: 'Textes en cours de téléchargement', printSub7: '7 alyot',
+      printRestOpt: 'Ce qu\'il me reste', printAllOpt: 'Toute la Paracha',
+      printSub: '{range} · {min} min · ~{pages} p.', printSubAll: '7 Alyot · {min} min · ~{pages} p.', printSubWait: 'Textes en cours de téléchargement', printSub7: '7 Alyot',
       printSummary1: 'Chaque verset, puis son Targoum · A4 · environ 1 page', printSummaryN: 'Chaque verset, puis son Targoum · A4 · environ {n} pages',
       printNoText: 'Textes pas encore disponibles.',
       printHow: 'Chaque verset deux fois, puis le Targoum. ✱ = verset sans Targoum Onkelos : le lire trois fois.',
@@ -90,8 +90,8 @@
       remHelp: 'Une notification les jours de lecture, jamais pendant Shabbat ni les fêtes.',
       remNext: 'Prochain rappel : {when}', remNone: 'Aucun rappel prévu : rien à lire d\'ici là, ou rappel coupé.', remTest: 'Tester', remTestText: 'Le rappel fonctionne.',
       remExact: 'Pour recevoir le rappel à l\'heure exacte, autorise « Alarmes et rappels ». Sinon il peut arriver avec quelques minutes de retard.',
-      remMin: 'Environ {min} min', remLate1: ' · dont 1 alya en retard', remLateN: ' · dont {n} alyot en retard',
-      remGeneric: 'C\'est l\'heure de ta lecture.', wholeParasha: 'toute la paracha',
+      remMin: 'Environ {min} min', remLate1: ' · dont 1 Alya en retard', remLateN: ' · dont {n} Alyot en retard',
+      remGeneric: 'C\'est l\'heure de ta lecture.', wholeParasha: 'toute la Paracha',
 
       /* Sources et licences */
       srcTitle: 'Sources', srcKicker: 'Textes et licences', srcRow: 'Sources et licences',
@@ -155,7 +155,7 @@
 
       /* Don */
       donate: 'Soutenir l\'app', donateSub: 'L\'app est gratuite et sans publicité. Un don aide à la faire vivre.', donateBtn: 'Faire un don',
-      channel: 'Chaîne WhatsApp', channelSub: 'L\'alya du jour chaque matin, et un message avant Chabbat.', channelBtn: 'Rejoindre la chaîne', channelOther: 'Dans une autre langue'
+      channel: 'Chaîne WhatsApp', channelSub: 'L\'Alya du jour chaque matin, et un message avant Chabbat.', channelBtn: 'Rejoindre la chaîne', channelOther: 'Dans une autre langue'
     }
   };
   const RTL = { he: 1, tn: 1 };
@@ -170,7 +170,7 @@
   /* ---------- Noms selon la langue ---------- */
   window.SM_ALYA = function (i) { return window.SM_TR().alyot[i] || ''; };
   window.SM_BOOK = function (i) { return window.SM_TR().books[i] || ''; };
-  /* Nom d'une paracha d'après ses numéros (deux pour une paracha double) ; `fallback` si les numéros manquent */
+  /* Nom d'une Paracha d'après ses numéros (deux pour une paracha double) ; `fallback` si les numéros manquent */
   window.SM_PARASHA = function (idx, fallback) {
     const list = window.SM_TR().parashiyot || (window.SM_SEFARIA && window.SM_SEFARIA.FR) || [];
     const names = (idx || []).map(function (i) { return list[i]; }).filter(Boolean);

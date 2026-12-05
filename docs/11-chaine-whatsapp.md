@@ -99,7 +99,7 @@ L'association fournit les textes. Ils sont rangés dans `chaine/dvar-torah/`, **
   - `villes` : les villes dont on donne l'heure d'allumage (parmi les villes de l'app).
 - `web/config.js` (`channelUrl`) : l'adresse WhatsApp de chaque chaîne, sous son `id`. L'app propose les chaînes dont l'`id` est une langue de l'app ; une chaîne supplémentaire (`fr-il`) n'apparaît que sur la page de publication.
 - `chaine/textes.js` : la formulation des messages, dans les cinq langues. Le tounsi est un brouillon : il figure dans la feuille de relecture `docs/traductions-a-relire.csv` (lignes « chaine. »).
-- Pour voir les messages sans les mettre en ligne : `node tools/fetch_sefaria.js`, puis `node tools/make_channel.js _site/chaine`, et ouvrir `_site/chaine/index.html`. Une erreur dans la liste des chaînes (langue ou ville inconnue) arrête l'outil avec un message qui dit quoi corriger.
+- Pour voir les messages sans les mettre en ligne : `node tools/make_channel.js _site/chaine`, et ouvrir `_site/chaine/index.html`. Une erreur dans la liste des chaînes (langue ou ville inconnue) arrête l'outil avec un message qui dit quoi corriger.
 
 ## Mise à jour automatique
 - La tâche « Site public » prépare les messages de la semaine passée et des quatre suivantes, pour toutes les chaînes. Elle tourne le dimanche et le mercredi, et à chaque modification des textes, des chaînes ou de leurs adresses.

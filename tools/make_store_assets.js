@@ -2,20 +2,21 @@
 /* Produit les images de la fiche Google Play dans docs/fiche-google-play/ :
    - captures d'écran téléphone 1080 × 1920 (JPEG) pour chaque langue de la fiche ;
    - bannière 1024 × 500 (PNG).
-   Usage : node tools/make_store_assets.js <fichier text.js avec les vrais textes>
-   (lancer d'abord `node tools/fetch_sefaria.js`, qui écrit web/data/text.js). Demande Playwright. */
+   Usage : node tools/make_store_assets.js
+   (lancer d'abord `node tools/construit_donnees.js`, qui écrit web/data/ : les textes embarqués). Demande Playwright. */
 const fs = require('fs'), path = require('path'), os = require('os');
 const { chromium } = require('playwright');
 const root = path.join(__dirname, '..'), out = path.join(root, 'docs', 'fiche-google-play');
-const data = path.resolve(process.argv[2] || path.join(root, 'web', 'data', 'text.js'));
 const LANGS = ['fr', 'en', 'es', 'he'];
 
 (async () => {
-  /* copie de l'app avec les textes fournis */
+  /* copie de l'app, avec ses textes embarqués */
+  if (!fs.existsSync(path.join(root, 'web', 'data', 'lecture.js'))) throw new Error('web/data absent : lancer d\'abord node tools/construit_donnees.js');
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sm-fiche-')); fs.cpSync(path.join(root, 'web'), path.join(tmp, 'web'), { recursive: true });
-  fs.copyFileSync(data, path.join(tmp, 'web', 'data', 'text.js'));
-  const T = {}; global.window = {}; require(path.join(tmp, 'web', 'data', 'text.js')); const weeks = (window.SM_TEXT.diaspora || {}).weeks || [];
-  const cur = weeks.filter(w => w.alyot && !w.holiday).slice(-1)[0]; if (!cur) throw new Error('pas de textes dans ' + data);
+  /* la Paracha de la semaine en cours (diaspora), d'après le moteur des lectures */
+  const L = require(path.join(root, 'web', 'lecture.js')), D = require(path.join(root, 'data', 'lecture_torah.json'));
+  const p0 = L.parachaSemaine(D, new Date().toISOString().slice(0, 10), { enIsrael: false });
+  const cur = { shabbatISO: p0.date, parasha: '', parashaHe: p0.lecture.titre.he, parashaIndex: L.PARSHIOT.indexOf((L.JOINTES[p0.paracha] || [p0.paracha])[0]) - 1 };
   /* « maintenant » : le mardi de la semaine de la dernière paracha disponible, 9 h à Paris */
   const sh = new Date(cur.shabbatISO + 'T00:00:00Z'), now = Date.UTC(sh.getUTCFullYear(), sh.getUTCMonth(), sh.getUTCDate() - 4, 8, 0, 0);
   /* progression d'exemple : deux alyot lues cette semaine, sept semaines terminées avant */

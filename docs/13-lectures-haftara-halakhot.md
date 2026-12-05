@@ -4,6 +4,8 @@
 
 ## Ce qui a changé dans l'application
 
+- **Fusion avec main** (05/12/2026). Main avait avancé de son côté (rappels, rythmes et ordres de lecture, durées calculées sur le nombre de mots, cinq langues, écran Sources, polices embarquées, chaînes WhatsApp). Les deux sont réunis : les écrans de main, avec la Haftara, son contexte, les Meguilot, le rite et les Halakhot ; le texte embarqué à la place du téléchargement de Sefaria (`tools/fetch_sefaria.js` est retiré ; la chaîne WhatsApp et les captures de la fiche Google Play lisent les données embarquées). Vézot haBérakha suit main : elle est la lecture de la période jusqu'à Sim'hat Torah, avec un rappel le jour de Hochaana Rabba (décision du propriétaire). Les noms des Parachiyot viennent des listes de main, dans chaque langue. Nos documents 09 à 11 sont devenus 12 à 14. Les nouveaux textes sont en français, anglais, espagnol et hébreu ; en tounsi, seul le rite est traduit, le reste retombe sur le français (`docs/traductions-a-relire.csv`).
+
 - **Texte hors connexion.** Toute la Torah, le Targoum Onkelos, les Haftarot et les cinq Meguilot sont dans l'application (4,5 Mo). L'app ne télécharge plus la Paracha sur Sefaria, ni à la compilation ni à l'ouverture.
 - **Toutes les semaines.** La Paracha est calculée pour n'importe quelle date, en Israël ou en diaspora, au lieu des 5 semaines téléchargées.
 - **Jamais de lecture de Yom Tov.** Un Chabbat de fête ou de 'Hol haMoed n'a pas de Paracha : l'accueil montre la suivante, avec sa date.

@@ -1,9 +1,9 @@
 /* Textes des messages de la chaîne WhatsApp, dans les cinq langues.
    Entre accolades : ce que l'outil remplace (paracha, alyot, minutes…). Les *étoiles* donnent du gras dans WhatsApp.
-   Les noms de parachiyot, d'alyot, de villes et les dates viennent de l'app (web/i18n). */
+   Les noms de parachiyot, d'Alyot, de villes et les dates viennent de l'app (web/i18n). */
 module.exports = {
   fr: {
-    newWeek: '🗓 *Nouvelle paracha : {parasha}*\n{ref} · 7 alyot · environ {total} min en tout',
+    newWeek: '🗓 *Nouvelle Paracha : {parasha}*\n{ref} · 7 Alyot · environ {total} min en tout',
     today: '📖 Aujourd\'hui : {alyot} · environ {min} min',
     day: '📖 *{parasha}* — {alyot} · environ {min} min',
     and: ' et ',
@@ -13,13 +13,13 @@ module.exports = {
     shabbat: 'Chabbat Chalom', hag: '\'Hag Saméa\'h', rh: 'Chana Tova', yk: 'Gmar \'Hatima Tova',
     greet: '*{a} !*', greet2: '*{a} et {b} !*',
     eveTitle: '⏳ *Chabbat approche*',
-    eveBody: 'Demain, les dernières alyot de {parasha} : {alyot} · environ {min} min.\nPas encore à jour ? Toute la paracha se lit en {total} min environ, et l\'app peut imprimer ce qu\'il te reste pour Chabbat.',
-    stIntro: '🍂 *Avant Sim\'hat Torah*\nC\'est le moment de rattraper les parachiyot que tu n\'as pas terminées cette année.\nLa dernière paracha, {parasha}, commence ici {date}.',
-    stWeek: '🗓 *Dernière paracha de l\'année : {parasha}*\n{ref} · 7 alyot · environ {total} min en tout\nÀ terminer avant Sim\'hat Torah ({date}).',
+    eveBody: 'Demain, les dernières Alyot de {parasha} : {alyot} · environ {min} min.\nPas encore à jour ? Toute la Paracha se lit en {total} min environ, et l\'app peut imprimer ce qu\'il te reste pour Chabbat.',
+    stIntro: '🍂 *Avant Sim\'hat Torah*\nC\'est le moment de rattraper les Parachiyot que tu n\'as pas terminées cette année.\nLa dernière Paracha, {parasha}, commence ici {date}.',
+    stWeek: '🗓 *Dernière Paracha de l\'année : {parasha}*\n{ref} · 7 Alyot · environ {total} min en tout\nÀ terminer avant Sim\'hat Torah ({date}).',
     dvar: '💬 *Dvar Torah*'
   },
   en: {
-    newWeek: '🗓 *New parashah: {parasha}*\n{ref} · 7 aliyot · about {total} min in all',
+    newWeek: '🗓 *New parashah: {parasha}*\n{ref} · 7 Aliyot · about {total} min in all',
     today: '📖 Today: {alyot} · about {min} min',
     day: '📖 *{parasha}* — {alyot} · about {min} min',
     and: ' and ',
@@ -29,13 +29,13 @@ module.exports = {
     shabbat: 'Shabbat Shalom', hag: 'Chag Sameach', rh: 'Shanah Tovah', yk: 'Gmar Chatimah Tovah',
     greet: '*{a}!*', greet2: '*{a} and {b}!*',
     eveTitle: '⏳ *Shabbat is coming*',
-    eveBody: 'Tomorrow, the last aliyot of {parasha}: {alyot} · about {min} min.\nNot up to date yet? The whole parashah takes about {total} min, and the app can print what you have left for Shabbat.',
-    stIntro: '🍂 *Before Simchat Torah*\nNow is the time to catch up on the parashiyot you did not finish this year.\nThe last parashah, {parasha}, starts here on {date}.',
-    stWeek: '🗓 *Last parashah of the year: {parasha}*\n{ref} · 7 aliyot · about {total} min in all\nTo finish before Simchat Torah ({date}).',
+    eveBody: 'Tomorrow, the last Aliyot of {parasha}: {alyot} · about {min} min.\nNot up to date yet? The whole parashah takes about {total} min, and the app can print what you have left for Shabbat.',
+    stIntro: '🍂 *Before Simchat Torah*\nNow is the time to catch up on the Parashiyot you did not finish this year.\nThe last parashah, {parasha}, starts here on {date}.',
+    stWeek: '🗓 *Last parashah of the year: {parasha}*\n{ref} · 7 Aliyot · about {total} min in all\nTo finish before Simchat Torah ({date}).',
     dvar: '💬 *Dvar Torah*'
   },
   es: {
-    newWeek: '🗓 *Nueva parashá: {parasha}*\n{ref} · 7 aliot · alrededor de {total} min en total',
+    newWeek: '🗓 *Nueva Parashá: {parasha}*\n{ref} · 7 Aliot · alrededor de {total} min en total',
     today: '📖 Hoy: {alyot} · alrededor de {min} min',
     day: '📖 *{parasha}* — {alyot} · alrededor de {min} min',
     and: ' y ',
@@ -45,9 +45,9 @@ module.exports = {
     shabbat: 'Shabat Shalom', hag: 'Jag Sameaj', rh: 'Shaná Tová', yk: 'Gmar Jatimá Tová',
     greet: '*¡{a}!*', greet2: '*¡{a} y {b}!*',
     eveTitle: '⏳ *Se acerca Shabat*',
-    eveBody: 'Mañana, las últimas aliot de {parasha}: {alyot} · alrededor de {min} min.\n¿Todavía no estás al día? Toda la parashá se lee en unos {total} min, y la app puede imprimir lo que te falta para Shabat.',
-    stIntro: '🍂 *Antes de Simjat Torá*\nEs el momento de ponerte al día con las parashiot que no terminaste este año.\nLa última parashá, {parasha}, empieza aquí el {date}.',
-    stWeek: '🗓 *Última parashá del año: {parasha}*\n{ref} · 7 aliot · alrededor de {total} min en total\nPara terminar antes de Simjat Torá ({date}).',
+    eveBody: 'Mañana, las últimas Aliot de {parasha}: {alyot} · alrededor de {min} min.\n¿Todavía no estás al día? Toda la Parashá se lee en unos {total} min, y la app puede imprimir lo que te falta para Shabat.',
+    stIntro: '🍂 *Antes de Simjat Torá*\nEs el momento de ponerte al día con las Parashiot que no terminaste este año.\nLa última Parashá, {parasha}, empieza aquí el {date}.',
+    stWeek: '🗓 *Última Parashá del año: {parasha}*\n{ref} · 7 Aliot · alrededor de {total} min en total\nPara terminar antes de Simjat Torá ({date}).',
     dvar: '💬 *Dvar Torá*'
   },
   he: {

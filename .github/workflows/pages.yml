@@ -7,7 +7,7 @@ name: Site public (confidentialité, chaînes WhatsApp)
 # Tant que ce n'est pas fait, cette tâche ne publie rien et le signale sans échouer.
 #
 # Les messages des chaînes couvrent la semaine passée et les quatre suivantes : la tâche tourne deux fois
-# par semaine pour avancer avec le calendrier. Si Sefaria ne répond pas, elle échoue et le site reste tel quel.
+# par semaine pour avancer avec le calendrier. Les textes sont ceux de l'app (data/), rien à télécharger.
 on:
   push:
     branches: [main]
@@ -15,7 +15,8 @@ on:
       - 'docs/confidentialite.html'
       - 'chaine/**'
       - 'tools/make_channel.js'
-      - 'tools/fetch_sefaria.js'
+      - 'data/**'
+      - 'web/lecture.js'
       - 'web/sefaria.js'
       - 'web/globals.js'
       - 'web/config.js'
@@ -59,10 +60,6 @@ jobs:
         if: steps.pages.outputs.ok == 'true'
         with:
           node-version: '22'
-
-      - name: Textes depuis Sefaria (Israël et diaspora)
-        if: steps.pages.outputs.ok == 'true'
-        run: node tools/fetch_sefaria.js
 
       - name: Préparer le site
         if: steps.pages.outputs.ok == 'true'

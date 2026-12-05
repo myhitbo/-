@@ -9,7 +9,7 @@ Le tounsi n'a pas de fiche : Google Play ne propose pas le judéo-arabe en lettr
 - **Icône** : `../icone-google-play-512.png` (512 × 512).
 - **Bannière** (« image de présentation ») : `banniere-1024x500.png`.
 - **Captures d'écran téléphone** : `captures/<langue>/` — six images de 1080 × 1920 par langue (accueil, lecteur, lecteur en sombre, année, réglages, imprimer).
-- Pour les refaire après un changement : `node tools/fetch_sefaria.js` puis `node tools/make_store_assets.js`.
+- Pour les refaire après un changement : `node tools/construit_donnees.js` puis `node tools/make_store_assets.js`.
 
 ## Catégorie et coordonnées
 - Catégorie : Livres et références. Application gratuite, sans publicité.

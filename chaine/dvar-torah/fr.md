@@ -1,8 +1,8 @@
 # Divré Torah du vendredi — français
 
 <!--
-Coller le texte sous le titre de la paracha. Une paracha sans texte : le message du vendredi part sans dvar Torah.
-Ne pas modifier les lignes qui commencent par ## (le numéro sert à retrouver la paracha).
+Coller le texte sous le titre de la Paracha. Une Paracha sans texte : le message du vendredi part sans dvar Torah.
+Ne pas modifier les lignes qui commencent par ## (le numéro sert à retrouver la Paracha).
 Dans le texte, *un mot entre étoiles* sort en gras dans WhatsApp.
 -->
 
