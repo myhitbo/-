@@ -183,8 +183,9 @@ class Component extends DCLogic {
     const x = this._x; const t = SM_TR(), F = SM_FMT;
     const blocks = BLOCKS.map((b, i) => {
       const isT = b.kind === 'targum'; const on = i === s.cur;
+      const neuf = i > 0 && b.ref && BLOCKS[i - 1].ref !== b.ref && !b.head;   /* premier bloc d'un nouveau verset */
       return { ...b, label: b.label ? b.label : isT ? t.targum : (b.n === 1 ? t.read1 : t.read2),
-        wrap: 'padding: 14px 16px; margin: 0 -16px 8px; border-radius: 18px; transition: background-color .35s; background: ' + (on && !isText ? 'var(--hl)' : 'transparent') + (on && isText ? '; box-shadow: inset -3px 0 0 var(--accent-line)' : ''),
+        wrap: 'padding: 14px 16px; margin: ' + (neuf ? '22px' : '0') + ' -16px 8px; border-radius: 18px; transition: background-color .35s; background: ' + (on && !isText ? 'var(--hl)' : 'transparent') + (on && isText ? '; box-shadow: inset -3px 0 0 var(--accent-line)' : '') + (neuf ? '; border-top: 1px solid var(--line); border-top-left-radius: 0; border-top-right-radius: 0' : ''),
         textStyle: 'margin: 0; font-family: ' + fontCss + '; font-weight: ' + (mode === 'sombre' ? 500 : 400) + '; font-size: ' + (isT ? fs - 3 : fs) + 'px; line-height: ' + (isText ? 2.05 : 1.9) + '; color: ' + (isT ? 'var(--soft)' : 'var(--text)') + '; text-wrap: pretty' };
     });
     const fade = 'transition: opacity .35s ease, transform .35s ease; ' + (chrome ? 'opacity: 1;' : 'opacity: 0; pointer-events: none;');

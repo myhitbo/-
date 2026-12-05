@@ -23,6 +23,7 @@ SCREENS.imprimer = {
   </div>
 </div>
 <p style="margin: 0; text-align: center; font-size: 13px; line-height: 1.5; color: var(--soft)">{{summary}}</p>
+<sc-if value="{{hasHaftara}}" hint-placeholder-val="{{false}}"><p style="margin: -8px 0 0; text-align: center; font-size: 13px; font-weight: 600; line-height: 1.5; color: var(--accent)">{{haftaraLine}}</p></sc-if>
 <p style="margin: -12px 0 0; text-align: center; font-size: 12px; line-height: 1.5; color: var(--soft)">{{t.printNote}}</p>
 <div style="display: flex; gap: 8px">
   <button onClick="{{doPrint}}" style="flex: 1; min-width: 0; height: 56px; border-radius: 28px; border: none; background: var(--pill); color: var(--on-pill); display: flex; align-items: center; justify-content: center; gap: 8px; font: 600 16px Inter, sans-serif"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6"></path><rect x="4" y="9" width="16" height="8" rx="2"></rect><path d="M7 14h10v7H7z"></path></svg> {{t.printBtn}}</button>
@@ -46,7 +47,8 @@ class Component extends DCLogic {
       dot: 'flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; box-sizing: border-box; ' + (i === sel ? 'border: 6px solid var(--accent-line)' : 'border: 2px solid var(--line2)') }));
     const lines = [100, 70, 100, 64, 92, 100, 58, 100, 76, 96, 100, 50, 100, 82].map((w, i) => 'height: ' + (i % 3 === 2 ? 5 : 7) + 'px; border-radius: 3px; background: #1C1A17; opacity: ' + (i % 3 === 2 ? 0.25 : 0.55) + '; width: ' + w + '%; margin-left: auto');
     return { doPrint: () => { if (!SM_PRINT(sel === 1)) alert(t.printNoText); }, themeClass: 'th-' + mode, isParch: mode === 'parchemin', rootStyle: rootVars(mode), opts, lines, firstAlya: O[sel].first, range: O[sel].range, pages: O[sel].pages,
-      summary: O[sel].pages > 1 ? F(t.printSummaryN, { n: O[sel].pages }) : t.printSummary1 };
+      summary: O[sel].pages > 1 ? F(t.printSummaryN, { n: O[sel].pages }) : t.printSummary1,
+      hasHaftara: !!(P1 && P1.haftara), haftaraLine: P1 && P1.haftara ? F(t.printWithHaftara, { ref: P1.haftara }) : '' };
   }
 }
 

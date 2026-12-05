@@ -146,7 +146,7 @@ window.SM_I18N.he = {
   srcEmbedded: "כל הטקסטים נמצאים באפליקציה, גם בלי חיבור; ספריא (sefaria.org) משמשת רק לתרגום ירושלמי, ברשת. אפליקציה חינמית, ללא פרסומות.",
 
   /* Progression */
-  weekToRead: "{n} לקריאה", weekMinLeft: "נותרו {min} דק׳",
+  printWithHaftara: "כולל ההפטרה: {ref}", weekToRead: "{n} לקריאה", weekMinLeft: "נותרו {min} דק׳",
   weekAria: "{n} מתוך 7 עליות נקראו",
   yearLate1: "פרשה אחת להשלים",
   yearLateN: "{n} פרשיות להשלים",

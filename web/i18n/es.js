@@ -150,7 +150,7 @@ window.SM_I18N.es = {
   srcEmbedded: "Todos los textos están en la app, sin conexión; Sefaria (sefaria.org) solo sirve para el Targum Yerushalmi, en línea. App gratuita, sin publicidad.",
 
   /* Progression */
-  weekToRead: "{n} por leer", weekMinLeft: "quedan {min} min",
+  printWithHaftara: "Con la Haftará: {ref}", weekToRead: "{n} por leer", weekMinLeft: "quedan {min} min",
   weekAria: "{n} de 7 Aliot leídas",
   yearLate1: "1 Parashá por completar",
   yearLateN: "{n} Parashiot por completar",
