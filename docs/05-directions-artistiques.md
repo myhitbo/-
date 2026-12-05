@@ -46,3 +46,13 @@ Retour du 17/11 : priorité à ce qui est **pratique et utile**, pas aux symbole
 ## À faire
 - Choisir une direction (ou un mélange, par ex. la ménorah de B avec le côté communautaire de C).
 - Vérifier le texte hébreu et araméen des maquettes (Béréchit 29:18–22) contre Sefaria.
+
+## Passe de design du 05/12/2026
+Demande du propriétaire : « Améliore le design de la progression et de la page d'entrée », sur toutes les pages.
+- **Accueil** : une bande « Avancée de la semaine » en 7 segments (lues, en cours, à venir) avec le temps restant ; sur l'échelle des Alyot, une coche devant chaque Alya lue et un point devant celle du jour.
+- **Année** : un anneau de progression (Parachiyot terminées sur 54), la série, les Parachiyot à compléter, et un repère « Semaine n sur 54 » sur la barre jusqu'à Sim'hat Torah. Les tuiles terminées gardent leur couleur claire avec une coche ; celles en cours ou à compléter montrent une petite barre n/7 ; chaque livre affiche son compte (6/12).
+- **Bienvenue** : une phrase d'accroche et trois points forts avec icônes ; l'étape du lieu donne l'heure d'allumage et le choix du rite en 4 cartes ; l'étape du rythme montre un aperçu des jours de lecture.
+- **Réglages** : les réglages sont rangés en quatre groupes (Affichage, Lieu et rappel, Lecture, À propos), avec une barre de raccourcis qui reste en haut.
+- **Lecteur** : un trait et un espace séparent deux versets, pour voir où commence le suivant.
+- **Imprimer** : la feuille annonce la Haftara qu'elle contient.
+- Vérifié en clair, en sombre et en hébreu (sens de droite à gauche), à 390×844.
