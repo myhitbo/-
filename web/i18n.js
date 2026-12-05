@@ -72,7 +72,7 @@
       yourRhythm: 'Ton rythme', letsGo: 'C\'est parti', changeAnytime: 'Modifiable à tout moment dans les Réglages.', stepOf: 'Étape {n} sur 3',
 
       /* Année */
-      yearN: 'Année {year}', yearTitle: 'Ton année', parashiyotDone: 'Parachiyot terminées', untilST: 'Jusqu\'à Simhat Torah',
+      yearN: 'Année {year}', yearTitle: 'Ton année', parashiyotDone: 'Parachiyot terminées', untilST: 'Jusqu\'à Sim\'hat Torah',
       lgDone: 'Terminée', lgWeek: 'Cette semaine', lgLater: 'À venir', lgLate: 'À compléter',
 
       /* Imprimer */

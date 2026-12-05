@@ -41,8 +41,8 @@ SCREENS.annee = {
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px">
       <sc-for list="{{bk.items}}" as="p" hint-placeholder-count="12">
         <div style="{{p.style}}">
-          <span style="display: flex; align-items: center; gap: 6px; min-width: 0"><span style="flex: 1; min-width: 0; font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{p.name}}</span><sc-if value="{{p.isDone}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></span>
-          <span lang="he" dir="rtl" style="font-family: 'Frank Ruhl Libre', serif; font-size: 14px; line-height: 1.2; color: var(--soft); text-align: start">{{p.heb}}</span>
+          <span style="min-width: 0; font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{p.name}}</span>
+          <span style="display: flex; align-items: center; gap: 6px"><sc-if value="{{p.isDone}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if><span lang="he" dir="rtl" style="flex: 1; min-width: 0; font-family: 'Frank Ruhl Libre', serif; font-size: 14px; line-height: 1.2; color: var(--soft); text-align: start">{{p.heb}}</span></span>
           <sc-if value="{{p.hasBar}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; gap: 6px"><span style="flex: 1; height: 4px; border-radius: 2px; background: var(--line)"><span style="{{p.bar}}"></span></span><span class="count" style="font-size: 11px; font-weight: 700; color: var(--accent)">{{p.note}}</span></span></sc-if>
         </div>
       </sc-for>
