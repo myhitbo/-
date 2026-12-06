@@ -232,8 +232,7 @@ Mis à jour le 05/12/2026. Les décisions prises point par point sont dans le [d
 - [x] La licence du Kitsour Yalkout Yossef a été vérifiée (26/11/2026, document 13).
 - [x] Le contexte des Haftarot est rédigé, avec ses sources en notes, et relu. **Reste : les questions des relecteurs** (document 14, section C).
 - [x] Les usages séfarades laissés de côté sont tranchés : « השמים כסאי » et « מחר חדש » au Chabbat 'Hanouka Roch 'Hodech, Chekalim à Roch 'Hodech Adar, ha'Hodech la veille de Roch 'Hodech (document 14, points 1 à 3).
-- [ ] Confirmer Mikha 7:18-20 après « שובה » au 9 Av à Min'ha chez les Edot. L'écran n'affiche jamais de lecture de jeûne : la question ne compte que pour le moteur des lectures partagé avec My Hitbodedut.
-- [ ] Dire si les communautés nord-africaines de France ont un usage propre pour 'Hol hamoed en diaspora. Même remarque : l'écran n'affiche pas de lecture de fête.
+- [x] Mikha 7:18-20 au 9 Av à Min'ha, et un usage nord-africain pour 'Hol haMoed en diaspora : sans objet, il n'y a pas de lecture de Chnayim Mikra ni le 9 Av ni à 'Hol haMoed (propriétaire, 06/12/2026 ; document 14, point 58).
 - [x] Le rite 'Habad et les cinq Meguilot sont ajoutés (document 14, point 14). La lecture du soir de Sim'hat Torah n'est pas ajoutée : l'écran ne montre pas de lecture de fête.
 - [x] Les temps de lecture sont étalonnés sur des enregistrements réels ([document 5](05-directions-artistiques.md#temps-de-lecture-05122026)).
 
