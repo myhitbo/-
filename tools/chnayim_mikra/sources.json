@@ -134,6 +134,11 @@
     "edition": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
     "licence": "Public Domain"
    },
+   "ptyd": {
+    "titre": "Pit'hé Techouva, Yoré Déa",
+    "edition": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+    "licence": "Public Domain"
+   },
    "sch": {
     "titre": "Séfer 'Hassidim",
     "edition": "Sefer Chassidim, Zhitomir, 1857",
@@ -4955,6 +4960,18 @@
      "lu_via": "https://www.sefaria.org/api/v3/texts/Kaf%20HaChayim%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim%20285%3A27?version=hebrew%7CKaf%20Hachayim%2C%20Orach%20Chayim%20vol.%20I-IV%2C%20Jerusalem%201910-1933&return_format=text_only",
      "page": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim_285%3A27?lang=he",
      "citation": "מיהו אין דבריו מוכרחים דכיון דעיקר המצוה לקרות בשבת אלא דבדיעבד יכול לקרות עד יום ג' שפ\"ר מקרי חובת היום. תו\"ש או' ה'"
+    },
+    {
+     "source": "ptyd",
+     "reference": "Pit’hé Techouva Y.D. 400:3",
+     "reference_he": "פתחי תשובה יו״ד ת׳, ס״ק ג׳",
+     "edition": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+     "licence": "Public Domain",
+     "sefaria_ref": "Pithei Teshuva on Shulchan Arukh, Yoreh De'ah 400:3",
+     "sefaria_version": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+     "lu_via": "https://www.sefaria.org/api/v3/texts/Pithei%20Teshuva%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah%20400%3A3?version=hebrew%7CAshlei%20Ravrevei%3A%20Shulchan%20Aruch%20Yoreh%20Deah%2C%20Lemberg%2C%201888&return_format=text_only",
+     "page": "https://www.sefaria.org/Pithei_Teshuva_on_Shulchan_Arukh%2C_Yoreh_De%27ah_400%3A3?lang=he",
+     "citation": "ועי' בספר בית הלל בהג\"ה לבן המחבר שכתב לפ\"ד הי\"א בא\"ח סי' רפ\"ה שעד רביעי בשבת הוי לאחר שבת לענין שיקרא הסדר שמו\"ת וא\"כ כשישלים הז' ימי אבילות בא' או בב' אינו רשאי לקרות בשבת הסדר שמו\"ת אחד שיכול להשלים עד רביעי בשבת עכ\"ד ועי' בשאלות ותשובות ארבעה ט\"א סי' י\"א שחולק עליו וסובר דלעולם צריך לקיים המצוה כתקנה לקרות בשבת עצמו"
     },
     {
      "source": "kh",
