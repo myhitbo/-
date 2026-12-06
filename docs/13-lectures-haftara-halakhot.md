@@ -183,6 +183,8 @@ Après ces décisions, le script a relu de nouveau les 338 références : toutes
 6. **Le Kitsour Yalkout Yossef** n'a été contrôlé que contre la copie Torat Emet, pas contre l'imprimé.
 7. **Les cours du Rav David Yossef** sont lus dans leur traduction anglaise, non dans l'hébreu d'origine.
 
+Ces sept points ont été vérifiés dans les livres le 06/12/2026 : résultats au [document 14](14-points-a-trancher.md) (points 16 à 22). « עו"ת » s'écrit désormais « 'Olat Chabbat » (Eliya Rabba 285:2), le Chtei Yadot (31) et le Pit'hé Techouva (76) sont ajoutés, et la Halakha 8 précise que le Kol Bo écrit son avis au nom de Rabbi Peretz.
+
 ## Rav Binyamin 'Hota
 
 Deux réponses de sa rubrique « הלכה ב-60 שניות » (Kikar haChabbat) ont un texte écrit sur la page. Elles sont résumées et référencées :
