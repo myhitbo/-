@@ -105,7 +105,7 @@ test('la table de vérification suit le livre, citation par citation', () => {
       assert.ok(h.refs.includes(r.reference), `${h.id} ${r.reference}`);
       // Une citation marquée « replie » est dans la suite repliée de la halakha, les autres dans son hébreu.
       if (r.citation) assert.ok((r.replie ? h.plus.t : h.t).includes(r.citation), `${h.id} ${r.citation.slice(0, 30)}`);
-      if (['hid', 'kav', 'malka', 'kikar', 'hy', 'ryd'].includes(r.source)) {
+      if (['hid', 'kav', 'malka', 'kikar', 'hy', 'ryd', 'qjl'].includes(r.source)) {
         // Réponses d'aujourd'hui, protégées : résumées et référencées, une courte phrase citée au plus.
         assert.match(r.url, /^https:\/\//);
         assert.equal(r.nature, 'paraphrase avec référence (œuvre protégée)');

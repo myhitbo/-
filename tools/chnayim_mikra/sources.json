@@ -174,6 +174,12 @@
     "edition": "kikar.co.il",
     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée"
    },
+   "qjl": {
+    "titre": "Queens Jewish Link, « Halachic Highlights », Rav Ephraim Glatt",
+    "edition": "queensjewishlink.com",
+    "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+    "note": "Ajouté le 08/12/2026 pour la Halakha 2 : l'article rapporte les décisionnaires ashkénazes sur la lecture des femmes ; le Michné Halakhot 6:60 qu'il cite a été lu par le propriétaire (voir NON_RETENUS)."
+   },
    "ryd": {
     "titre": "Rav David Yossef, Richon leTsion, auteur de « Halakha Beroura » : cours hebdomadaire (השיעור השבועי)",
     "edition": "traduction anglaise publiée sur halachayomit.co.il/he/pdf/",
@@ -196,7 +202,8 @@
    "Rav Binyamin 'Hota : deux réponses de « הלכה ב-60 שניות » (Kikar haChabbat) dont la page donne le texte sont reprises (chapitre « Quand lire »). Les autres sont en vidéo ou en enregistrement seulement (Kikar haChabbat 2022-2023 et 13/02/2026, chaîne du kollel 'Hazon Ovadia, Kol haLachon, hm-news) : rien n'en est tiré, faute de texte à relire. Ses livres « כי בו שבת » ne sont pas en ligne.",
    "Rav Ofir Malka lui-même : aucune réponse écrite de sa main trouvée ; les quatre réponses retenues sont celles des rabbanim de son Beit Hora'a (hl5047.co.il), seules des 538 questions du site à parler de Chnayim Mikra.",
    "Michna Beroura 139 et 146 : la seule édition de Sefaria (« eu5 text ») n'a pas de licence indiquée ; elles ne sont pas citées. Ce que la Michna Beroura 146 dit de Chnayim Mikra pendant la lecture publique est rapporté par la Michna Beroura 285:14-15 et le Béour Halakha 285:5 ; la préparation du lecteur (139:3) est traitée d'après le Rema, l'Eliya Rabba et l'Aroukh haChoul'han. Le Cha'ar haTsiyoun 285 n'est pas sur Sefaria : il n'est cité que par le renvoi d'une réponse de Hidabroot.",
-   "Kaf ha'Haïm 285 : quatre paragraphes non repris (2, 21, 30, 34), qui redisent ce que d'autres sources citées disent déjà."
+   "Kaf ha'Haïm 285 : quatre paragraphes non repris (2, 21, 30, 34), qui redisent ce que d'autres sources citées disent déjà.",
+   "Michné Halakhot 6:60 (Rav Menaché Klein) : ne se lit pas en ligne en accès libre (HebrewBooks, livre n° 1878, inaccessible aux outils) ; le propriétaire l'a lu lui-même et confirme, le 08/12/2026, qu'il déconseille à la femme de lire Chnayim Mikra. La Halakha 2 le rapporte sans le citer, avec l'avis contraire de Rav 'Haïm Kanievsky et de Rav Avigdor Nebenzahl (Ohel Yaakov), d'après le Queens Jewish Link (31/05/2023). Le même article rapporte encore l'avis de Rav A. Grossman (l'usage n'est pas ainsi) et le doute de Rav Yossef Chalom Elyachiv sur la récompense de longue vie pour qui n'est pas obligé : non repris."
   ]
  },
  "halakhot": [
@@ -296,6 +303,19 @@
      "date": "06/10/2026",
      "nature": "paraphrase avec référence (œuvre protégée)",
      "passage_resume": "היא בכלל מצות תלמוד תורה [...] תבא עליה הברכה, ויש לה שכר על כך"
+    },
+    {
+     "source": "qjl",
+     "reference": "Queens Jewish Link (Rav E. Glatt, 31/05/2023)",
+     "reference_he": "Queens Jewish Link, ״Women Performing Sh’nayim Mikra״, הרב אפרים גלאט, י״א סיון התשפ״ג (queensjewishlink.com)",
+     "edition": "queensjewishlink.com",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "url": "https://www.queensjewishlink.com/index.php/torah/63-halachic-highlights/8689-women-performing-sh-nayim-mikra",
+     "auteur": "Rav Ephraim Glatt",
+     "titre": "Women Performing Sh’nayim Mikra",
+     "date": "31/05/2023",
+     "nature": "paraphrase avec référence (œuvre protégée)",
+     "passage_resume": "the Mishneh Halachos (ibid) implied that [...] perform SMVT, many poskim disagree. [...] cites Rav Chaim Kanievsky and Rav [...] a woman to recite SMVT"
     }
    ]
   },

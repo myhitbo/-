@@ -44,7 +44,9 @@ Kikar haChabbat, kikar.co.il : les deux réponses dont la page donne le texte ; 
 en vidéo seulement et ne sont pas reprises). « Halacha broura » : le Siman 285 de « הלכה ברורה »
 du Rav David Yossef (volume 17) ne se lit pas en ligne ; sont repris à la place ses cours
 hebdomadaires (traduction anglaise, halachayomit.co.il/he/pdf/) et les articles de Halacha
-Yomit, d'après les décisions du Rav Ovadia Yossef (voir NON_RETENUS). Œuvres protégées : rien
+Yomit, d'après les décisions du Rav Ovadia Yossef (voir NON_RETENUS). Ajouté le 08/12/2026 : un
+article du Queens Jewish Link (Rav Ephraim Glatt), pour l'avis des décisionnaires ashkénazes sur
+la lecture des femmes (Halakha 2). Œuvres protégées : rien
 n'en est recopié ; chaque réponse est résumée, attribuée (auteur, titre, date, adresse), avec
 au plus une courte phrase citée.
 
@@ -126,6 +128,8 @@ EDITIONS = {
     "kav": {"titre": "Kav haHalakha haSefaradi (קו ההלכה הספרדי)", "edition": "kavhalacha.co.il", "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée"},
     "malka": {"titre": "Beit Hora'a « Halakha Lema'assé » du Rav Ofir Malka (הלכה למעשה)", "edition": "hl5047.co.il", "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée"},
     "kikar": {"titre": "Kikar haChabbat, « הלכה ב-60 שניות », Rav Binyamin 'Hota (כיכר השבת)", "edition": "kikar.co.il", "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée"},
+    "qjl": {"titre": "Queens Jewish Link, « Halachic Highlights », Rav Ephraim Glatt", "edition": "queensjewishlink.com", "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+            "note": "Ajouté le 08/12/2026 pour la Halakha 2 : l'article rapporte les décisionnaires ashkénazes sur la lecture des femmes ; le Michné Halakhot 6:60 qu'il cite a été lu par le propriétaire (voir NON_RETENUS)."},
     "ryd": {"titre": "Rav David Yossef, Richon leTsion, auteur de « Halakha Beroura » : cours hebdomadaire (השיעור השבועי)",
             "edition": "traduction anglaise publiée sur halachayomit.co.il/he/pdf/", "licence": "Tous droits réservés : résumé et référence",
             "note": "Le Siman 285 de « Halakha Beroura » (volume 17, Simanim 275-286, Makhon Ye'havé Daat) ne se lit pas en ligne : rien n'en est cité. Ces cours sont lus dans leur traduction anglaise : les repères de la table sont en anglais ; --verifie les relit avec pdftotext."},
@@ -266,13 +270,15 @@ MODERNES = {
                       "date": "questions-réponses publiées sous l’article, de 2010 à 2022", "date_en": "Q&A published under the article, 2010–2022",
                       "date_he": "שאלות ותשובות שנתפרסמו תחת המאמר, תשע״א–תשפ״ג (תשובות מערכת האתר)"},
     ("hy", "2740"): {"auteur": "Halacha Yomit", "auteur_he": "הלכה יומית", "titre": "הושענא רבה", "date": "01/10/2026", "date_he": "כ׳ תשרי התשפ״ז"},
+    ("qjl", "8689"): {"auteur": "Rav Ephraim Glatt", "auteur_court": "Rav E. Glatt", "auteur_he": "הרב אפרים גלאט", "titre": "Women Performing Sh’nayim Mikra", "date": "31/05/2023", "date_he": "י״א סיון התשפ״ג",
+                      "url": "https://www.queensjewishlink.com/index.php/torah/63-halachic-highlights/8689-women-performing-sh-nayim-mikra"},
     ("ryd", "323"): {"auteur": "Rav David Yossef", "auteur_he": "הראשון לציון הרב דוד יוסף", "titre": "The Final Time for Reciting Shenayim Mikra Ve’Echad Targum", "date": "motsaé Chabbat Lekh Lekha 5786", "date_he": "מוצאי שבת לך לך התשפ״ו", "url": "https://halachayomit.co.il/he/pdf/6322.pdf"},
     ("ryd", "351"): {"auteur": "Rav David Yossef", "auteur_he": "הראשון לציון הרב דוד יוסף", "titre": "The Time for Reading Shenayim Mikra Ve’Echad Targum This Shavuot", "date": "motsaé Chabbat Bamidbar 5786", "date_he": "מוצאי שבת במדבר התשפ״ו", "url": "https://halachayomit.co.il/he/pdf/6376.pdf"},
     ("ryd", "369"): {"auteur": "Rav David Yossef", "auteur_he": "הראשון לציון הרב דוד יוסף", "titre": "Chag HaSukkot – Simchat Torah, § 149", "date": "recueil pour Souccot et Sim'hat Torah", "date_he": "קובץ לחג הסוכות ושמחת תורה", "url": "https://halachayomit.co.il/he/pdf/6414.pdf"},
 }
 
 
-AUJOURDHUI = ("hid", "kav", "malka", "kikar", "hy", "ryd")
+AUJOURDHUI = ("hid", "kav", "malka", "kikar", "hy", "ryd", "qjl")
 
 
 def url_moderne(src, n):
@@ -353,6 +359,10 @@ def ref_texte(r, langue):
         if s == "hid":
             return {"fr": f"Hidabroot, question {n}", "en": f"Hidabroot, question {n}",
                     "he": f"הידברות, ״שאל את הרב״, ״{m['titre']}״, {m['date_he']}, hidabroot.org/question/{n}"}[langue]
+        if s == "qjl":
+            return {"fr": f"Queens Jewish Link ({m['auteur_court']}, {m['date']})",
+                    "en": f"Queens Jewish Link (Rabbi E. Glatt, {m['date']})",
+                    "he": f"Queens Jewish Link, ״{m['titre']}״, {m['auteur_he']}, {m['date_he']} (queensjewishlink.com)"}[langue]
         if s == "kav":
             return {"fr": f"Kav haHalakha haSefaradi ({m['auteur_court']}, {m['date']})",
                     "en": f"Kav HaHalacha HaSefaradi ({m['auteur_court'].replace('Achkenazi', 'Ashkenazi').replace('Ochri', 'Oshri')}, {m['date']})",
@@ -396,7 +406,7 @@ def crochets(refs, langue):
             base = ref_texte(rs[0], langue).rsplit("§", 1)[0]
             et = {"fr": " et ", "en": " and "}[langue]
             sortie.append(base + et.join(f"§{x['num'][5]}" for x in rs))
-        elif s in ("kav", "kikar", "malka", "ber", "hy", "ryd") or len(rs) == 1 or lieu(rs[0])[0] is None:
+        elif s in ("kav", "kikar", "malka", "ber", "hy", "ryd", "qjl") or len(rs) == 1 or lieu(rs[0])[0] is None:
             vus = []
             for x in rs:
                 t = ref_texte(x, langue)
@@ -452,9 +462,10 @@ SECTIONS = [
             R("hid", "262097", cite="לא חייבות", passage='לא חייבות. מקורות: שו"ת משנה הלכות חלק ו\' (סימן ס) וספר חזון עובדיה שבת חלק א\' (עמוד שכח).'),
             R("hid", "253987", passage='נראה שאשתו לא יכולה להוציא אותו ידי חובת שניים מקרא ואחד תרגום כיוון שהיא לא חייבת בזה כלל'),
             R("hy", "1660", passage='''היא בכלל מצות תלמוד תורה [...] תבא עליה הברכה, ויש לה שכר על כך'''),
+            R("qjl", "8689", passage="the Mishneh Halachos (ibid) implied that she should not perform SMVT, many poskim disagree. [...] cites Rav Chaim Kanievsky and Rav Avigdor Nebenzahl who both rule that it is permitted for a woman to recite SMVT"),
         ],
-            "Une femme est dispensée de lire chaque Chabbat Chnayim Mikra Véé'had Targoum (Kitsour Yalkout Yossef). Hidabroot répond de même que les femmes n'y sont pas obligées, en renvoyant au Michné Halakhot (t. 6, Siman 60) et au 'Hazon Ovadia (Chabbat, t. 1, p. 328) ; dans une autre réponse du site, il semble qu'une épouse ne peut pas acquitter son mari malade en lisant pour lui, puisqu'elle-même n'y est pas du tout obligée. Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) l'explique : Chnayim Mikra relève de l'étude de la Torah, dont les femmes sont dispensées (hormis l'étude des lois et des points essentiels de la Torah qui les concernent) ; mais la femme qui veut lire la Paracha deux fois avec le Targoum est digne de bénédiction et en est récompensée, sans y être tenue.",
-            "A woman is exempt from reading Shnayim Mikra Ve-Echad Targum every Shabbat (Kitzur Yalkut Yosef). Hidabroot likewise answers that women are not obligated, citing Mishneh Halachot (vol. 6, Siman 60) and Chazon Ovadia (Shabbat, vol. 1, p. 328); another answer on the site says that it seems a wife cannot discharge her sick husband by reading for him, since she herself is not obligated at all. Halacha Yomit (following the rulings of Rav Ovadia Yosef) explains: Shnayim Mikra is part of Torah study, from which women are exempt (apart from studying the laws and the main points of the Torah that concern them); but a woman who wishes to read the Parasha twice with the Targum is to be blessed and is rewarded for it, without being obligated."),
+            "Une femme est dispensée de lire chaque Chabbat Chnayim Mikra Véé'had Targoum (Kitsour Yalkout Yossef). Hidabroot répond de même que les femmes n'y sont pas obligées, en renvoyant au Michné Halakhot (t. 6, Siman 60) et au 'Hazon Ovadia (Chabbat, t. 1, p. 328) ; dans une autre réponse du site, il semble qu'une épouse ne peut pas acquitter son mari malade en lisant pour lui, puisqu'elle-même n'y est pas du tout obligée. Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) l'explique : Chnayim Mikra relève de l'étude de la Torah, dont les femmes sont dispensées (hormis l'étude des lois et des points essentiels de la Torah qui les concernent) ; mais la femme qui veut lire la Paracha deux fois avec le Targoum est digne de bénédiction et en est récompensée, sans y être tenue. Le Michné Halakhot le lui déconseille cependant ; Rav 'Haïm Kanievsky et Rav Avigdor Nebenzahl le lui permettent (Ohel Yaakov, rapporté par le Queens Jewish Link).",
+            "A woman is exempt from reading Shnayim Mikra Ve-Echad Targum every Shabbat (Kitzur Yalkut Yosef). Hidabroot likewise answers that women are not obligated, citing Mishneh Halachot (vol. 6, Siman 60) and Chazon Ovadia (Shabbat, vol. 1, p. 328); another answer on the site says that it seems a wife cannot discharge her sick husband by reading for him, since she herself is not obligated at all. Halacha Yomit (following the rulings of Rav Ovadia Yosef) explains: Shnayim Mikra is part of Torah study, from which women are exempt (apart from studying the laws and the main points of the Torah that concern them); but a woman who wishes to read the Parasha twice with the Targum is to be blessed and is rewarded for it, without being obligated. The Mishneh Halachot, however, advises her against it; Rav Chaim Kanievsky and Rav Avigdor Nebenzahl permit it (Ohel Yaakov, as reported by the Queens Jewish Link)."),
         H("tous", [
             R("ahs", 2, cite='''ולא נודע לנו טעמו של דבר, ובוודאי בשעה שתקן משה רבינו לקרות בתורה – תקן גם כן תקנה זו'''),
             R("ahs", 2, cite='''והלבוש כתב: כדי שיהא בקי בתורה, עיין שם, ואין זה מספיק כמובן'''),
@@ -1153,7 +1164,7 @@ INTRO = {
           # La mention que demande Torat Emet pour ses livres sous CC BY-NC-SA 2.5 (toratemetfreeware.com/contents/copyrights2.html).
           "ילקוט יוסף – קיצור שולחן ערוך, מהדורת התשס״ז, מתוך מאגר תורת אמת: כל הזכויות שמורות לרב יצחק יוסף שליט״א, בכפוף לתנאי רשיון CC BY-NC-SA 2.5 – אסור בשימוש מסחרי (creativecommons.org/licenses/by-nc-sa/2.5/deed.he); "
           "תשובות הידברות, קו ההלכה הספרדי, בית ההוראה ״הלכה למעשה״ של הרב אופיר מלכא והרב בנימין חותה (כיכר השבת), ״הלכה יומית״ על פי פסקי מרן הרב עובדיה יוסף, "
-          "והשיעור השבועי של הראשון לציון הרב דוד יוסף, מחבר ״הלכה ברורה״ (הספר עצמו לא נקרא כאן) – בתמצית ובציון מקומן, לא בהעתקה.</small>"),
+          "השיעור השבועי של הראשון לציון הרב דוד יוסף, מחבר ״הלכה ברורה״ (הספר עצמו לא נקרא כאן), ומאמר של הרב אפרים גלאט (Queens Jewish Link) – בתמצית ובציון מקומן, לא בהעתקה.</small>"),
     "fr": ("<b>Introduction</b> Les lois de Chnayim Mikra Véé'had Targoum – lire chaque semaine la Paracha deux fois dans le texte hébreu et une fois dans la traduction araméenne d'Onkelos –, réunies d'après les décisionnaires : chaque Halakha donne sa source, citée en hébreu quand c'est un ouvrage classique, résumée et référencée quand c'est une réponse d'aujourd'hui. "
            "<small>[Séfarades – rite Edot haMizra'h]</small> : pour qui suit les décisionnaires séfarades ; <small>[Ashkénazes – rites Ashkenaz, Sfard et 'Habad]</small> : pour les rites Ashkenaz, Sfard et 'Habad ; sans indication : pour tous. "
            "Ce recueil ne tranche rien : pour une question pratique, on interroge un Rav."
@@ -1161,7 +1172,7 @@ INTRO = {
            "Aroukh haChoul'han : Wikisource, CC BY-SA, via Sefaria. "
            "Choul'han Aroukh haRav : Kehot Publication Society, CC BY-NC, via Sefaria. "
            "Kitsour Choul'han Aroukh Yalkout Yossef, édition 5767, base Torat Emet : tous droits réservés au Rav Yitzhak Yosef, sous la licence CC BY-NC-SA 2.5, usage commercial interdit (creativecommons.org/licenses/by-nc-sa/2.5/deed.fr). "
-           "Réponses de Hidabroot, de Kav haHalakha haSefaradi, du Beit Hora'a « Halakha Lema'assé » du Rav Ofir Malka et du Rav Binyamin 'Hota (Kikar haChabbat), articles de Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) et cours hebdomadaires du Rav David Yossef, auteur de Halakha Beroura (son livre lui-même n'a pas pu être lu ici) : résumés et référencés, non reproduits. "
+           "Réponses de Hidabroot, de Kav haHalakha haSefaradi, du Beit Hora'a « Halakha Lema'assé » du Rav Ofir Malka et du Rav Binyamin 'Hota (Kikar haChabbat), articles de Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) cours hebdomadaires du Rav David Yossef, auteur de Halakha Beroura (son livre lui-même n'a pas pu être lu ici), et un article du Rav Ephraim Glatt (Queens Jewish Link) : résumés et référencés, non reproduits. "
            "Français et anglais rédigés par ordinateur d'après les sources ; chaque citation hébraïque a été relue à sa source. Une seconde relecture automatique du français et de l'anglais contre les sources a été faite pour chaque Halakha (26/11/2026). Non relus par un Rav : pour les sources citées, l'hébreu fait foi.</small>"),
     "en": ("<b>Introduction</b> The laws of Shnayim Mikra Ve-Echad Targum – reading the weekly Parasha twice in the Hebrew text and once in Onkelos’ Aramaic translation –, gathered from the Halachic authorities: each law gives its source, quoted in Hebrew when it is a classical work, summarised with its reference when it is an answer of today. "
            "<small>[Sephardim – Edot HaMizrach rite]</small>: for those who follow the Sephardi authorities; <small>[Ashkenazim – Ashkenaz, Sfard and Chabad rites]</small>: for the Ashkenaz, Sfard and Chabad rites; unmarked: for everyone. "
@@ -1170,7 +1181,7 @@ INTRO = {
            "Aruch HaShulchan: Wikisource, CC BY-SA, via Sefaria. "
            "Shulchan Aruch HaRav: Kehot Publication Society, CC BY-NC, via Sefaria. "
            "Kitzur Shulchan Aruch Yalkut Yosef, 5767 edition, Torat Emet database: all rights reserved to Rav Yitzchak Yosef, under the CC BY-NC-SA 2.5 licence, no commercial use (creativecommons.org/licenses/by-nc-sa/2.5/). "
-           "Answers from Hidabroot, Kav HaHalacha HaSefaradi, Rav Ofir Malka’s “Halacha LeMaaseh” Beit Hora’ah and Rav Binyamin Chota (Kikar HaShabbat), articles from Halacha Yomit (following the rulings of Rav Ovadia Yosef) and weekly Shiurim of Rav David Yosef, author of Halacha Berurah (the book itself could not be read here): summarised with references, not reproduced. "
+           "Answers from Hidabroot, Kav HaHalacha HaSefaradi, Rav Ofir Malka’s “Halacha LeMaaseh” Beit Hora’ah and Rav Binyamin Chota (Kikar HaShabbat), articles from Halacha Yomit (following the rulings of Rav Ovadia Yosef) weekly Shiurim of Rav David Yosef, author of Halacha Berurah (the book itself could not be read here), and an article by Rabbi Ephraim Glatt (Queens Jewish Link): summarised with references, not reproduced. "
            "French and English written by computer from the sources; every Hebrew quotation has been re-read at its source. A second automatic review of the French and English against the sources was done for every law (26 Nov 2026). Not reviewed by a rabbi: for the sources quoted, the Hebrew prevails.</small>"),
 }
 
@@ -1189,7 +1200,7 @@ SOURCES_META = [
     "Rambam, Hilkhot Tefila 13:25 — Torat Emet 370 (via API Sefaria), Public Domain",
     "Choul'han Aroukh haRav O.H. 285 — Kehot Publication Society (via API Sefaria), CC-BY-NC : courtes citations sans vocalisation, créditées en tête du livre",
     "Kitsour Yalkout Yossef 285 — édition Torat Emet, mahadoura 5767 : CC BY-NC-SA 2.5, la licence publique de tous les livres de la base hors Wikisource (toratemetfreeware.com/contents/copyrights2.html, lu le 26/11/2026) ; aucune autorisation à demander, à trois conditions : mention des droits en tête, usage non commercial, partage à l'identique",
-    "réponses de Hidabroot, Kav haHalakha haSefaradi, du Beit Hora'a Halakha Lema'assé (Rav Ofir Malka) et du Rav Binyamin 'Hota (Kikar haChabbat) ; articles de Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) ; cours hebdomadaires du Rav David Yossef, auteur de Halakha Beroura, lus dans leur traduction anglaise — résumés avec leur référence, non reproduits (une courte phrase citée au plus) ; table de vérification : tools/chnayim_mikra/sources.json",
+    "réponses de Hidabroot, Kav haHalakha haSefaradi, du Beit Hora'a Halakha Lema'assé (Rav Ofir Malka) et du Rav Binyamin 'Hota (Kikar haChabbat) ; articles de Halacha Yomit (d'après les décisions du Rav Ovadia Yossef) ; cours hebdomadaires du Rav David Yossef, auteur de Halakha Beroura, lus dans leur traduction anglaise ; article du Rav Ephraim Glatt (Queens Jewish Link, 31/05/2023) — résumés avec leur référence, non reproduits (une courte phrase citée au plus) ; table de vérification : tools/chnayim_mikra/sources.json",
     "« Halakha Beroura » du Rav David Yossef : le Siman 285 est paru (volume 17, Simanim 275-286, Makhon Ye'havé Daat) mais ne se lit pas en ligne ; rien n'en est cité",
 ]
 
@@ -1357,6 +1368,7 @@ NON_RETENUS = [
     "Rav Ofir Malka lui-même : aucune réponse écrite de sa main trouvée ; les quatre réponses retenues sont celles des rabbanim de son Beit Hora'a (hl5047.co.il), seules des 538 questions du site à parler de Chnayim Mikra.",
     "Michna Beroura 139 et 146 : la seule édition de Sefaria (« eu5 text ») n'a pas de licence indiquée ; elles ne sont pas citées. Ce que la Michna Beroura 146 dit de Chnayim Mikra pendant la lecture publique est rapporté par la Michna Beroura 285:14-15 et le Béour Halakha 285:5 ; la préparation du lecteur (139:3) est traitée d'après le Rema, l'Eliya Rabba et l'Aroukh haChoul'han. Le Cha'ar haTsiyoun 285 n'est pas sur Sefaria : il n'est cité que par le renvoi d'une réponse de Hidabroot.",
     "Kaf ha'Haïm 285 : quatre paragraphes non repris (2, 21, 30, 34), qui redisent ce que d'autres sources citées disent déjà.",
+    "Michné Halakhot 6:60 (Rav Menaché Klein) : ne se lit pas en ligne en accès libre (HebrewBooks, livre n° 1878, inaccessible aux outils) ; le propriétaire l'a lu lui-même et confirme, le 08/12/2026, qu'il déconseille à la femme de lire Chnayim Mikra. La Halakha 2 le rapporte sans le citer, avec l'avis contraire de Rav 'Haïm Kanievsky et de Rav Avigdor Nebenzahl (Ohel Yaakov), d'après le Queens Jewish Link (31/05/2023). Le même article rapporte encore l'avis de Rav A. Grossman (l'usage n'est pas ainsi) et le doute de Rav Yossef Chalom Elyachiv sur la récompense de longue vie pour qui n'est pas obligé : non repris.",
 ]
 
 
