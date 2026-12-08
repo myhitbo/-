@@ -38,34 +38,34 @@ Le propriétaire répond point par point. Chaque décision est notée ici, puis 
 | 20. Ouvrages cités de seconde main | Les laisser ainsi. Vérifié le 06/12/2026 : les quatre que Sefaria contient disent bien ce qui leur est prêté (Kol Bo 37 ; Ma'assé Rav 59 et 131 ; Séder haYom, Préparation du Chabbat ; Binyan Olam O.H. 30) ; les autres ne sont pas en ligne en accès libre, et chaque Halakha dit par qui ils sont rapportés | fait : Halakha 8, « le Kol Bo (qui l'écrit au nom de Rabbi Peretz) » |
 | 21. Kitsour Yalkout Yossef | La copie Torat Emet suffit : elle est publiée avec l'accord de l'ayant droit (Rav Yits'hak Yossef, licence CC BY-NC-SA) ; l'imprimé n'est pas en ligne | inchangé |
 | 22. Cours du Rav David Yossef | On s'appuie sur la traduction anglaise. Vérifié le 06/12/2026 : le cours est donné oralement, en hébreu (vidéos de Yechave Daat) ; sa seule version écrite trouvée est l'anglaise (Moreshet Maran, PDF de Halacha Yomit, sans texte hébreu) | inchangé |
-| 23. Deux commentateurs qui divergent | Donner les deux explications, chacune avec son auteur (huit contextes à compléter) | fait |
-| 24. Les deux lectures déjà données | Les garder, selon la règle du point 23 | inchangé |
+| 23. Deux commentateurs qui divergent | Donner les deux explications, chacune avec son auteur (huit contextes à compléter). Vérifié dans les livres le 08/12/2026 : Chela'h précisé (le Malbim ne contredit pas Rachi) ; la même règle appliquée à Reé (Yecha'yahou 55:3, Metsoudat David et Radak) | fait |
+| 24. Les deux lectures déjà données | Les garder, selon la règle du point 23. Vérifié le 08/12/2026 : Michpatim précisé (Metsoudat David : l'alliance de la libération) ; Chabbat Chouva nomme le Rema | fait |
 | 25. Rachi qui reprend une baraita | Citer Rachi, comme aujourd'hui | inchangé |
 | 26 et 27. Le rapprochement sans source | Garder le constat, sans dire que c'est la raison du choix | inchangé |
 | 28. Balak | Chercher une source séfarade pour la règle des Parachiot jointes | fait : le Choul'han Aroukh lui-même, O.H. 284:7 |
-| 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou » | inchangé |
-| 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | fait |
+| 29. Pin'has | Garder « pour 'Hazal, Pin'has est Eliyahou ». Vérifié le 08/12/2026 : explicite en Pirké deRabbi Eliézer 47:8 | fait : note ajoutée |
+| 30. Emor | Ajouter la réserve du Radak sur les versets que 'Hazal lisent « sans nouveauté » | fait ; précisé le 08/12/2026 : « il se peut » (« אפשר »), « certains de ces versets », Radak sur 44:27 en note |
 | 31. Ki Tissa | Dire, avec Rachi, que c'est l'Érev Rav qui a fait le veau | fait |
-| 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | fait |
-| 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | fait |
+| 32. Vayakhel | Signaler l'écart Naftali / Dan, avec un commentateur accepté | fait ; corrigé le 08/12/2026 : « fils d'une veuve, lui-même de la tribu de Naftali » |
+| 33. Pekoudei | Garder la discussion de Roch Hachana 11a, et signaler Rachi sur 8:2 | fait ; le 08/12/2026, le Targoum que cite Rachi est nommé |
 | 34. Chemini | Ajouter Sota 35a : pourquoi David a commis cette erreur | fait |
 | 35. Metsora | Garder la phrase telle quelle | inchangé |
 | 36. Terouma | Ne pas ajouter « גרים גרורים » | inchangé |
 | 37. Vaéra | Garder la phrase sur les 42 années de famine | inchangé |
 | 38. Tazria | Dire « selon le Midrach » pour « Naaman a tué A'hav » | déjà écrit ainsi |
 | 39. Chabbat haGadol | Garder la phrase sur Ta'anit 9a | inchangé |
-| 40. Kedochim chez les Edot | Dire ce que lit chaque rite | fait |
-| 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | inchangé |
+| 40. Kedochim chez les Edot | Dire ce que lit chaque rite | fait ; le 08/12/2026, note ajoutée à Amos 9 (Kaf ha'Haïm 428:52) |
+| 41. « מחר חדש » dans les contextes | Ne pas l'écrire : les versets ajoutés se voient à l'écran | corrigé le 08/12/2026 : Chekalim disait « on ne lit pas « Ma'har 'Hodech » » ; il dit « « Ma'har 'Hodech » ne la remplace pas » (Tossafot, Meguila 31a) |
 | 42. Behar | Garder le rapprochement du Séder Olam | inchangé |
 | 43. Bamidbar | Laisser de côté l'épisode de la femme de Hochéa | inchangé |
 | 44. Nasso | Retirer le compte des vingt ans « aux jours de Yifta'h » | fait |
 | 45. Kora'h | Garder « Kora'h et les siens » | inchangé |
-| 46. Massei | Donner les deux : Ta'anit 5b, puis Rachi sur Yirmeyahou 2:10 | fait |
+| 46. Massei | Donner les deux : Ta'anit 5b, puis Rachi sur Yirmeyahou 2:10 | fait ; précisé le 08/12/2026 : Rachi cite la même Guemara à l'inverse, ce n'est pas une autre explication |
 | 47. Vaèt'hanane | Écrire « Romulus, qui fonda Rome » | fait |
 | 48. Reé | Rachi veut dire : « Je rendrai à David ses bontés » | fait |
-| 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | fait |
+| 49. Vayéra | Garder entière la citation de la Metsoudat David ; ajouter Chemot Rabba 31:4 pour le créancier ; écrire « il est annoncé à Avraham » | fait ; le 08/12/2026 : le Tan'houma imprimé a bien le créancier (Michpatim 9), note ajoutée |
 | 50. Mikets | Ajouter, d'après Makot 23b, que la voix céleste est connue par tradition | fait |
-| 51. Ouziya, 'Hizkiya | Chaque contexte suit la graphie du verset qu'il cite | inchangé |
+| 51. Ouziya, 'Hizkiya | Chaque contexte suit la graphie du verset qu'il cite | fait le 08/12/2026 : Amos 9 (« Ouziya », Amos 1:1) et Balak (« 'Hizkiya », Mikha 1:1) |
 | 52. Yerov'am | Garder « Yerov'am » | inchangé |
 | 53. 'Haggaï | Écrire « 'Haggaï » (anglais : « Chaggai ») | fait |
 | 54. Éditions sous CC BY-NC | Les garder ; l'application reste non commerciale | inchangé |
@@ -171,6 +171,24 @@ Graphie des noms :
 51. **Ouziya et 'Hizkiya** (graphie de Hochéa 1:1, contexte de Bamidbar) à côté d'**Ouziyahou et 'Hizkiyahou** ailleurs : aligner ?
 52. **Yerov'am** : forme du cahier de reprise ; le texte massorétique vocalise יָרָבְעָם (« Yarov'am »).
 53. **'Hagaï** (Toledot) : « 'Haggaï » serait plus proche de חַגַּי.
+
+**Vérification dans les livres (08/12/2026), points 23 à 53.** Même méthode que pour la section B : chaque affirmation des questions et chaque phrase concernée relues dans le texte hébreu sur Sefaria (rien sur HebrewBooks) ; les 64 contextes repassent le contrôle, et leurs 1 122 citations sont relues mot pour mot à leur source.
+
+- **Conformes, rien à changer** : 23 (Tetsavé, Bo, Ki Tissa, Tazria, Emor, Vayétsé, 'Hayé Sarah), 24 (Lekh Lekha, Terouma), 25, 26, 27, 28 (Choul'han Aroukh 284:7, dans le texte du Mé'haber), 31, 34 à 39, 42 à 45, 47, 48 (pour le sens de Rachi), 50, 52 (le texte massorétique vocalise bien « יָרׇבְעָם »), 53.
+- **23, Chela'h.** Rachi (Yehochoua 2:1 : « שבתוך ימי אבל משה שלחם ») et le Malbim ne s'opposent pas : pour l'un comme pour l'autre, l'envoi précède la proclamation, faite le jour où finit le deuil (Rachi 1:10). Ce qui est propre au Malbim (2:1) : « קודם שדבר ה' אליו וקודם שהכריז ». La phrase dit : « Il les a envoyés pendant les jours de deuil de Moché ; selon une explication, c'était même avant que Hachem lui parle, quelques jours avant qu'il fasse proclamer… ».
+- **23, Reé (même règle).** Yecha'yahou 55:3 : Rachi, « שאגמול לדוד חסדיו » ; la Metsoudat David, « כמו החסדים הקיימים אשר הבטחתי לדוד שלא תופסק המלוכה מזרעו », et le Radak, « כמו שחסדי עם דוד קיימים כן תהיה בריתי עמכם קיימת ». La seconde lecture est ajoutée.
+- **24, Michpatim.** Rachi renvoie lui aussi à l'alliance entre les morceaux (« והיא היתה ברית חזקה וגמורה… (בראשית טו) ») ; la vraie différence est dans la Metsoudat David (« אשר כרתו לפני. וחוזר ומפרש שכרתו העגל ») : le veau fut coupé lors de l'alliance de la libération elle-même, conclue devant Hachem. Ajouté.
+- **24, Chabbat Chouva.** « והמנהג כסברא הראשונה » est la glose du Rema (« הגה ») : il est nommé, selon la règle du point 56.
+- **29, Pin'has.** L'identification, sous-entendue en Pirké deRabbi Eliézer 29, est explicite en 47:8 (« קרא שמו של פינחס בשמו אליה ») : note ajoutée. Le Targoum Yonatan sur Chemot 6:18 le dit aussi (« פינחס הוא אליהו »).
+- **30, Emor.** Le Radak dit « אפשר » (44:26) et parle de versets précis (44:27 : « ורז"ל פירשוהו בלא חידוש ») : « il se peut… ; 'Hazal expliquent certains de ces versets sans nouveauté », avec le Radak sur 44:27 en note.
+- **32, Vayakhel.** « הוא ממטה נפתלי » se dit de 'Hiram (Radak : « הוא היה ממטה נפתלי ואמו מבנות דן ») : « fils d'une veuve, lui-même de la tribu de Naftali ».
+- **33, Pekoudei.** La première moitié de Rachi sur 8:2 est le Targoum (« תרגם יונתן: בירחא דעתיקיא… ») : nommé dans la phrase.
+- **40, Amos 9.** « que lisent les Edot haMizra'h » était sans source : Kaf ha'Haïm 428:52 (« דבאחרי מות קורין התשפוט »).
+- **41, Chekalim.** La phrase disait qu'on ne lit pas « Ma'har 'Hodech », alors que l'application ajoute pour les Edot ses deux versets. Tossafot (Meguila 31a) demandent seulement pourquoi elle ne remplace pas la Haftara de Yehoyada : « « Ma'har 'Hodech » ne la remplace pas ». Le Choul'han Aroukh 425:2 parle d'un Roch 'Hodech de deux jours ; le Rema y permet de passer d'un passage à l'autre dans le même prophète.
+- **46, Massei.** Rachi sur Yirmeyahou 2:10 cite la même Guemara, à l'inverse (« ורבותינו אמרו (תענית ה:): כתיים עובדים למים… ») ; le Radak aussi : « cette parole de 'Hazal est aussi rapportée à l'inverse ».
+- **49, Vayéra.** La question était inexacte : le Tan'houma imprimé a le créancier (Michpatim 9 : « ולוה ברבית מיהורם בן אחאב ») ; seul le Tan'houma Buber ne l'a pas. Note ajoutée, à côté de Chemot Rabba 31:4.
+- **51.** Amos 9 cite Amos 1:1 (« עזיה ») : « Ouziya » ; Balak cite Mikha 1:1 (« יחזקיה ») : « 'Hizkiya ».
+- **Pour information, sans changement.** 37 : en Berèchit Rabba 89:9, les 42 ans sont l'avis des Rabbanan (Rabbi Yehouda : 14, Rabbi Ne'hemia : 28) ; la phrase dit « selon le Midrach ». 47 : le verset est Yecha'yahou 40:2 ; « qui fonda Rome » est la glose décidée. Bo : la Metsoudat David sur Yirmeyahou 46:27 a une troisième lecture (consoler les exilés de Bavel) ; 'Hayé Sarah : Rachi lit « אחרי אבשלום » autrement. Ni l'une ni l'autre ne touche ce que dit la phrase.
 
 ## D. Licences et forme des contextes
 

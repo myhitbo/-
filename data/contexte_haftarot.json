@@ -786,8 +786,8 @@
      ]
     },
     {
-     "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves{a}. Selon 'Hazal, c'était la femme d'Ovadia{b}{c} ; et le créancier, selon le Midrach, était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père{d}{e}.",
-     "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves{a}. According to Chazal, she was the wife of Ovadia{b}{c}; and the creditor, according to the Midrash, was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days{d}{e}.",
+     "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves{a}. Selon 'Hazal, c'était la femme d'Ovadia{b}{c} ; et le créancier, selon le Midrach, était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père{d}{e}{f}.",
+     "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves{a}. According to Chazal, she was the wife of Ovadia{b}{c}; and the creditor, according to the Midrash, was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days{d}{e}{f}.",
      "sources": [
       {
        "genre": "classique",
@@ -843,6 +843,17 @@
        "citation": "הָיָה לֹוֶה בְּנֶשֶׁךְ מִן יְהוֹרָם בֶּן אַחְאָב, מַה שֶּׁהָיָה מַסְפִּיק לַנְּבִיאִים",
        "version": "Midrash Rabbah -- TE",
        "licence": "CC-BY-NC"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Midrach Tan'houma, Michpatim 9",
+        "en": "Midrash Tanchuma, Mishpatim 9"
+       },
+       "sefaria": "Midrash Tanchuma, Mishpatim 9:1",
+       "citation": "וְהָיָה מְפַרְנֵס אֶת הַנְּבִיאִים מִנְּכָסָיו כָּל אוֹתוֹ הָרָעָב, וְלָוָה בְּרִבִּית מִיהוֹרָם בֶּן אַחְאָב",
+       "version": "Midrash Tanchuma -- Torat Emet",
+       "licence": "Public Domain"
       }
      ]
     },
@@ -8196,8 +8207,8 @@
      ]
     },
     {
-     "fr": "Amos, un éleveur de Tekoa, a prophétisé aux jours d'Ouziyahou, roi de Yehouda, et de Yerov'am fils de Yoach, roi d'Israël, deux ans avant le tremblement de terre{a} — deux ans avant qu'Ouziyahou soit frappé de Tsara'at, le jour où Yecha'yahou a prophétisé{b} ; selon la tradition, Yecha'yahou, Hochéa, Amos et Mikha ont prophétisé à la même époque{c}.",
-     "en": "Amos, a herdsman from Tekoa, prophesied in the days of Uziyahu, king of Yehuda, and of Yerovam son of Yoash, king of Israel, two years before the earthquake{a} — two years before Uziyahu was struck with Tzaraat, on the day Yeshayahu prophesied{b}; according to tradition, Yeshayahu, Hoshea, Amos and Micha prophesied in the same period{c}.",
+     "fr": "Amos, un éleveur de Tekoa, a prophétisé aux jours d'Ouziya, roi de Yehouda, et de Yerov'am fils de Yoach, roi d'Israël, deux ans avant le tremblement de terre{a} — deux ans avant qu'Ouziya soit frappé de Tsara'at, le jour où Yecha'yahou a prophétisé{b} ; selon la tradition, Yecha'yahou, Hochéa, Amos et Mikha ont prophétisé à la même époque{c}.",
+     "en": "Amos, a herdsman from Tekoa, prophesied in the days of Uziya, king of Yehuda, and of Yerovam son of Yoash, king of Israel, two years before the earthquake{a} — two years before Uziya was struck with Tzaraat, on the day Yeshayahu prophesied{b}; according to tradition, Yeshayahu, Hoshea, Amos and Micha prophesied in the same period{c}.",
      "sources": [
       {
        "genre": "classique",
@@ -10683,8 +10694,8 @@
      ]
     },
     {
-     "fr": "Mikha le Morachti a prophétisé aux jours de Yotam, d'A'haz et de 'Hizkiyahou, rois de Yehouda{a} ; selon la tradition, Yecha'yahou, Hochéa, Amos et Mikha ont prophétisé à la même époque, et les autres ont précédé Mikha{b}.",
-     "en": "Micha the Morashtite prophesied in the days of Yotam, Achaz and Chizkiyahu, kings of Yehuda{a}; according to tradition, Yeshayahu, Hoshea, Amos and Micha prophesied in the same period, and the others preceded Micha{b}.",
+     "fr": "Mikha le Morachti a prophétisé aux jours de Yotam, d'A'haz et de 'Hizkiya, rois de Yehouda{a} ; selon la tradition, Yecha'yahou, Hochéa, Amos et Mikha ont prophétisé à la même époque, et les autres ont précédé Mikha{b}.",
+     "en": "Micha the Morashtite prophesied in the days of Yotam, Achaz and Chizkiya, kings of Yehuda{a}; according to tradition, Yeshayahu, Hoshea, Amos and Micha prophesied in the same period, and the others preceded Micha{b}.",
      "sources": [
       {
        "genre": "classique",
@@ -11459,8 +11470,8 @@
      ]
     },
     {
-     "fr": "« Passez aux îles des Kittim, envoyez à Kédar : une nation a-t-elle changé ses dieux, qui pourtant ne sont pas des dieux ? Et Mon peuple a échangé sa gloire contre ce qui ne sert à rien. »{a} Selon la Guemara, les Koutiyim servent le feu et les gens de Kédar l'eau{b} ; selon une autre explication, c'est l'inverse : les Kittim servent l'eau, les gens de Kédar le feu{c} ; ils savent que l'eau éteint le feu, et ils n'ont pas changé leurs dieux. Mon peuple, lui, a commis deux maux : ils M'ont abandonné, Moi la source d'eau vive, pour des citernes fissurées{d} ; s'ils avaient échangé leur crainte contre une autre semblable, il n'y aurait là qu'un mal{e}.",
-     "en": "\"Cross over to the isles of the Kittim, send to Kedar: has a nation changed its gods, though they are no gods? And My people has exchanged its glory for what does not avail.\"{a} According to the Gemara, the Kutiyim serve fire and the people of Kedar water{b}; according to another explanation, it is the other way round: the Kittim serve water, the people of Kedar fire{c}; they know that water puts out fire, and yet they did not change their gods. My people, for its part, committed two evils: they forsook Me, the source of living water, for cracked cisterns{d}; had they exchanged their fear for another like it, there would be only one evil{e}.",
+     "fr": "« Passez aux îles des Kittim, envoyez à Kédar : une nation a-t-elle changé ses dieux, qui pourtant ne sont pas des dieux ? Et Mon peuple a échangé sa gloire contre ce qui ne sert à rien. »{a} Selon la Guemara, les Koutiyim servent le feu et les gens de Kédar l'eau{b} ; cette parole de 'Hazal est aussi rapportée à l'inverse : les Kittim servent l'eau, les gens de Kédar le feu{c} ; ils savent que l'eau éteint le feu, et ils n'ont pas changé leurs dieux. Mon peuple, lui, a commis deux maux : ils M'ont abandonné, Moi la source d'eau vive, pour des citernes fissurées{d} ; s'ils avaient échangé leur crainte contre une autre semblable, il n'y aurait là qu'un mal{e}.",
+     "en": "\"Cross over to the isles of the Kittim, send to Kedar: has a nation changed its gods, though they are no gods? And My people has exchanged its glory for what does not avail.\"{a} According to the Gemara, the Kutiyim serve fire and the people of Kedar water{b}; this teaching of Chazal is also reported the other way round: the Kittim serve water, the people of Kedar fire{c}; they know that water puts out fire, and yet they did not change their gods. My people, for its part, committed two evils: they forsook Me, the source of living water, for cracked cisterns{d}; had they exchanged their fear for another like it, there would be only one evil{e}.",
      "sources": [
       {
        "genre": "classique",
@@ -11491,7 +11502,7 @@
         "en": "Rashi on Yirmiyahu 2:10"
        },
        "sefaria": "Rashi on Jeremiah 2:10",
-       "citation": "כִּתִּיִּים עוֹבְדִים לַמַּיִם, וְקֵדָרִיִּים עוֹבְדִים לָאֵשׁ",
+       "citation": "וְרַבּוֹתֵינוּ אָמְרוּ (תענית ה:): כִּתִּיִּים עוֹבְדִים לַמַּיִם, וְקֵדָרִיִּים עוֹבְדִים לָאֵשׁ",
        "version": "Sefaria Vocalized Edition",
        "licence": "CC0"
       },
@@ -12500,8 +12511,8 @@
      ]
     },
     {
-     "fr": "La Haftara se termine par un appel : « Vous tous qui avez soif, allez vers l'eau »{a}, l'eau étant la Torah{b} ; Hachem conclura avec eux une alliance éternelle, « les bontés fidèles de David »{c} : Je rendrai à David ses bontés, la récompense des bontés que David a faites{d}.",
-     "en": "The Haftara ends with a call: \"All who are thirsty, go to the water\"{a}, the water being the Torah{b}; Hashem will make an everlasting covenant with them, \"the faithful kindnesses of David\"{c}: I will repay David for his kindnesses, the reward for the kindnesses David did{d}.",
+     "fr": "La Haftara se termine par un appel : « Vous tous qui avez soif, allez vers l'eau »{a}, l'eau étant la Torah{b} ; Hachem conclura avec eux une alliance éternelle, « les bontés fidèles de David »{c} : selon une explication, Je rendrai à David ses bontés, la récompense des bontés que David a faites{d} ; selon une autre, cette alliance durera comme durent les bontés promises à David{e}{f} : que la royauté ne cesserait pas de sa descendance{e}.",
+     "en": "The Haftara ends with a call: \"All who are thirsty, go to the water\"{a}, the water being the Torah{b}; Hashem will make an everlasting covenant with them, \"the faithful kindnesses of David\"{c}: according to one explanation, I will repay David for his kindnesses, the reward for the kindnesses David did{d}; according to another, this covenant will endure as the kindnesses promised to David endure{e}{f}: that the kingship would not cease from his descendants{e}.",
      "sources": [
       {
        "genre": "classique",
@@ -12546,6 +12557,28 @@
        "version": "Sefaria Vocalized Edition",
        "citation": "חַסְדֵי דָוִד. שֶׁאֶגְמוֹל לְדָוִד חֲסָדָיו",
        "licence": "CC0"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Metsoudat David sur Yecha'yahou 55:3",
+        "en": "Metzudat David on Yeshayahu 55:3"
+       },
+       "sefaria": "Metzudat David on Isaiah 55:3",
+       "citation": "כחסדי ר״ל יהיה כמו החסדים הקיימים אשר הבטחתי לדוד שלא תופסק המלוכה מזרעו",
+       "version": "On Your Way",
+       "licence": "Public Domain"
+      },
+      {
+       "genre": "classique",
+       "ref": {
+        "fr": "Radak sur Yecha'yahou 55:3",
+        "en": "Radak on Yeshayahu 55:3"
+       },
+       "sefaria": "Radak on Isaiah 55:3",
+       "citation": "כלומר כמו שחסדי עם דוד קיימים כן תהיה בריתי עמכם קיימת",
+       "version": "Radak on Nach",
+       "licence": "unknown"
       }
      ]
     },
@@ -14117,8 +14150,8 @@
      ]
     },
     {
-     "fr": "Quand Chabbat Chekalim tombe à Roch 'Hodech Adar, on lit tout de même cette Haftara plutôt que celle de Roch 'Hodech, car la lecture de la Torah s'est achevée par les Chekalim{a} ; et quand Roch 'Hodech Adar tombe un dimanche, on ne lit pas « Ma'har 'Hodech », car la Haftara de Yehoyada parle des Chekalim et rappelle que Roch 'Hodech Adar sera dans la semaine{b}.",
-     "en": "When Shabbat Shekalim falls on Rosh Chodesh Adar, this Haftara is still read rather than that of Rosh Chodesh, because the Torah reading ended with the Shekalim{a}; and when Rosh Chodesh Adar falls on a Sunday, \"Machar Chodesh\" is not read, because the Haftara of Yehoyada speaks of the Shekalim and recalls that Rosh Chodesh Adar will be in that week{b}.",
+     "fr": "Quand Chabbat Chekalim tombe à Roch 'Hodech Adar, on lit tout de même cette Haftara plutôt que celle de Roch 'Hodech, car la lecture de la Torah s'est achevée par les Chekalim{a} ; et quand Roch 'Hodech Adar tombe un dimanche, « Ma'har 'Hodech » ne la remplace pas, car la Haftara de Yehoyada parle des Chekalim et rappelle que Roch 'Hodech Adar sera dans la semaine{b}.",
+     "en": "When Shabbat Shekalim falls on Rosh Chodesh Adar, this Haftara is still read rather than that of Rosh Chodesh, because the Torah reading ended with the Shekalim{a}; and when Rosh Chodesh Adar falls on a Sunday, \"Machar Chodesh\" does not replace it, because the Haftara of Yehoyada speaks of the Shekalim and recalls that Rosh Chodesh Adar will be in that week{b}.",
      "sources": [
       {
        "genre": "classique",
