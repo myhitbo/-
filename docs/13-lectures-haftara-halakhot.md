@@ -224,6 +224,8 @@ Ses autres réponses sur le sujet sont en vidéo ou en enregistrement seulement 
 
 ## Contexte des Haftarot
 
+**Traduction hébraïque, en cours (09/12/2026)** : 5 contextes sur 64 (Berèchit, Noa'h, Lekh Lekha, Vayéra, 'Hayé Sarah), traduits du français par Claude, références des notes en hébreu, citations inchangées ; pas encore relus par un relecteur indépendant. L'application en hébreu montre l'hébreu quand tout le contexte est traduit, sinon l'anglais ; `node tools/contexte_haftarot.mjs` contrôle que l'hébreu appelle les mêmes notes. Restent 59 contextes, puis l'espagnol.
+
 - **Socle** : `data/contexte_haftarot.json`, le contrôle `tools/contexte_haftarot.mjs` (`--sources` relit chaque citation sur Sefaria ; `--fichier` contrôle un lot en cours de rédaction), l'encadré « Contexte de la Haftara » replié sous la Haftara de l'accueil.
 - **État au 02/12/2026 : complet.** 64 contextes, 384 phrases, 1 116 sources. Les 110 Haftarot que l'application peut afficher (origine et premier passage, tous rites confondus) ont chacune le leur.
 - **Méthode** (décision du propriétaire, 26/11/2026) : les 7 premiers contextes ont été écrits ici ; les 57 autres par plusieurs agents, en 10 lots de 5 à 7 contextes. Un rédacteur écrit le lot d'après les sources classiques lues sur Sefaria ; un relecteur indépendant relit chaque source en entier, corrige le lot et rend un rapport. Chaque lot est ensuite fusionné, les noms et les rites sont mis sous une seule graphie, et toutes les citations sont relues sur Sefaria par l'outil.

@@ -161,6 +161,14 @@ export function controle(fichier, donnees) {
       // Les notes (essai du point 56) : {a}, {b}… appellent la première, la deuxième source de la phrase. Une phrase qui
       // en porte les porte dans les deux langues, dans l'ordre, et appelle chacune de ses sources.
       const appels = ['fr', 'en'].map((langue) => [...new Set([...(ph[langue] ?? '').matchAll(/\{([a-z])\}/g)].map((m) => m[1]))].join(''));
+      // La traduction hébraïque, quand elle existe, appelle les mêmes notes.
+      if (ph.he !== undefined) {
+        const he = [...new Set([...(ph.he ?? '').matchAll(/\{([a-z])\}/g)].map((m) => m[1]))].join('');
+        if (!ph.he.trim()) dit(c, `${ou} : he vide`);
+        if (he !== appels[0]) dit(c, `${ou} : les notes diffèrent entre le français (${appels[0]}) et l'hébreu (${he})`);
+        if (/[{}]/.test(ph.he.replace(/\{[a-z]\}/g, ''))) dit(c, `${ou} (he) : accolade hors d'une note`);
+        for (const s of ph.sources ?? []) if (!s.ref?.he?.trim()) dit(c, `${ou} : référence he absente`);
+      }
       if (appels[0] || appels[1]) {
         const attendu = 'abcdefghijklmnopqrstuvwxyz'.slice(0, (ph.sources ?? []).length);
         if (appels[0] !== appels[1]) dit(c, `${ou} : les notes diffèrent entre le français (${appels[0]}) et l'anglais (${appels[1]})`);

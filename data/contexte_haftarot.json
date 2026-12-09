@@ -23,12 +23,14 @@
     {
      "fr": "La Haftara de Berèchit est prise au livre de Yecha'yahou, à partir de 42:5{a}, et les rites ne la terminent pas au même endroit : les Edot haMizra'h s'arrêtent en 42:21 ; Ashkenaz et Sfard poursuivent jusqu'en 43:10, « et après Moi il n'y en aura pas »{b}{c}.",
      "en": "The Haftara of Bereshit is taken from the book of Yeshayahu, beginning at 42:5{a}, and the rites do not end it at the same place: Edot HaMizrach stop at 42:21; Ashkenaz and Sfard continue to 43:10, \"and after Me there shall be none\"{b}{c}.",
+     "he": "הפטרת בראשית לקוחה מספר ישעיהו, מפסוק מב:ה{a}, והמנהגים אינם מסיימים אותה באותו מקום: עדות המזרח מסיימים במב:כא; אשכנז וספרד ממשיכים עד מג:י, ״ואחרי לא יהיה״{b}{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 42:5",
-        "en": "Yeshayahu 42:5"
+        "en": "Yeshayahu 42:5",
+        "he": "ישעיהו מב:ה"
        },
        "sefaria": "Isaiah 42:5",
        "citation": "כֹּֽה־אָמַ֞ר הָאֵ֣ל",
@@ -39,7 +41,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 43:10",
-        "en": "Yeshayahu 43:10"
+        "en": "Yeshayahu 43:10",
+        "he": "ישעיהו מג:י"
        },
        "sefaria": "Isaiah 43:10",
        "citation": "לְפָנַי֙ לֹא־נ֣וֹצַר אֵ֔ל וְאַחֲרַ֖י לֹ֥א יִהְיֶֽה",
@@ -50,7 +53,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 2",
        "citation": "בראשית, כה אמר האל ה' עד ואחרי לא יהיה והיא בישעיה",
@@ -62,12 +66,14 @@
     {
      "fr": "Elle s'ouvre par « Ainsi parle Dieu, Hachem, qui a créé les cieux et les a déployés, qui a étendu la terre et ce qu'elle produit »{a} ; le prophète le répète souvent parce qu'il y avait en son temps des gens aux croyances mauvaises, qui pensaient que le monde n'avait pas été créé : or Hachem l'a créé et l'a fait passer du néant à l'être{b}.",
      "en": "It opens with \"Thus says God, Hashem, who created the heavens and stretched them out, who spread out the earth and what it brings forth\"{a}; the prophet says this often because in his generation there were people of evil beliefs who thought that the world had not been created: yet Hashem created it and brought it from nothing into being{b}.",
+     "he": "היא פותחת ב״כה אמר האל ה׳ בורא השמים ונוטיהם רקע הארץ וצאצאיה״{a}; הנביא חוזר על כך פעמים רבות, כי היו בזמנו בעלי דעות רעות שחשבו שהעולם לא נברא, וה׳ בראו והוציאו מן האין אל היש{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 42:5",
-        "en": "Yeshayahu 42:5"
+        "en": "Yeshayahu 42:5",
+        "he": "ישעיהו מב:ה"
        },
        "sefaria": "Isaiah 42:5",
        "citation": "בּוֹרֵ֤א הַשָּׁמַ֙יִם֙ וְנ֣וֹטֵיהֶ֔ם רֹקַ֥ע הָאָ֖רֶץ וְצֶאֱצָאֶ֑יהָ",
@@ -78,7 +84,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 42:5",
-        "en": "Radak on Yeshayahu 42:5"
+        "en": "Radak on Yeshayahu 42:5",
+        "he": "רד״ק על ישעיהו מב:ה"
        },
        "sefaria": "Radak on Isaiah 42:5",
        "citation": "הענין הזה אמרו הנביא כמה פעמים לפי שהיו בדורו בעלי אמונה רעה שהיו מאמינים כי העולם לא נברא [...] כי השם יתעלה הוא בורא העולם ומחדשו והוא מוציאו מאין ליש",
@@ -90,12 +97,14 @@
     {
      "fr": "« Je t'ai appelé dans la justice […] et Je te donne pour alliance du peuple, pour lumière des nations »{a} : selon une explication, ces mots s'adressent à Yecha'yahou{b} ; selon une autre, ils s'adressent à Israël, la lumière étant la Torah qui sortira de Tsion{c} ; selon une troisième, ils parlent du Machia'h{d}.",
      "en": "\"I have called you in righteousness […] and I give you as a covenant of the people, as a light of the nations\"{a}: according to one explanation, these words are addressed to Yeshayahu{b}; according to another, they are addressed to Israel, the light being the Torah that will go forth from Tzion{c}; according to a third, they speak of the Mashiach{d}.",
+     "he": "״אני ה׳ קראתיך בצדק [...] ואתנך לברית עם לאור גוים״{a}: לפי פירוש אחד, הדברים נאמרים לישעיהו{b}; לפי פירוש אחר, לישראל, והאור הוא התורה שתצא מציון{c}; ולפי פירוש שלישי, הם מדברים על המשיח{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 42:6",
-        "en": "Yeshayahu 42:6"
+        "en": "Yeshayahu 42:6",
+        "he": "ישעיהו מב:ו"
        },
        "sefaria": "Isaiah 42:6",
        "citation": "קְרָאתִ֥יךָֽ בְצֶ֖דֶק וְאַחְזֵ֣ק בְּיָדֶ֑ךָ וְאֶצָּרְךָ֗ וְאֶתֶּנְךָ֛ לִבְרִ֥ית עָ֖ם לְא֥וֹר גּוֹיִֽם",
@@ -106,7 +115,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 42:6",
-        "en": "Rashi on Yeshayahu 42:6"
+        "en": "Rashi on Yeshayahu 42:6",
+        "he": "רש״י על ישעיהו מב:ו"
        },
        "sefaria": "Rashi on Isaiah 42:6",
        "citation": "לִישַׁעְיָה הוּא אוֹמֵר",
@@ -117,7 +127,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 42:6",
-        "en": "Radak on Yeshayahu 42:6"
+        "en": "Radak on Yeshayahu 42:6",
+        "he": "רד״ק על ישעיהו מב:ו"
        },
        "sefaria": "Radak on Isaiah 42:6",
        "citation": "אומר לישראל [...] והאור הוא התורה שתצא להם מציון",
@@ -128,7 +139,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Metsoudat David sur Yecha'yahou 42:6",
-        "en": "Metzudat David on Yeshayahu 42:6"
+        "en": "Metzudat David on Yeshayahu 42:6",
+        "he": "מצודת דוד על ישעיהו מב:ו"
        },
        "sefaria": "Metzudat David on Isaiah 42:6",
        "citation": "על המשיח יאמר",
@@ -140,12 +152,14 @@
     {
      "fr": "La partie que lisent tous les rites se termine par « Il a voulu, pour Sa justice, rendre la Torah grande et glorieuse »{a} ; Rabbi 'Hanania ben Akachia en apprend que le Saint béni soit-Il a voulu donner du mérite à Israël, c'est pourquoi Il lui a donné beaucoup de Torah et de Mitsvot{b}.",
      "en": "The part read by all the rites ends with \"He desired, for the sake of His righteousness, to make the Torah great and glorious\"{a}; Rabbi Chananya ben Akashya learns from it that the Holy One, blessed be He, wished to give merit to Israel, which is why He gave them much Torah and many Mitzvot{b}.",
+     "he": "החלק שקוראים כל המנהגים מסתיים ב״ה׳ חפץ למען צדקו יגדיל תורה ויאדיר״{a}; ממנו לומד רבי חנניא בן עקשיא שרצה הקב״ה לזכות את ישראל, לפיכך הרבה להם תורה ומצוות{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 42:21",
-        "en": "Yeshayahu 42:21"
+        "en": "Yeshayahu 42:21",
+        "he": "ישעיהו מב:כא"
        },
        "sefaria": "Isaiah 42:21",
        "citation": "חָפֵ֖ץ לְמַ֣עַן צִדְק֑וֹ יַגְדִּ֥יל תּוֹרָ֖ה וְיַאְדִּֽיר",
@@ -156,7 +170,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Makot 23b",
-        "en": "Makkot 23b"
+        "en": "Makkot 23b",
+        "he": "מכות כג ע״ב"
        },
        "sefaria": "Makkot 23b:3",
        "citation": "רָצָה הַקָּדוֹשׁ בָּרוּךְ הוּא לְזַכּוֹת אֶת יִשְׂרָאֵל, לְפִיכָךְ הִרְבָּה לָהֶם תּוֹרָה וּמִצְוֹת",
@@ -168,12 +183,14 @@
     {
      "fr": "Yecha'yahou, fils d'Amots, a prophétisé aux jours d'Ouziyahou, de Yotam, d'A'haz et de 'Hizkiyahou, rois de Yehouda{a} ; selon la tradition de 'Hazal, Amots et le roi Amatsia étaient frères{b}.",
      "en": "Yeshayahu, son of Amotz, prophesied in the days of Uziyahu, Yotam, Achaz and Chizkiyahu, kings of Yehuda{a}; according to the tradition of Chazal, Amotz and King Amatzya were brothers{b}.",
+     "he": "ישעיהו בן אמוץ ניבא בימי עוזיהו, יותם, אחז ויחזקיהו, מלכי יהודה{a}; ומסורת חז״ל היא שאמוץ ואמציה המלך אחים היו{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 1:1",
-        "en": "Yeshayahu 1:1"
+        "en": "Yeshayahu 1:1",
+        "he": "ישעיהו א:א"
        },
        "sefaria": "Isaiah 1:1",
        "citation": "חֲזוֹן֙ יְשַֽׁעְיָ֣הוּ בֶן־אָמ֔וֹץ [...] בִּימֵ֨י עֻזִּיָּ֧הוּ יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖הוּ מַלְכֵ֥י יְהוּדָֽה",
@@ -184,7 +201,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 1:1",
-        "en": "Rashi on Yeshayahu 1:1"
+        "en": "Rashi on Yeshayahu 1:1",
+        "he": "רש״י על ישעיהו א:א"
        },
        "sefaria": "Rashi on Isaiah 1:1",
        "citation": "דָּבָר זֶה מָסֹרֶת בְּיָדֵינוּ מֵאֲבוֹתֵינוּ: אָמוֹץ וַאֲמַצְיָה מֶלֶךְ יְהוּדָה אַחִים הָיוּ",
@@ -196,12 +214,14 @@
     {
      "fr": "La Paracha raconte la création des cieux et de la terre{a}, puis celle de l'homme, à qui Hachem insuffle une âme de vie{b} ; la Haftara parle de Celui qui a créé les cieux et « qui donne une âme au peuple » qui habite la terre{c}, et l'on y lit ce sixième jour de la Création{d} ; la règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{e}.",
      "en": "The Parasha tells of the creation of the heavens and the earth{a}, then of man, into whom Hashem breathes a soul of life{b}; the Haftara speaks of the One who created the heavens and \"who gives a soul to the people\" who dwell on the earth{c}, and one reads in it that sixth day of Creation{d}; the rule is to read from the Prophets a passage similar to the Torah reading{e}.",
+     "he": "הפרשה מספרת על בריאת השמים והארץ{a}, ואחר כך על בריאת האדם, שה׳ נפח בו נשמת חיים{b}; ההפטרה מדברת על בורא השמים, ״נתן נשמה לעם״ היושב על הארץ{c}, וזה היה ביום השישי לבריאה{d}; והכלל הוא להפטיר בנביאים מעין מה שקראו בתורה{e}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 1:1",
-        "en": "Bereshit 1:1"
+        "en": "Bereshit 1:1",
+        "he": "בראשית א:א"
        },
        "sefaria": "Genesis 1:1",
        "citation": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ",
@@ -212,7 +232,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 2:7",
-        "en": "Bereshit 2:7"
+        "en": "Bereshit 2:7",
+        "he": "בראשית ב:ז"
        },
        "sefaria": "Genesis 2:7",
        "citation": "וַיִּפַּ֥ח בְּאַפָּ֖יו נִשְׁמַ֣ת חַיִּ֑ים",
@@ -223,7 +244,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 42:5",
-        "en": "Yeshayahu 42:5"
+        "en": "Yeshayahu 42:5",
+        "he": "ישעיהו מב:ה"
        },
        "sefaria": "Isaiah 42:5",
        "citation": "נֹתֵ֤ן נְשָׁמָה֙ לָעָ֣ם עָלֶ֔יהָ",
@@ -234,7 +256,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 42:5",
-        "en": "Radak on Yeshayahu 42:5"
+        "en": "Radak on Yeshayahu 42:5",
+        "he": "רד״ק על ישעיהו מב:ה"
        },
        "sefaria": "Radak on Isaiah 42:5",
        "citation": "וזה היה ביום הששי שברא האדם ונפח בו נשמה כמו שאמר ויפח באפיו נשמת חיים",
@@ -245,7 +268,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rambam, Hilkhot Tefila 13:3",
-        "en": "Rambam, Hilchot Tefillah 13:3"
+        "en": "Rambam, Hilchot Tefillah 13:3",
+        "he": "רמב״ם, הלכות תפילה יג:ג"
        },
        "sefaria": "Mishneh Torah, Prayer and the Priestly Blessing 13:3",
        "citation": "וּמַפְטִירִין בְּכָל שַׁבָּת וְשַׁבָּת בַּנָּבִיא מֵעֵין שֶׁקָּרָא בַּתּוֹרָה",
@@ -269,12 +293,14 @@
     {
      "fr": "La Haftara de Noa'h est prise au livre de Yecha'yahou, chapitre 54{a}, et les rites ne la terminent pas au même endroit : les Edot haMizra'h lisent les versets 1 à 10 ; Ashkenaz et Sfard poursuivent jusqu'en 55:5, « au Saint d'Israël, car Il t'a glorifiée »{b}{c}.",
      "en": "The Haftara of Noach is taken from the book of Yeshayahu, chapter 54{a}, and the rites do not end it at the same place: Edot HaMizrach read verses 1 to 10; Ashkenaz and Sfard continue to 55:5, \"to the Holy One of Israel, for He has glorified you\"{b}{c}.",
+     "he": "הפטרת נח לקוחה מספר ישעיהו, פרק נד{a}, והמנהגים אינם מסיימים אותה באותו מקום: עדות המזרח קוראים את פסוקים א–י; אשכנז וספרד ממשיכים עד נה:ה, ״ולקדוש ישראל כי פארך״{b}{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 54:1",
-        "en": "Yeshayahu 54:1"
+        "en": "Yeshayahu 54:1",
+        "he": "ישעיהו נד:א"
        },
        "sefaria": "Isaiah 54:1",
        "citation": "רָנִּ֥י עֲקָרָ֖ה לֹ֣א יָלָ֑דָה",
@@ -285,7 +311,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 55:5",
-        "en": "Yeshayahu 55:5"
+        "en": "Yeshayahu 55:5",
+        "he": "ישעיהו נה:ה"
        },
        "sefaria": "Isaiah 55:5",
        "citation": "וְלִקְד֥וֹשׁ יִשְׂרָאֵ֖ל כִּ֥י פֵאֲרָֽךְ",
@@ -296,7 +323,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 3",
        "citation": "תולדות נח, רני עקרה עד ולקדוש ישראל כי פארך והיא בישעיה",
@@ -308,12 +336,14 @@
     {
      "fr": "« Chante, stérile, qui n'as pas enfanté » : c'est Jérusalem, qui était comme une femme sans enfant{a} ; bien qu'elle soit restée longtemps désolée, ses enfants seront nombreux{b}.",
      "en": "\"Sing, barren one, who did not give birth\": this is Jerusalem, which was like a woman without children{a}; although she remained desolate for a long time, her children will be many{b}.",
+     "he": "״רני עקרה לא ילדה״: זו ירושלים, שהייתה כאישה שאין לה ילדים{a}; אף על פי שהייתה שוממה זמן רב, יהיו בניה רבים{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 54:1",
-        "en": "Rashi on Yeshayahu 54:1"
+        "en": "Rashi on Yeshayahu 54:1",
+        "he": "רש״י על ישעיהו נד:א"
        },
        "sefaria": "Rashi on Isaiah 54:1",
        "citation": "יְרוּשָׁלַיִם, אֲשֶׁר הָיְתָה כְּלֹא יָלָדָה",
@@ -324,7 +354,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 54:1",
-        "en": "Radak on Yeshayahu 54:1"
+        "en": "Radak on Yeshayahu 54:1",
+        "he": "רד״ק על ישעיהו נד:א"
        },
        "sefaria": "Radak on Isaiah 54:1",
        "citation": "אע\"פ שהיתה ירושלם ימים רבים שוממה רבים יהיו בניה",
@@ -336,12 +367,14 @@
     {
      "fr": "« Pour un court instant Je t'ai abandonnée, et avec une grande miséricorde Je te rassemblerai »{a} : tous les jours de l'exil, si longs soient-ils, compteront comme un court instant face à la miséricorde du rassemblement{b} ; et si les montagnes s'écartent, Sa bonté ne s'écartera pas d'elle, ni Son alliance de paix{c}.",
      "en": "\"For a brief moment I forsook you, and with great mercy I will gather you\"{a}: all the days of exile, however long, will count as a brief moment against the mercy of the ingathering{b}; and though the mountains depart, His kindness will not depart from her, nor His covenant of peace{c}.",
+     "he": "״ברגע קטן עזבתיך וברחמים גדולים אקבצך״{a}: כל ימי הגלות, ארוכים ככל שיהיו, ייחשבו כרגע קטן לעומת רחמי הקיבוץ{b}; ואם ההרים ימושו, חסדו לא ימוש ממנה, וברית שלומו לא תמוט{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 54:7",
-        "en": "Yeshayahu 54:7"
+        "en": "Yeshayahu 54:7",
+        "he": "ישעיהו נד:ז"
        },
        "sefaria": "Isaiah 54:7",
        "citation": "בְּרֶ֥גַע קָטֹ֖ן עֲזַבְתִּ֑יךְ וּבְרַחֲמִ֥ים גְּדֹלִ֖ים אֲקַבְּצֵֽךְ",
@@ -352,7 +385,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 54:7",
-        "en": "Radak on Yeshayahu 54:7"
+        "en": "Radak on Yeshayahu 54:7",
+        "he": "רד״ק על ישעיהו נד:ז"
        },
        "sefaria": "Radak on Isaiah 54:7",
        "citation": "אף על פי שארכו ימי הגלות כולם יהיו נחשבים כרגע קטן כנגד הרחמים שיהיו גדולים כשאקבצך",
@@ -363,7 +397,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 54:10",
-        "en": "Yeshayahu 54:10"
+        "en": "Yeshayahu 54:10",
+        "he": "ישעיהו נד:י"
        },
        "sefaria": "Isaiah 54:10",
        "citation": "כִּ֤י הֶֽהָרִים֙ יָמ֔וּשׁוּ וְהַגְּבָע֖וֹת תְּמוּטֶ֑נָה וְחַסְדִּ֞י מֵאִתֵּ֣ךְ לֹֽא־יָמ֗וּשׁ וּבְרִ֤ית שְׁלוֹמִי֙ לֹ֣א תָמ֔וּט",
@@ -375,12 +410,14 @@
     {
      "fr": "« Ceci est pour Moi comme les eaux de Noa'h : comme J'ai juré que les eaux de Noa'h ne passeraient plus sur la terre, ainsi J'ai juré de ne plus M'irriter contre toi »{a} ; comme ces eaux ne reviendront plus, il n'y aura plus d'exil pour toi{b} ; et dans la Guemara, Rabbi Elazar enseigne que « non » est un serment, ce que la Guemara prouve par ce verset joint à celui du déluge, « les eaux ne deviendront plus un déluge »{c}.",
      "en": "\"This is to Me as the waters of Noach: as I swore that the waters of Noach would no more pass over the earth, so I have sworn not to be angry with you\"{a}; as those waters will not return, so there will be no more exile for you{b}; and in the Gemara, Rabbi Elazar teaches that \"no\" is an oath, which the Gemara proves from this verse together with the verse of the flood, \"the waters shall no more become a flood\"{c}.",
+     "he": "״כי מי נח זאת לי אשר נשבעתי מעבר מי נח עוד על הארץ כן נשבעתי מקצף עליך״{a}; כשם שהמים האלה לא ישובו עוד, כך לא תהיה לך עוד גלות{b}; ובגמרא מלמד רבי אלעזר ש״לא״ הוא שבועה, והגמרא מוכיחה זאת מפסוק זה יחד עם פסוק המבול, ״ולא יהיה עוד המים למבול״{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 54:9",
-        "en": "Yeshayahu 54:9"
+        "en": "Yeshayahu 54:9",
+        "he": "ישעיהו נד:ט"
        },
        "sefaria": "Isaiah 54:9",
        "citation": "כִּי־מֵ֥י נֹ֙חַ֙ זֹ֣את לִ֔י אֲשֶׁ֣ר נִשְׁבַּ֗עְתִּי מֵעֲבֹ֥ר מֵי־נֹ֛חַ ע֖וֹד עַל־הָאָ֑רֶץ כֵּ֥ן נִשְׁבַּ֛עְתִּי מִקְּצֹ֥ף עָלַ֖יִךְ",
@@ -391,7 +428,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 54:9",
-        "en": "Radak on Yeshayahu 54:9"
+        "en": "Radak on Yeshayahu 54:9",
+        "he": "רד״ק על ישעיהו נד:ט"
        },
        "sefaria": "Radak on Isaiah 54:9",
        "citation": "זאת הגלות והשביה היא לך כמו מי נח כמו שהם לא יהיו עוד כן לא יהיה לך גלות עוד",
@@ -402,7 +440,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Chevouot 36a",
-        "en": "Shevuot 36a"
+        "en": "Shevuot 36a",
+        "he": "שבועות לו ע״א"
        },
        "sefaria": "Shevuot 36a:13",
        "citation": "אָמַר רַבִּי אֶלְעָזָר: ״לָאו״ – שְׁבוּעָה [...] דִּכְתִיב: ״וְלֹא יִהְיֶה עוֹד הַמַּיִם לְמַבּוּל״, וּכְתִיב: ״כִּי מֵי נֹחַ זֹאת לִי אֲשֶׁר נִשְׁבַּעְתִּי״",
@@ -414,12 +453,14 @@
     {
      "fr": "Dans la Paracha, après le déluge, Hachem établit Son alliance : toute chair ne sera plus retranchée par les eaux du déluge, et il n'y aura plus de déluge pour détruire la terre{a} ; la Haftara rappelle ce serment, « les eaux de Noa'h »{b} ; la règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{c}.",
      "en": "In the Parasha, after the flood, Hashem establishes His covenant: all flesh will no more be cut off by the waters of the flood, and there will be no more flood to destroy the earth{a}; the Haftara recalls this oath, \"the waters of Noach\"{b}; the rule is to read from the Prophets a passage similar to the Torah reading{c}.",
+     "he": "בפרשה, אחרי המבול, מקים ה׳ את בריתו: לא ייכרת כל בשר עוד ממי המבול, ולא יהיה עוד מבול לשחת הארץ{a}; ההפטרה מזכירה את השבועה הזאת, ״מי נח״{b}; והכלל הוא להפטיר בנביאים מעין מה שקראו בתורה{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 9:11",
-        "en": "Bereshit 9:11"
+        "en": "Bereshit 9:11",
+        "he": "בראשית ט:יא"
        },
        "sefaria": "Genesis 9:11",
        "citation": "וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ",
@@ -430,7 +471,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 54:9",
-        "en": "Yeshayahu 54:9"
+        "en": "Yeshayahu 54:9",
+        "he": "ישעיהו נד:ט"
        },
        "sefaria": "Isaiah 54:9",
        "citation": "כִּי־מֵ֥י נֹ֙חַ֙ זֹ֣את לִ֔י",
@@ -441,7 +483,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rambam, Hilkhot Tefila 13:3",
-        "en": "Rambam, Hilchot Tefillah 13:3"
+        "en": "Rambam, Hilchot Tefillah 13:3",
+        "he": "רמב״ם, הלכות תפילה יג:ג"
        },
        "sefaria": "Mishneh Torah, Prayer and the Priestly Blessing 13:3",
        "citation": "וּמַפְטִירִין בְּכָל שַׁבָּת וְשַׁבָּת בַּנָּבִיא מֵעֵין שֶׁקָּרָא בַּתּוֹרָה",
@@ -453,12 +496,14 @@
     {
      "fr": "Le même début, « Chante, stérile », est aussi donné pour Ki Tetsé{a}, et compte parmi les sept Haftarot de consolation{b}.",
      "en": "The same opening, \"Sing, barren one\", is also given for Ki Tetze{a}, and counts among the seven Haftarot of consolation{b}.",
+     "he": "אותה פתיחה, ״רני עקרה״, נקבעה גם לכי תצא{a}, והיא מן שבע ההפטרות של נחמה{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 51",
        "citation": "כי תצא למלחמה, רני עקרה לא ילדה",
@@ -469,7 +514,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Choul'han Aroukh, Ora'h 'Haïm 428:8",
-        "en": "Shulchan Aruch, Orach Chaim 428:8"
+        "en": "Shulchan Aruch, Orach Chaim 428:8",
+        "he": "שולחן ערוך, אורח חיים תכח:ח"
        },
        "sefaria": "Shulchan Arukh, Orach Chayim 428:8",
        "citation": "שבע דנחמתא נחמו ותאמר ציון עניה סוערה אנכי רני עקרה קומי אורי שוש אשיש",
@@ -492,12 +538,14 @@
     {
      "fr": "La Haftara de Lekh Lekha{a}, la même dans tous les rites, est prise au livre de Yecha'yahou, de 40:27 à 41:16 ; elle s'ouvre par « Pourquoi dis-tu, Yaakov, et parles-tu, Israël : ma voie est cachée »{b} : le prophète s'adresse à Israël en exil, qui dit, à cause de la longueur de l'exil, que Hachem ne veille plus sur lui{c}.",
      "en": "The Haftara of Lech Lecha{a}, the same in all the rites, is taken from the book of Yeshayahu, from 40:27 to 41:16; it opens with \"Why do you say, Yaakov, and speak, Israel: my way is hidden\"{b}: the prophet addresses Israel in exile, who says, because of the length of the exile, that Hashem no longer watches over him{c}.",
+     "he": "הפטרת לך לך{a}, השווה בכל המנהגים, לקוחה מספר ישעיהו, ממ:כז עד מא:טז; היא פותחת ב״למה תאמר יעקב ותדבר ישראל נסתרה דרכי״{b}: הנביא מדבר אל ישראל בגלות, האומרים, מפני אורך הגלות, שה׳ אינו משגיח עוד עליהם{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 4",
        "citation": "לך לך, למה תאמר יעקב עד בקדוש ישראל תתהלל והיא בישעיה",
@@ -508,7 +556,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 40:27",
-        "en": "Yeshayahu 40:27"
+        "en": "Yeshayahu 40:27",
+        "he": "ישעיהו מ:כז"
        },
        "sefaria": "Isaiah 40:27",
        "citation": "לָ֤מָּה תֹאמַר֙ יַֽעֲקֹ֔ב וּתְדַבֵּ֖ר יִשְׂרָאֵ֑ל נִסְתְּרָ֤ה דַרְכִּי֙",
@@ -519,7 +568,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 40:27",
-        "en": "Radak on Yeshayahu 40:27"
+        "en": "Radak on Yeshayahu 40:27",
+        "he": "רד״ק על ישעיהו מ:כז"
        },
        "sefaria": "Radak on Isaiah 40:27",
        "citation": "אומר כנגד ישראל שהם בגלות למה תאמר זה כי בעבור אורך הגלות תאמר כי נסתרה דרכך מה' ולא ישגיח עליך",
@@ -531,12 +581,14 @@
     {
      "fr": "Le prophète répond : le Dieu éternel ne se lasse ni ne se fatigue, Il donne de la force à celui qui est las, et ceux qui espèrent en Hachem renouvellent leur force, ils prennent leur essor comme les aigles{a}.",
      "en": "The prophet answers: the everlasting God does not tire or grow weary, He gives strength to the weary, and those who hope in Hashem renew their strength, they soar on wings like eagles{a}.",
+     "he": "הנביא משיב: אלהי עולם לא ייעף ולא ייגע, נותן ליעף כח, וקוי ה׳ יחליפו כח, יעלו אבר כנשרים{a}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 40:28-31",
-        "en": "Yeshayahu 40:28-31"
+        "en": "Yeshayahu 40:28-31",
+        "he": "ישעיהו מ:כח–לא"
        },
        "sefaria": "Isaiah 40:28-31",
        "citation": "לֹ֥א יִיעַ֖ף וְלֹ֣א יִיגָ֑ע [...] נֹתֵ֥ן לַיָּעֵ֖ף כֹּ֑חַ [...] יַחֲלִ֣יפוּ כֹ֔חַ יַעֲל֥וּ אֵ֖בֶר כַּנְּשָׁרִ֑ים",
@@ -548,12 +600,14 @@
     {
      "fr": "« Qui a suscité de l'Orient celui que la justice appelle à chacun de ses pas ? »{a} : selon une explication, c'est Avraham, que Hachem a fait venir d'Aram, à l'Orient, et la justice qu'il faisait l'accompagnait partout où il allait{b} ; partout où il passait, il proclamait la justice et la vérité{c} ; selon une autre, ce verset parle du roi Machia'h, qui viendra de l'Orient{d}.",
      "en": "\"Who has roused from the East the one whom righteousness calls at his every step?\"{a}: according to one explanation, this is Avraham, whom Hashem brought from Aram, in the East, and the righteousness he did accompanied him wherever he went{b}; wherever he passed, he proclaimed righteousness and truth{c}; according to another, this verse speaks of the King Mashiach, who will come from the East{d}.",
+     "he": "״מי העיר ממזרח צדק יקראהו לרגלו״{a}: לפי פירוש אחד, זה אברהם, שהביאו ה׳ מארם שבמזרח, והצדק שעשה הלך עמו בכל מקום שהלך{b}; בכל מקום שעבר בו קרא צדק ואמת{c}; ולפי פירוש אחר, הפסוק מדבר על המלך המשיח, שיבוא מן המזרח{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 41:2",
-        "en": "Yeshayahu 41:2"
+        "en": "Yeshayahu 41:2",
+        "he": "ישעיהו מא:ב"
        },
        "sefaria": "Isaiah 41:2",
        "citation": "מִ֤י הֵעִיר֙ מִמִּזְרָ֔ח צֶ֖דֶק יִקְרָאֵ֣הוּ לְרַגְל֑וֹ",
@@ -564,7 +618,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 41:2",
-        "en": "Rashi on Yeshayahu 41:2"
+        "en": "Rashi on Yeshayahu 41:2",
+        "he": "רש״י על ישעיהו מא:ב"
        },
        "sefaria": "Rashi on Isaiah 41:2",
        "citation": "מִי הֵעִיר אֶת אַבְרָהָם לַהֲבִיאוֹ מֵאֲרָם, שֶׁהִיא בַּמִּזְרָח, וְצֶדֶק שֶׁהָיָה עוֹשֶׂה, הִיא הָיְתָה לִקְרַאת רַגְלָיו בְּכָל אֲשֶׁר הָלַךְ",
@@ -575,7 +630,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 41:2",
-        "en": "Radak on Yeshayahu 41:2"
+        "en": "Radak on Yeshayahu 41:2",
+        "he": "רד״ק על ישעיהו מא:ב"
        },
        "sefaria": "Radak on Isaiah 41:2",
        "citation": "בכל מקום שהיה רגלו שם היה קורא צדק ואמת",
@@ -586,7 +642,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Malbim sur Yecha'yahou 41:2",
-        "en": "Malbim on Yeshayahu 41:2"
+        "en": "Malbim on Yeshayahu 41:2",
+        "he": "מלבי״ם על ישעיהו מא:ב"
        },
        "sefaria": "Malbim on Isaiah 41:2",
        "citation": "המלך המשיח שיבא מארץ המזרח",
@@ -598,12 +655,14 @@
     {
      "fr": "« Il livre devant lui des nations et lui soumet des rois »{a} : ce sont les quatre rois, Kedorla'omer et ceux qui étaient avec lui, qu'Avraham a poursuivis avec trois cent dix-huit hommes{b} ; selon 'Hazal, Eliezer raconte qu'alors, dans le camp d'Avraham, la poussière qu'ils lançaient devenait des épées, et la paille des flèches{c}.",
      "en": "\"He gives nations before him and makes him rule over kings\"{a}: these are the four kings, Kedorlaomer and those who were with him, whom Avraham pursued with three hundred and eighteen men{b}; according to Chazal, Eliezer recounts that then, in Avraham's camp, the dust they threw became swords, and the straw arrows{c}.",
+     "he": "״יתן לפניו גוים ומלכים ירד״{a}: אלה ארבעת המלכים, כדרלעמר ואשר אתו, שרדף אחריהם אברהם בשלוש מאות ושמונה עשר איש{b}; ולפי חז״ל, אליעזר מספר שאז, במחנה אברהם, העפר שזרקו נעשה חרבות, והקש חצים{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 41:2",
-        "en": "Yeshayahu 41:2"
+        "en": "Yeshayahu 41:2",
+        "he": "ישעיהו מא:ב"
        },
        "sefaria": "Isaiah 41:2",
        "citation": "יִתֵּ֨ן לְפָנָ֤יו גּוֹיִם֙ וּמְלָכִ֣ים יַ֔רְדְּ יִתֵּ֤ן כֶּֽעָפָר֙ חַרְבּ֔וֹ כְּקַ֥שׁ נִדָּ֖ף קַשְׁתּֽוֹ",
@@ -614,7 +673,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 41:2",
-        "en": "Radak on Yeshayahu 41:2"
+        "en": "Radak on Yeshayahu 41:2",
+        "he": "רד״ק על ישעיהו מא:ב"
        },
        "sefaria": "Radak on Isaiah 41:2",
        "citation": "והם ארבעה מלכים כדרלעומר והמלכים אשר אתו רדפם אברהם בשלש מאות ושמנה עשר איש",
@@ -625,7 +685,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Sanhédrin 108b",
-        "en": "Sanhedrin 108b"
+        "en": "Sanhedrin 108b",
+        "he": "סנהדרין קח ע״ב"
        },
        "sefaria": "Sanhedrin 108b:21",
        "citation": "וַהֲוָה שָׁדֵינַן עַפְרָא וְהָווּ חַרְבֵי, גִּילֵי וְהָווּ גִּירֵי",
@@ -637,12 +698,14 @@
     {
      "fr": "« Et toi, Israël, Mon serviteur, Yaakov que J'ai choisi, descendance d'Avraham qui M'aimait »{a} : Avraham ne M'a pas connu par la réprimande et l'enseignement de ses pères, mais par amour{b} ; il M'a aimé et s'est attaché à Moi, et il est sorti du milieu des idolâtres{c}.",
      "en": "\"And you, Israel, My servant, Yaakov whom I have chosen, seed of Avraham who loved Me\"{a}: Avraham did not come to know Me through the rebuke and teaching of his fathers, but through love{b}; he loved Me and cleaved to Me, and he came out from among idol worshippers{c}.",
+     "he": "״ואתה ישראל עבדי יעקב אשר בחרתיך זרע אברהם אהבי״{a}: אברהם לא הכירני מתוך תוכחה ולימוד של אבותיו, אלא מאהבה{b}; הוא אהבני ודבק בי, ויצא מבין עובדי עבודה זרה{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Yecha'yahou 41:8",
-        "en": "Yeshayahu 41:8"
+        "en": "Yeshayahu 41:8",
+        "he": "ישעיהו מא:ח"
        },
        "sefaria": "Isaiah 41:8",
        "citation": "וְאַתָּה֙ יִשְׂרָאֵ֣ל עַבְדִּ֔י יַעֲקֹ֖ב אֲשֶׁ֣ר בְּחַרְתִּ֑יךָ זֶ֖רַע אַבְרָהָ֥ם אֹהֲבִֽי",
@@ -653,7 +716,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 41:8",
-        "en": "Rashi on Yeshayahu 41:8"
+        "en": "Rashi on Yeshayahu 41:8",
+        "he": "רש״י על ישעיהו מא:ח"
        },
        "sefaria": "Rashi on Isaiah 41:8",
        "citation": "שֶׁלֹּא הִכִּירָנִי מִתּוֹךְ תּוֹכָחָה וְלִמּוּד אֲבוֹתָיו, אֶלָּא מִתּוֹךְ אַהֲבָה",
@@ -664,7 +728,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Yecha'yahou 41:8",
-        "en": "Radak on Yeshayahu 41:8"
+        "en": "Radak on Yeshayahu 41:8",
+        "he": "רד״ק על ישעיהו מא:ח"
        },
        "sefaria": "Radak on Isaiah 41:8",
        "citation": "זרע אברהם אוהבי שאהבני ודבק בי ויצא מתוך עובדי פסילים ואלילים",
@@ -676,12 +741,14 @@
     {
      "fr": "La Paracha raconte comment Hachem dit à Avram de quitter sa terre{a}, puis sa victoire sur les quatre rois{b}{c} ; la Haftara parle de celui que Hachem a suscité de l'Orient et à qui Il a livré des rois, Avraham selon une explication{d} ; la règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{e}.",
      "en": "The Parasha tells how Hashem told Avram to leave his land{a}, then of his victory over the four kings{b}{c}; the Haftara speaks of the one whom Hashem roused from the East and to whom He delivered kings, Avraham according to one explanation{d}; the rule is to read from the Prophets a passage similar to the Torah reading{e}.",
+     "he": "הפרשה מספרת איך אמר ה׳ לאברם ללכת מארצו{a}, ואחר כך את נצחונו על ארבעת המלכים{b}{c}; ההפטרה מדברת על מי שה׳ העירו ממזרח ונתן לפניו מלכים, אברהם לפי פירוש אחד{d}; והכלל הוא להפטיר בנביאים מעין מה שקראו בתורה{e}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 12:1",
-        "en": "Bereshit 12:1"
+        "en": "Bereshit 12:1",
+        "he": "בראשית יב:א"
        },
        "sefaria": "Genesis 12:1",
        "citation": "לֶךְ־לְךָ֛ מֵאַרְצְךָ֥ וּמִמּֽוֹלַדְתְּךָ֖ וּמִבֵּ֣ית אָבִ֑יךָ",
@@ -692,7 +759,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 14:9",
-        "en": "Bereshit 14:9"
+        "en": "Bereshit 14:9",
+        "he": "בראשית יד:ט"
        },
        "sefaria": "Genesis 14:9",
        "citation": "אַרְבָּעָ֥ה מְלָכִ֖ים אֶת־הַחֲמִשָּֽׁה",
@@ -703,7 +771,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 14:15",
-        "en": "Bereshit 14:15"
+        "en": "Bereshit 14:15",
+        "he": "בראשית יד:טו"
        },
        "sefaria": "Genesis 14:15",
        "citation": "וַיַּכֵּ֑ם וַֽיִּרְדְּפֵם֙ עַד־חוֹבָ֔ה",
@@ -714,7 +783,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Yecha'yahou 41:2",
-        "en": "Rashi on Yeshayahu 41:2"
+        "en": "Rashi on Yeshayahu 41:2",
+        "he": "רש״י על ישעיהו מא:ב"
        },
        "sefaria": "Rashi on Isaiah 41:2",
        "citation": "הוּא נָתַן לְפָנָיו אַרְבָּעָה מְלָכִים וַחֲיָלוֹתֵיהֶם",
@@ -725,7 +795,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rambam, Hilkhot Tefila 13:3",
-        "en": "Rambam, Hilchot Tefillah 13:3"
+        "en": "Rambam, Hilchot Tefillah 13:3",
+        "he": "רמב״ם, הלכות תפילה יג:ג"
        },
        "sefaria": "Mishneh Torah, Prayer and the Priestly Blessing 13:3",
        "citation": "וּמַפְטִירִין בְּכָל שַׁבָּת וְשַׁבָּת בַּנָּבִיא מֵעֵין שֶׁקָּרָא בַּתּוֹרָה",
@@ -749,12 +820,14 @@
     {
      "fr": "La Haftara de Vayéra est prise au livre de Melakhim II, au chapitre 4, et les rites ne la terminent pas au même endroit : les Edot haMizra'h s'arrêtent au verset 23, quand la femme de Chounem, qui veut aller trouver le prophète, répond seulement « Paix » à son mari{a} ; Ashkenaz et Sfard lisent jusqu'au verset 37, « elle prit son fils et sortit »{b}{c}.",
      "en": "The Haftara of Vayera is taken from the book of Melachim II, chapter 4, and the rites do not end it at the same place: Edot HaMizrach stop at verse 23, when the woman of Shunem, who wishes to go to the prophet, answers her husband only \"Peace\"{a}; Ashkenaz and Sfard read to verse 37, \"she took up her son and went out\"{b}{c}.",
+     "he": "הפטרת וירא לקוחה מספר מלכים ב, פרק ד, והמנהגים אינם מסיימים אותה באותו מקום: עדות המזרח מסיימים בפסוק כג, כשהשונמית, הרוצה ללכת אל הנביא, עונה לבעלה רק ״שלום״{a}; אשכנז וספרד קוראים עד פסוק לז, ״ותשא את בנה ותצא״{b}{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:23",
-        "en": "Melachim II 4:23"
+        "en": "Melachim II 4:23",
+        "he": "מלכים ב ד:כג"
        },
        "sefaria": "II Kings 4:23",
        "citation": "לֹֽא־חֹ֖דֶשׁ וְלֹ֣א שַׁבָּ֑ת וַתֹּ֖אמֶר שָׁלֽוֹם",
@@ -765,7 +838,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:37",
-        "en": "Melachim II 4:37"
+        "en": "Melachim II 4:37",
+        "he": "מלכים ב ד:לז"
        },
        "sefaria": "II Kings 4:37",
        "citation": "וַתִּשָּׂ֥א אֶת־בְּנָ֖הּ וַתֵּצֵֽא",
@@ -776,7 +850,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 5",
        "citation": "וירא אליו, ואשה אחת מנשי בני הנביאי' עד ותשא את בנה ותצא והיא במלכים",
@@ -788,12 +863,14 @@
     {
      "fr": "Une femme d'entre les femmes des fils des prophètes crie vers Elicha : son mari, qui craignait Hachem, est mort, et le créancier vient prendre ses deux enfants comme esclaves{a}. Selon 'Hazal, c'était la femme d'Ovadia{b}{c} ; et le créancier, selon le Midrach, était Yehoram fils d'A'hav, qui lui avait prêté à intérêt de quoi nourrir les prophètes aux jours de son père{d}{e}{f}.",
      "en": "A woman from among the wives of the sons of the prophets cries out to Elisha: her husband, who feared Hashem, has died, and the creditor is coming to take her two children as slaves{a}. According to Chazal, she was the wife of Ovadia{b}{c}; and the creditor, according to the Midrash, was Yehoram son of Achav, who had lent him at interest what he used to feed the prophets in his father's days{d}{e}{f}.",
+     "he": "אישה מנשי בני הנביאים צועקת אל אלישע: בעלה, שהיה ירא את ה׳, מת, והנושה בא לקחת את שני ילדיה לעבדים{a}. לפי חז״ל, הייתה זו אשת עובדיה{b}{c}; והנושה, לפי המדרש, היה יהורם בן אחאב, שהלווה לו בריבית כדי לכלכל את הנביאים בימי אביו{d}{e}{f}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:1",
-        "en": "Melachim II 4:1"
+        "en": "Melachim II 4:1",
+        "he": "מלכים ב ד:א"
        },
        "sefaria": "II Kings 4:1",
        "citation": "צָעֲקָ֨ה אֶל־אֱלִישָׁ֜ע לֵאמֹ֗ר עַבְדְּךָ֤ אִישִׁי֙ מֵ֔ת [...] וְהַ֨נֹּשֶׁ֔ה בָּ֗א לָקַ֜חַת אֶת־שְׁנֵ֧י יְלָדַ֛י ל֖וֹ לַעֲבָדִֽים",
@@ -804,7 +881,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Midrach Tan'houma, Ki Tissa 5",
-        "en": "Midrash Tanchuma, Ki Tisa 5"
+        "en": "Midrash Tanchuma, Ki Tisa 5",
+        "he": "מדרש תנחומא, כי תשא ה"
        },
        "sefaria": "Midrash Tanchuma, Ki Tisa 5",
        "citation": "אִלּוּלֵי זְכוּת אִשְׁתּוֹ שֶׁל עוֹבַדְיָהוּ, כְּבָר כָּלוּ יִשְׂרָאֵל בְּאוֹתָהּ שָׁעָה, וְאִשָּׁה אַחַת מִנְּשֵׁי בְנֵי הַנְּבִיאִים צָעֲקָה אֶל אֱלִישָׁע",
@@ -815,7 +893,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Metsoudat David sur Melakhim II 4:1",
-        "en": "Metzudat David on Melachim II 4:1"
+        "en": "Metzudat David on Melachim II 4:1",
+        "he": "מצודת דוד על מלכים ב ד:א"
        },
        "sefaria": "Metzudat David on II Kings 4:1",
        "citation": "אמרו רבותינו ז״ל (זוהר חדש רות פב ב) שהיתה אשת עובדיה",
@@ -826,7 +905,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Melakhim II 4:1",
-        "en": "Rashi on Melachim II 4:1"
+        "en": "Rashi on Melachim II 4:1",
+        "he": "רש״י על מלכים ב ד:א"
        },
        "sefaria": "Rashi on II Kings 4:1",
        "citation": "אשת עובדיה היתה [...] הוא יהורם בן אחאב, שהיה מלווהו ברבית מה שזן את הנביאים בימי אביו, במדרש רבי תנחומא",
@@ -837,7 +917,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Chemot Rabba 31:4",
-        "en": "Shemot Rabbah 31:4"
+        "en": "Shemot Rabbah 31:4",
+        "he": "שמות רבה לא:ד"
        },
        "sefaria": "Shemot Rabbah 31:4",
        "citation": "הָיָה לֹוֶה בְּנֶשֶׁךְ מִן יְהוֹרָם בֶּן אַחְאָב, מַה שֶּׁהָיָה מַסְפִּיק לַנְּבִיאִים",
@@ -848,7 +929,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Midrach Tan'houma, Michpatim 9",
-        "en": "Midrash Tanchuma, Mishpatim 9"
+        "en": "Midrash Tanchuma, Mishpatim 9",
+        "he": "מדרש תנחומא, משפטים ט"
        },
        "sefaria": "Midrash Tanchuma, Mishpatim 9:1",
        "citation": "וְהָיָה מְפַרְנֵס אֶת הַנְּבִיאִים מִנְּכָסָיו כָּל אוֹתוֹ הָרָעָב, וְלָוָה בְּרִבִּית מִיהוֹרָם בֶּן אַחְאָב",
@@ -860,12 +942,14 @@
     {
      "fr": "Elle n'a plus dans la maison qu'une fiole d'huile : sur la parole d'Elicha, elle emprunte des récipients vides, et l'huile coule jusqu'à ce qu'il n'y ait plus de récipient ; elle vend l'huile, paie sa dette et vit du reste avec ses fils{a}.",
      "en": "She has nothing left in the house but a jug of oil: at Elisha's word, she borrows empty vessels, and the oil flows until there is no vessel left; she sells the oil, pays her debt and lives on the rest with her sons{a}.",
+     "he": "אין לה בבית אלא אסוך שמן: על פי דבר אלישע היא שואלת כלים ריקים, והשמן זורם עד שאין עוד כלי; היא מוכרת את השמן, משלמת את חובה, וחיה בנותר עם בניה{a}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:2-7",
-        "en": "Melachim II 4:2-7"
+        "en": "Melachim II 4:2-7",
+        "he": "מלכים ב ד:ב–ז"
        },
        "sefaria": "II Kings 4:2-7",
        "citation": "אֵ֣ין לְשִׁפְחָתְךָ֥ כֹל֙ בַּבַּ֔יִת כִּ֖י אִם־אָס֥וּךְ שָֽׁמֶן [...] כֵּלִ֥ים רֵקִ֖ים אַל־תַּמְעִֽיטִי [...] אֵ֥ין ע֖וֹד כֶּ֑לִי וַֽיַּעֲמֹ֖ד הַשָּֽׁמֶן [...] לְכִי֙ מִכְרִ֣י אֶת־הַשֶּׁ֔מֶן",
@@ -877,12 +961,14 @@
     {
      "fr": "À Chounem, une femme importante reçoit Elicha à sa table et dit à son mari : « C'est un saint homme de Dieu » ; ils lui préparent une petite chambre haute{a}. D'où le savait-elle ? Rav et Chemouel en donnent chacun une raison ; selon l'un, elle n'avait jamais vu une mouche passer sur la table d'Elicha{b}. La Guemara en apprend que la femme reconnaît les invités mieux que l'homme{c}.",
      "en": "In Shunem, a prominent woman receives Elisha at her table and tells her husband: \"He is a holy man of God\"; they prepare a small upper room for him{a}. How did she know? Rav and Shmuel each give a reason; according to one, she never saw a fly pass over his table{b}. The Gemara learns from this that a woman recognizes guests better than a man{c}.",
+     "he": "בשונם, אישה גדולה מארחת את אלישע על שולחנה ואומרת לבעלה: ״איש אלהים קדוש הוא״; הם מכינים לו עליית קיר קטנה{a}. מניין ידעה? רב ושמואל נותנים כל אחד טעם; לפי אחד מהם, מעולם לא ראתה זבוב עובר על שולחנו{b}. הגמרא לומדת מכאן שהאישה מכירה באורחים יותר מן האיש{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:8-10",
-        "en": "Melachim II 4:8-10"
+        "en": "Melachim II 4:8-10",
+        "he": "מלכים ב ד:ח–י"
        },
        "sefaria": "II Kings 4:8-10",
        "citation": "וַיַּעֲבֹ֧ר אֱלִישָׁ֣ע אֶל־שׁוּנֵ֗ם וְשָׁם֙ אִשָּׁ֣ה גְדוֹלָ֔ה [...] כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים קָד֣וֹשׁ ה֑וּא [...] נַֽעֲשֶׂה־נָּ֤א עֲלִיַּת־קִיר֙ קְטַנָּ֔ה",
@@ -893,7 +979,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berakhot 10b",
-        "en": "Berachot 10b"
+        "en": "Berachot 10b",
+        "he": "ברכות י ע״ב"
        },
        "sefaria": "Berakhot 10b:23",
        "citation": "״קָדוֹשׁ הוּא״: מְנָא יָדְעָה? רַב וּשְׁמוּאֵל. חַד אָמַר: שֶׁלֹּא רָאֲתָה זְבוּב עוֹבֵר עַל שֻׁלְחָנוֹ",
@@ -904,7 +991,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berakhot 10b",
-        "en": "Berachot 10b"
+        "en": "Berachot 10b",
+        "he": "ברכות י ע״ב"
        },
        "sefaria": "Berakhot 10b:22",
        "citation": "מִכָּאן שֶׁהָאִשָּׁה מַכֶּרֶת בְּאוֹרְחִין יוֹתֵר מִן הָאִישׁ",
@@ -916,12 +1004,14 @@
     {
      "fr": "Elle n'a pas de fils et son mari est âgé ; Elicha lui annonce : « À ce moment, au temps où l'on revit, tu embrasseras un fils », et elle demande qu'il ne la déçoive pas{a} : qu'il ne lui donne qu'un fils qui vive{b}. L'enfant grandit, puis meurt un jour sur les genoux de sa mère{c} ; dans la suite que lisent Ashkenaz et Sfard, Elicha ferme la porte, prie et s'étend sur l'enfant, qui ouvre les yeux{d}.",
      "en": "She has no son and her husband is old; Elisha announces to her: \"At this season, when the time comes round, you will embrace a son\", and she asks him not to disappoint her{a}: that he give her only a son who will live{b}. The child grows up, then one day dies on his mother's knees{c}; in the continuation read by Ashkenaz and Sfard, Elisha shuts the door, prays and stretches himself over the child, who opens his eyes{d}.",
+     "he": "אין לה בן ובעלה זקן; אלישע מבשר לה: ״למועד הזה כעת חיה את חבקת בן״, והיא מבקשת שלא יכזב בשפחתו{a}: שלא יתן לה אלא בן שיחיה{b}. הילד גדל, ויום אחד מת על ברכי אמו{c}; בהמשך שקוראים אשכנז וספרד, אלישע סוגר את הדלת, מתפלל ונשכב על הילד, והוא פוקח את עיניו{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:14-16",
-        "en": "Melachim II 4:14-16"
+        "en": "Melachim II 4:14-16",
+        "he": "מלכים ב ד:יד–טז"
        },
        "sefaria": "II Kings 4:14-16",
        "citation": "אֲבָ֛ל בֵּ֥ן אֵֽין־לָ֖הּ וְאִישָׁ֥הּ זָקֵֽן [...] לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה [...] אַל־תְּכַזֵּ֖ב בְּשִׁפְחָתֶֽךָ",
@@ -932,7 +1022,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Melakhim II 4:16",
-        "en": "Rashi on Melachim II 4:16"
+        "en": "Rashi on Melachim II 4:16",
+        "he": "רש״י על מלכים ב ד:טז"
        },
        "sefaria": "Rashi on II Kings 4:16",
        "citation": "יש בידך לבקש רחמים וינתן לי בן, אך בבקשה ממך אל תתן לי אלא בן של קיימא",
@@ -943,7 +1034,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:18-20",
-        "en": "Melachim II 4:18-20"
+        "en": "Melachim II 4:18-20",
+        "he": "מלכים ב ד:יח–כ"
        },
        "sefaria": "II Kings 4:18-20",
        "citation": "וַיִּגְדַּ֖ל הַיָּ֑לֶד [...] וַיֵּ֧שֶׁב עַל־בִּרְכֶּ֛יהָ עַד־הַֽצָּהֳרַ֖יִם וַיָּמֹֽת",
@@ -954,7 +1046,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:33-35",
-        "en": "Melachim II 4:33-35"
+        "en": "Melachim II 4:33-35",
+        "he": "מלכים ב ד:לג–לה"
        },
        "sefaria": "II Kings 4:33-35",
        "citation": "וַיִּסְגֹּ֥ר הַדֶּ֖לֶת בְּעַ֣ד שְׁנֵיהֶ֑ם וַיִּתְפַּלֵּ֖ל [...] וַיִּפְקַ֥ח הַנַּ֖עַר אֶת־עֵינָֽיו",
@@ -966,12 +1059,14 @@
     {
      "fr": "Dans la Paracha, il est annoncé à Avraham que Sarah aura un fils : « Au temps fixé Je reviendrai vers toi, au temps où l'on revit, et Sarah aura un fils »{a} ; Elicha reprend les mots « au temps où l'on revit »{b}. Une différence : à Avraham il a été dit « et Sarah aura un fils », Elicha dit « tu embrasseras un fils », ce qui ne promettait pas que l'enfant vivrait longtemps{c}. La règle est de lire dans les Prophètes un passage proche de la lecture de la Torah{d}.",
      "en": "In the Parasha, it is announced to Avraham that Sarah will have a son: \"At the appointed time I will return to you, when the time comes round, and Sarah will have a son\"{a}; Elisha takes up the words \"when the time comes round\"{b}. One difference: to Avraham it was said \"and Sarah will have a son\", Elisha says \"you will embrace a son\", which did not promise that the child would live long{c}. The rule is to read from the Prophets a passage similar to the Torah reading{d}.",
+     "he": "בפרשה מתבשר אברהם ששרה תלד בן: ״למועד אשוב אליך כעת חיה ולשרה בן״{a}; אלישע חוזר על המילים ״כעת חיה״{b}. ויש הבדל: לאברהם נאמר ״ולשרה בן״, ואלישע אומר ״את חבקת בן״, ואין בזה הבטחה שהילד יאריך ימים{c}. והכלל הוא להפטיר בנביאים מעין מה שקראו בתורה{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 18:14",
-        "en": "Bereshit 18:14"
+        "en": "Bereshit 18:14",
+        "he": "בראשית יח:יד"
        },
        "sefaria": "Genesis 18:14",
        "citation": "לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן",
@@ -982,7 +1077,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim II 4:16",
-        "en": "Melachim II 4:16"
+        "en": "Melachim II 4:16",
+        "he": "מלכים ב ד:טז"
        },
        "sefaria": "II Kings 4:16",
        "citation": "לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה",
@@ -993,7 +1089,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Malbim sur Melakhim II 4:16",
-        "en": "Malbim on Melachim II 4:16"
+        "en": "Malbim on Melachim II 4:16",
+        "he": "מלבי״ם על מלכים ב ד:טז"
        },
        "sefaria": "Malbim on II Kings 4:16",
        "citation": "שזה מורה רק שתחבוק אותו לא שיאריך ימים [...] כי היה לו לומר ולך בן",
@@ -1004,7 +1101,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rambam, Hilkhot Tefila 13:3",
-        "en": "Rambam, Hilchot Tefillah 13:3"
+        "en": "Rambam, Hilchot Tefillah 13:3",
+        "he": "רמב״ם, הלכות תפילה יג:ג"
        },
        "sefaria": "Mishneh Torah, Prayer and the Priestly Blessing 13:3",
        "citation": "וּמַפְטִירִין בְּכָל שַׁבָּת וְשַׁבָּת בַּנָּבִיא מֵעֵין שֶׁקָּרָא בַּתּוֹרָה",
@@ -1027,12 +1125,14 @@
     {
      "fr": "La Haftara s'ouvre sur le roi David devenu vieux, « avancé en jours » : on le couvrait de vêtements sans qu'il se réchauffe, et l'on trouva pour le servir Avichag haChounamit{a} ; il avait alors soixante-dix ans, car il avait trente ans quand il devint roi et régna quarante ans{b}.",
      "en": "The Haftara opens with King David grown old, \"advanced in days\": they covered him with garments but he did not grow warm, and they found Avishag HaShunamit to attend him{a}; he was then seventy years old, for he was thirty when he became king and reigned forty years{b}.",
+     "he": "ההפטרה פותחת בדוד המלך שזקן, ״בא בימים״: כיסוהו בבגדים ולא יחם לו, ומצאו לשרתו את אבישג השונמית{a}; הוא היה אז בן שבעים, כי בן שלושים היה במלכו וארבעים שנה מלך{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim I 1:1-3",
-        "en": "Melachim I 1:1-3"
+        "en": "Melachim I 1:1-3",
+        "he": "מלכים א א:א–ג"
        },
        "sefaria": "I Kings 1:1-3",
        "citation": "וְהַמֶּ֤לֶךְ דָּוִד֙ זָקֵ֔ן בָּ֖א בַּיָּמִ֑ים וַיְכַסֻּ֙הוּ֙ בַּבְּגָדִ֔ים וְלֹ֥א יִחַ֖ם לֽוֹ [...] וַֽיִּמְצְא֗וּ אֶת־אֲבִישַׁג֙ הַשּׁ֣וּנַמִּ֔ית",
@@ -1043,7 +1143,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Melakhim I 1:1",
-        "en": "Radak on Melachim I 1:1"
+        "en": "Radak on Melachim I 1:1",
+        "he": "רד״ק על מלכים א א:א"
        },
        "sefaria": "Radak on I Kings 1:1",
        "citation": "בן שבעים שנה היה שהרי בן שלשים היה במלכו וארבעים שנה מלך",
@@ -1055,12 +1156,14 @@
     {
      "fr": "Adoniya, fils de 'Haguit, s'élève en disant « c'est moi qui régnerai » et se donne chars, cavaliers et cinquante coureurs ; son père ne l'avait jamais contrarié{a}, et l'on en apprend que celui qui retient la réprimande envers son fils le mène à la mort{b}. Selon une explication, Adoniya, né juste après Avchalom, était alors l'aîné des frères, car Amnon, Daniel et Avchalom étaient morts, et il pensait pour cela avoir droit à la royauté{c} ; une autre dit seulement que Daniel était peut-être mort, bien que sa mort ne soit pas écrite{d}.",
      "en": "Adoniya, son of Chagit, exalts himself, saying \"I will reign\", and provides himself with chariots, horsemen and fifty runners; his father had never upset him{a}, and from this it is learned that whoever withholds rebuke from his son brings him to death{b}. According to one explanation, Adoniya, born right after Avshalom, was now the eldest of the brothers, for Amnon, Daniel and Avshalom had died, and for this reason he thought he had a right to the kingship{c}; another says only that Daniel had perhaps died, although his death is not recorded{d}.",
+     "he": "אדניה בן חגית מתנשא לאמר ״אני אמלך״, ועושה לו רכב ופרשים וחמישים איש רצים לפניו; ואביו לא עצבו מימיו{a}, ומכאן שהמונע תוכחה מבנו מביאו לידי מיתה{b}. לפי פירוש אחד, אדניה, שנולד מיד אחרי אבשלום, היה אז הבכור שבאחים, כי אמנון, דניאל ואבשלום מתו, ולכן חשב שהמלוכה ראויה לו{c}; ופירוש אחר אומר רק שאולי מת דניאל, אף שמיתתו אינה כתובה{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim I 1:5-6",
-        "en": "Melachim I 1:5-6"
+        "en": "Melachim I 1:5-6",
+        "he": "מלכים א א:ה–ו"
        },
        "sefaria": "I Kings 1:5-6",
        "citation": "וַאֲדֹנִיָּ֧ה בֶן־חַגִּ֛ית מִתְנַשֵּׂ֥א לֵאמֹ֖ר אֲנִ֣י אֶמְלֹ֑ךְ וַיַּ֣עַשׂ ל֗וֹ רֶ֚כֶב וּפָ֣רָשִׁ֔ים וַחֲמִשִּׁ֥ים אִ֖ישׁ רָצִ֥ים לְפָנָֽיו [...] וְלֹֽא־עֲצָב֨וֹ אָבִ֤יו מִיָּמָיו֙",
@@ -1071,7 +1174,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Melakhim I 1:6",
-        "en": "Rashi on Melachim I 1:6"
+        "en": "Rashi on Melachim I 1:6",
+        "he": "רש״י על מלכים א א:ו"
        },
        "sefaria": "Rashi on I Kings 1:6",
        "citation": "לא הכעיסו, למדך שהמונע תוכחה מבנו, מביאו לידי מיתה",
@@ -1082,7 +1186,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Metsoudat David sur Melakhim I 1:6",
-        "en": "Metzudat David on Melachim I 1:6"
+        "en": "Metzudat David on Melachim I 1:6",
+        "he": "מצודת דוד על מלכים א א:ו"
        },
        "sefaria": "Metzudat David on I Kings 1:6",
        "citation": "אמו ילדה אותו מיד אחר שנולד אבשלום, ואם כן היה עתה גדול האחים, כי אמנון ודניאל ואבשלום הגדולים ממנו כבר מתו",
@@ -1093,7 +1198,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Melakhim I 1:6",
-        "en": "Radak on Melachim I 1:6"
+        "en": "Radak on Melachim I 1:6",
+        "he": "רד״ק על מלכים א א:ו"
        },
        "sefaria": "Radak on I Kings 1:6",
        "citation": "ואולי דניאל שהיה משנהו מת אף על פי שלא נכתבה מיתתו",
@@ -1105,12 +1211,14 @@
     {
      "fr": "Natan le prophète, qui avait prophétisé à David que Chlomo régnerait{a}, conseille à Bat-Chéva, mère de Chlomo, d'aller rappeler au roi son serment, « Chlomo ton fils régnera après moi » ; pendant qu'elle parle encore au roi, il viendra après elle compléter ses paroles{b}.",
      "en": "Natan the prophet, who had prophesied to David that Shlomo would reign{a}, advises Bat-Sheva, Shlomo's mother, to go and remind the king of his oath, \"Shlomo your son shall reign after me\"; while she is still speaking with the king, he will come in after her and complete her words{b}.",
+     "he": "נתן הנביא, שניבא לדוד ששלמה ימלוך{a}, מייעץ לבת שבע, אם שלמה, ללכת ולהזכיר למלך את שבועתו, ״שלמה בנך ימלך אחרי״; ובעודה מדברת עם המלך, יבוא אחריה וימלא את דבריה{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Melakhim I 1:8",
-        "en": "Rashi on Melachim I 1:8"
+        "en": "Rashi on Melachim I 1:8",
+        "he": "רש״י על מלכים א א:ח"
        },
        "sefaria": "Rashi on I Kings 1:8",
        "citation": "ונתן הנביא. שנבא לדוד ששלמה ימלוך",
@@ -1121,7 +1229,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim I 1:11-14",
-        "en": "Melachim I 1:11-14"
+        "en": "Melachim I 1:11-14",
+        "he": "מלכים א א:יא–יד"
        },
        "sefaria": "I Kings 1:11-14",
        "citation": "וַיֹּ֣אמֶר נָתָ֗ן אֶל־בַּת־שֶׁ֤בַע אֵם־שְׁלֹמֹה֙ [...] כִּֽי־שְׁלֹמֹ֤ה בְנֵךְ֙ יִמְלֹ֣ךְ אַחֲרַ֔י [...] וַאֲנִי֙ אָב֣וֹא אַחֲרַ֔יִךְ וּמִלֵּאתִ֖י אֶת־דְּבָרָֽיִךְ",
@@ -1133,12 +1242,14 @@
     {
      "fr": "David jure que Chlomo régnera après lui et siégera sur son trône, et qu'il le fera ce jour même ; Bat-Chéva se prosterne et dit : « Que vive mon seigneur le roi David à jamais »{a} — d'une vie de l'âme dans le monde à venir, car en ce monde il était proche de la mort{b}.",
      "en": "David swears that Shlomo will reign after him and sit on his throne, and that he will do so this very day; Bat-Sheva bows down and says: \"May my lord King David live forever\"{a} — a life of the soul in the World to Come, for in this world he was close to death{b}.",
+     "he": "דוד נשבע ששלמה ימלוך אחריו וישב על כסאו, ושכן יעשה ביום הזה; בת שבע משתחווה ואומרת: ״יחי אדני המלך דוד לעלם״{a} — חיי הנפש בעולם הבא, כי בעולם הזה היה קרוב למות{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Melakhim I 1:30-31",
-        "en": "Melachim I 1:30-31"
+        "en": "Melachim I 1:30-31",
+        "he": "מלכים א א:ל–לא"
        },
        "sefaria": "I Kings 1:30-31",
        "citation": "כִּֽי־שְׁלֹמֹ֤ה בְנֵךְ֙ יִמְלֹ֣ךְ אַחֲרַ֔י וְה֛וּא יֵשֵׁ֥ב עַל־כִּסְאִ֖י תַּחְתָּ֑י כִּ֛י כֵּ֥ן אֶעֱשֶׂ֖ה הַיּ֥וֹם הַזֶּֽה [...] יְחִ֗י אֲדֹנִ֛י הַמֶּ֥לֶךְ דָּוִ֖ד לְעֹלָֽם",
@@ -1149,7 +1260,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Melakhim I 1:31",
-        "en": "Radak on Melachim I 1:31"
+        "en": "Radak on Melachim I 1:31",
+        "he": "רד״ק על מלכים א א:לא"
        },
        "sefaria": "Radak on I Kings 1:31",
        "citation": "פי' חיי נפש לעולם הבא, כי בעולם הזה קרוב היה למיתה",
@@ -1161,12 +1273,14 @@
     {
      "fr": "Selon la Guemara, c'est Yirmeyahou qui a écrit le livre des Melakhim, avec son propre livre et les Kinot{a}.",
      "en": "According to the Gemara, it was Yirmiyahu who wrote the book of Melachim, together with his own book and Kinot{a}.",
+     "he": "לפי הגמרא, ירמיהו כתב את ספר מלכים, עם ספרו ועם קינות{a}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Baba Batra 15a",
-        "en": "Bava Batra 15a"
+        "en": "Bava Batra 15a",
+        "he": "בבא בתרא טו ע״א"
        },
        "sefaria": "Bava Batra 15a:2",
        "citation": "יִרְמְיָה כָּתַב סִפְרוֹ וְסֵפֶר מְלָכִים וְקִינוֹת",
@@ -1178,12 +1292,14 @@
     {
      "fr": "La Paracha dit « Avraham était vieux, avancé en jours »{a}, la Haftara « le roi David était vieux, avancé en jours »{b} ; sur le verset de la Paracha, le Midrach compte trois hommes couronnés de vieillesse et de jours : Avraham, Yehochoua et David{c}. C'est à ce verset que commence la Haftara de 'Hayé Sarah{d}.",
      "en": "The Parasha says \"Avraham was old, advanced in days\"{a}, the Haftara \"King David was old, advanced in days\"{b}; on the verse of the Parasha, the Midrash counts three men crowned with old age and with days: Avraham, Yehoshua and David{c}. The Haftara of Chayei Sara begins with this verse{d}.",
+     "he": "הפרשה אומרת ״ואברהם זקן בא בימים״{a}, וההפטרה ״והמלך דוד זקן בא בימים״{b}; על פסוק הפרשה מונה המדרש שלושה שהוכתרו בזקנה ובימים: אברהם, יהושע ודוד{c}. בפסוק זה מתחילה הפטרת חיי שרה{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 24:1",
-        "en": "Bereshit 24:1"
+        "en": "Bereshit 24:1",
+        "he": "בראשית כד:א"
        },
        "sefaria": "Genesis 24:1",
        "citation": "וְאַבְרָהָ֣ם זָקֵ֔ן בָּ֖א בַּיָּמִ֑ים",
@@ -1194,7 +1310,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Melakhim I 1:1",
-        "en": "Melachim I 1:1"
+        "en": "Melachim I 1:1",
+        "he": "מלכים א א:א"
        },
        "sefaria": "I Kings 1:1",
        "citation": "וְהַמֶּ֤לֶךְ דָּוִד֙ זָקֵ֔ן בָּ֖א בַּיָּמִ֑ים",
@@ -1205,7 +1322,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit Rabba 59:6",
-        "en": "Bereshit Rabbah 59:6"
+        "en": "Bereshit Rabbah 59:6",
+        "he": "בראשית רבה נט:ו"
        },
        "sefaria": "Bereishit Rabbah 59:6",
        "citation": "שְׁלשָׁה נִכְתָּרִים בְּזִקְנָה וּבְיָמִים [...] אַבְרָהָם, יְהוֹשֻׁעַ וְדָוִד",
@@ -1216,7 +1334,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 6",
        "citation": "ויהיו חיי שרה, והמלך דוד זקן",

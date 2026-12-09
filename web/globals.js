@@ -562,9 +562,10 @@
   function contexte(h) {
     const C = lue('contexte'); if (!C || !h || !h.premier) return null;
     const c = C.contextes.find(x => x.occasions.indexOf(h.origine) >= 0 && x.passages.indexOf(h.premier) >= 0); if (!c) return null;
-    const lg = ['en', 'es', 'he'].indexOf(get('lang')) >= 0 ? 'en' : 'fr';
+    /* L'hébreu quand tout le contexte est traduit ; sinon l'anglais (hébreu, espagnol) ou le français. */
+    const L = get('lang'), lg = L === 'he' && c.phrases.every(ph => ph.he) ? 'he' : ['en', 'es', 'he'].indexOf(L) >= 0 ? 'en' : 'fr';
     return c.phrases.map(ph => { const sg = segments(ph[lg]), notes = sg.some(g => g.sup);
-      return { text: sg.map(g => g.t).join(''), segs: sg, notes, lang: lg, sources: ph.sources.map((s, k) => ({ ref: s.ref[lg], citation: s.citation || '', hasCitation: !!s.citation, note: notes ? LETTRES[k] : '',
+      return { text: sg.map(g => g.t).join(''), segs: sg, notes, lang: lg, sources: ph.sources.map((s, k) => ({ ref: s.ref[lg] || s.ref.en, citation: s.citation || '', hasCitation: !!s.citation, note: notes ? LETTRES[k] : '',
         lien: s.genre === 'classique' ? 'https://www.sefaria.org/' + encodeURI(s.sefaria.replace(/ /g, '_')) + '?lang=he' : s.url })) }; });
   }
   /* La Haftara : le Maftir d'un Chabbat spécial s'il y en a un, puis la Haftara ; chaque verset une fois */
