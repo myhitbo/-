@@ -180,6 +180,12 @@
     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
     "note": "Ajouté le 08/12/2026 pour la Halakha 2 : l'article rapporte les décisionnaires ashkénazes sur la lecture des femmes ; le Michné Halakhot 6:60 qu'il cite a été lu par le propriétaire (voir NON_RETENUS)."
    },
+   "yd": {
+    "titre": "Ye'havé Da'at, Rav Ovadia Yossef (חלק ז׳, סימן נ״ד : « אופן קריאת שנים מקרא ואחד תרגום »)",
+    "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+    "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+    "note": "Ajouté le 09/12/2026 : le propriétaire a photographié le Siman ; chaque courte citation a été relue mot à mot sur les photos (agrandies). Livre imprimé : --verifie ne peut pas le relire."
+   },
    "ryd": {
     "titre": "Rav David Yossef, Richon leTsion, auteur de « Halakha Beroura » : cours hebdomadaire (השיעור השבועי)",
     "edition": "traduction anglaise publiée sur halachayomit.co.il/he/pdf/",
@@ -1833,6 +1839,16 @@
      "citation": "לא יקרא אחד מקרא ואח\"כ תרגום ואח\"כ מקרא אלא שנים מקרא וא' תרגום"
     },
     {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "ומ״מ עדיף לקרוא המקרא פעמיים תחלה, ואחר כך התרגום"
+    },
+    {
      "source": "kh",
      "reference": "Kaf ha’Haïm 285:15",
      "reference_he": "כף החיים רפ״ה, אות ט״ו",
@@ -2030,6 +2046,36 @@
      "nature": "paraphrase avec référence (œuvre protégée)",
      "citation": "ומכל מקום אין זה מעכב להלכה",
      "passage_resume": "הנה על פי דברי רבינו האר\"י [...] מקום אין זה מעכב להלכה"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "ואמנם לכתחלה ראוי לקרוא הפרשה פסוק פסוק עם התרגום שלו"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "אולם מי שקשה עליו לעשות כן, יוכל לסמוך על מהרש״ל"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "שיקרא כל הפרשה כולה שתי פעמים, ואחר כך יקרא כל התרגום של הפרשה"
     },
     {
      "source": "hid",
@@ -2893,6 +2939,26 @@
      "passage_resume": "אף מי שאינו מבין כל כך [...] וגם פירוש רש\"י על הפרשה."
     },
     {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "שיש להקפיד לקרוא דוקא תרגום אונקלוס, לפי שניתן מסיני"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "לפיכך גם מי שאינו מבין שפת התרגום עליו לקרוא שנים מקרא ואחד תרגום"
+    },
+    {
      "source": "hy",
      "reference": "Halacha Yomit n° 1659 (questions-réponses publiées sous l’article, en 2018)",
      "reference_he": "הלכה יומית, ״שניים מקרא ואחד תרגום״, שאלות ותשובות שנתפרסמו תחת המאמר, תשע״ט (תשובות מערכת האתר), halachayomit.co.il (HalachaID=1659)",
@@ -3620,6 +3686,26 @@
      "licence": "CC BY-NC-SA 2.5, licence publique de Torat Emet (toratemetfreeware.com/contents/copyrights2.html, lu le 26/11/2026) ; crédit « הרב יצחק יוסף שליט״א »",
      "lu_via": "livre_yalkut_yosef_kitsour.json (archive de My Hitbodedut), section « סימן רפה - לקרוא הפרשה ב' מקרא וא' תרגום », se'if י",
      "citation": "מי שהשעה דחוקה לו ביותר, ואין לו פנאי כלל לקרוא לעצמו את הפרשה שנים מקרא ואחד תרגום, נכון להורות לו שיקרא בלחש את כל הפרשה עם השליח צבור הקורא בתורה, פסוק בפסוק, ושוב יחזור ויקראנה פעם שניה בביתו, ואחר כך יקרא פעם אחת את כל התרגום, ויצא ידי חובתו. וכן השליח צבור הקורא בתורה, רשאי לקרות הפרשה בהכנתה לפחות פעם אחת מתחלתה ועד סופה, ופעם שניה כשקורא אותה בצבור, ואחר כך יקרא התרגום של כל הפרשה פעם אחת ויוצא ידי חובה. אבל אין לסמוך על מה ששומע קריאת הפרשה מהשליח צבור"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "מדברי מרן הבית יוסף נראה שאינו יוצא בשמיעת קריאת התורה מהשליח צבור"
+    },
+    {
+     "source": "yd",
+     "reference": "Ye’havé Da’at 7:54",
+     "reference_he": "שו״ת יחוה דעת, חלק ז׳, סימן נ״ד",
+     "edition": "livre imprimé, t. 7, Siman 54, p. 96-97 : lu sur les deux photos du livre envoyées par le propriétaire le 09/12/2026",
+     "licence": "Tous droits réservés : résumé et référence, au plus une courte phrase citée",
+     "lu_via": "livre imprimé (t. 7, p. 96-97), lu sur les photos envoyées par le propriétaire le 09/12/2026",
+     "nature": "courte citation d'une œuvre protégée (livre imprimé)",
+     "citation": "ומי שזמנו מצומצם, יכול לקרוא בלחש עם השליח צבור בשעת קריאת התורה את כל הפרשה"
     }
    ]
   },

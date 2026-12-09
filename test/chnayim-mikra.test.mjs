@@ -112,6 +112,11 @@ test('la table de vérification suit le livre, citation par citation', () => {
         if (r.citation) assert.ok(r.citation.split(' ').length <= 16, `${h.id} : citation trop longue`);
         // La table ne recopie pas la réponse : seulement les repères du passage résumé.
         if (r.passage_resume) assert.ok(r.passage_resume.replaceAll('[...]', ' ').trim().split(/\s+/).length <= 25, `${h.id} : passage trop long`);
+      } else if (r.source === 'yd') {
+        // Ye'havé Da'at, livre imprimé et protégé : lu sur les photos du propriétaire, de courtes phrases citées.
+        assert.ok(r.citation && r.lu_via, `${h.id} ${r.reference}`);
+        assert.equal(r.nature, "courte citation d'une œuvre protégée (livre imprimé)");
+        assert.ok(r.citation.split(' ').length <= 16, `${h.id} : citation trop longue`);
       } else assert.ok(r.citation && r.lu_via, `${h.id} ${r.reference}`);
     }
   });

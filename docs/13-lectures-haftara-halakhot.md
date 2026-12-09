@@ -97,6 +97,17 @@ Le Siman 285 est paru, au volume 17 (Simanim 275 à 286, Makhon Ye'havé Daat ; 
 
 Ce site (« d'après les décisions du Rav Ovadia Yossef ») n'avait pas été nommé par le propriétaire. Il est repris parce qu'il publie des articles complets sur Chnayim Mikra et les cours du Rav David Yossef. Les questions-réponses publiées sous les articles sont des rédacteurs du site : le recueil les attribue à « Halacha Yomit », jamais au Rav Ovadia Yossef. **Le propriétaire a décidé de le garder** : 12 Halakhot le citent ; une seule (22) ne repose que sur lui.
 
+### Ye'havé Da'at 7:54 du Rav Ovadia Yossef (09/12/2026)
+
+Le propriétaire a photographié dans le livre imprimé le Siman 54 du tome 7 (« אופן קריאת שנים מקרא ואחד תרגום », p. 96-97). Le texte a été lu sur les photos agrandies ; les huit courtes citations reprises (16 mots au plus chacune) ont été relues mot à mot sur l'image. Œuvre protégée : le reste est résumé avec sa référence. `--verifie` ne peut pas relire un livre imprimé : ces références sont comptées « non relues (livre imprimé, lu sur photos) ».
+
+Ce qui est repris, dans quatre Halakhot :
+
+- **23 (ordre de la lecture, pour tous)** : le 'Hazon Ich lisait la Paracha une fois, puis tout le Targoum, puis la Paracha de nouveau ; le Rav Ovadia Yossef écrit qu'il vaut mieux lire d'abord deux fois le texte, puis le Targoum.
+- **25 (ordre de la lecture, séfarades)** : a priori, verset par verset avec son Targoum (Séfer haEchkol, Le'hem 'Hamoudot, le Ari et les kabbalistes) ; qui a du mal peut lire toute la Paracha deux fois d'un trait, puis tout le Targoum (Maharchal, Mahari Brouna, Chla, Levouch).
+- **39 (Targoum, séfarades)** : le Targoum d'Onkelos, « donné au Sinaï » (Smag au nom de Rav Natronaï Gaon et de Rav Amram Gaon), et l'insistance du Ari ; c'est pourquoi même qui ne comprend pas l'araméen le lit.
+- **53 (lecture à la synagogue, séfarades)** : l'écoute de l'officiant ne compte pas (Beit Yossef), contre le Beit Ya'akov ; mais lire soi-même à voix basse, mot à mot, avec l'officiant compte (Pericha, Di Hachev Bonan) ; qui manque de temps lit ainsi la Paracha avec l'officiant, la lit une fois lui-même, puis tout le Targoum. Le Kitsour Yalkout Yossef 285:10, déjà cité, donne la même conduite.
+
 ## Vérification des sources
 
 Trois contrôles. Aucun n'est celui d'un Rav.
