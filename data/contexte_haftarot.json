@@ -1358,12 +1358,14 @@
     {
      "fr": "La Haftara est le début du livre de Malakhi : « Je vous ai aimés, dit Hachem… Essav n'est-il pas le frère de Yaakov ? J'ai aimé Yaakov, et Essav, Je l'ai haï. »{a} Ils avaient le même père et la même mère, la même ascendance, et pourtant Hachem n'a aimé que Yaakov{b}.",
      "en": "The Haftara is the beginning of the book of Malachi: \"I have loved you, says Hashem… Is not Esav Yaakov's brother? I loved Yaakov, and Esav I hated.\"{a} They had the same father and the same mother, the same lineage, and yet Hashem loved Yaakov alone{b}.",
+     "he": "ההפטרה היא תחילת ספר מלאכי: ״אהבתי אתכם אמר ה׳... הלוא אח עשו ליעקב... ואהב את יעקב ואת עשו שנאתי״{a}. אב אחד ואם אחת היו להם, ייחוס אחד, ובכל זאת אהב ה׳ רק את יעקב{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Malakhi 1:2-3",
-        "en": "Malachi 1:2-3"
+        "en": "Malachi 1:2-3",
+        "he": "מלאכי א:ב–ג"
        },
        "sefaria": "Malachi 1:2-3",
        "citation": "אָהַ֤בְתִּי אֶתְכֶם֙ [...] הֲלוֹא־אָ֨ח עֵשָׂ֤ו לְיַֽעֲקֹב֙ [...] וָאֹהַ֖ב אֶֽת־יַעֲקֹֽב [...] וְאֶת־עֵשָׂ֖ו שָׂנֵ֑אתִי",
@@ -1374,7 +1376,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Metsoudat David sur Malakhi 1:2",
-        "en": "Metzudat David on Malachi 1:2"
+        "en": "Metzudat David on Malachi 1:2",
+        "he": "מצודת דוד על מלאכי א:ב"
        },
        "sefaria": "Metzudat David on Malachi 1:2",
        "citation": "מן האב ומן האם ויחס אחד להם עם האבות והאמהות ועכ״ז אהבתי את יעקב לבד",
@@ -1386,12 +1389,14 @@
     {
      "fr": "Le prophète reproche ensuite aux Cohanim de mépriser le Nom de Hachem : « Un fils honore son père, et un serviteur son maître ; si Je suis Père, où est Mon honneur ? »{a} Ils présentent sur l'autel des bêtes aveugles, boiteuses ou malades : « Offre-la donc à ton gouverneur : t'agréera-t-il ? »{b}",
      "en": "The prophet then rebukes the Kohanim for despising the Name of Hashem: \"A son honors his father, and a servant his master; if I am a Father, where is My honor?\"{a} They bring blind, lame or sick animals to the altar: \"Offer it now to your governor: will he accept you?\"{b}",
+     "he": "אחר כך מוכיח הנביא את הכהנים בוזי שם ה׳: ״בן יכבד אב ועבד אדניו, ואם אב אני איה כבודי״{a}. הם מגישים על המזבח עיוור, פסח וחולה: ״הקריבהו נא לפחתך, הירצך?״{b}",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Malakhi 1:6",
-        "en": "Malachi 1:6"
+        "en": "Malachi 1:6",
+        "he": "מלאכי א:ו"
        },
        "sefaria": "Malachi 1:6",
        "citation": "בֵּ֛ן יְכַבֵּ֥ד אָ֖ב וְעֶ֣בֶד אֲדֹנָ֑יו וְאִם־אָ֣ב אָ֣נִי אַיֵּ֣ה כְבוֹדִ֡י [...] לָכֶם֙ הַכֹּֽהֲנִים֙ בּוֹזֵ֣י שְׁמִ֔י",
@@ -1402,7 +1407,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Malakhi 1:8",
-        "en": "Malachi 1:8"
+        "en": "Malachi 1:8",
+        "he": "מלאכי א:ח"
        },
        "sefaria": "Malachi 1:8",
        "citation": "וְכִֽי־תַגִּשׁ֨וּן עִוֵּ֤ר לִזְבֹּ֙חַ֙ [...] פִּסֵּ֥חַ וְחֹלֶ֖ה [...] הַקְרִיבֵ֨הוּ נָ֜א לְפֶחָתֶ֗ךָ הֲיִּרְצְךָ֙",
@@ -1414,12 +1420,14 @@
     {
      "fr": "La Haftara se termine sur l'alliance avec Lévi : « Une Torah de vérité était dans sa bouche… il a marché avec Moi dans la paix et la droiture… car les lèvres du Cohen gardent la connaissance, et l'on demande la Torah de sa bouche. »{a} Ceux qui ont marché ainsi, ce sont Aharon, Elazar et Pin'has{b} ; et le Cohen est l'envoyé du Saint, béni soit-Il, comme les anges de service{c}.",
      "en": "The Haftara ends with the covenant with Levi: \"A Torah of truth was in his mouth… he walked with Me in peace and uprightness… for the lips of the Kohen guard knowledge, and they seek Torah from his mouth.\"{a} Those who walked so are Aharon, Elazar and Pinchas{b}; and the Kohen is the messenger of the Holy One, blessed be He, like the ministering angels{c}.",
+     "he": "ההפטרה מסתיימת בברית עם לוי: ״תורת אמת היתה בפיהו... בשלום ובמישור הלך אתי... כי שפתי כהן ישמרו דעת ותורה יבקשו מפיהו״{a}. אלה שהלכו כך הם אהרן, אלעזר ופנחס{b}; והכהן הוא שלוחו של הקב״ה, כמלאכי השרת{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Malakhi 2:6-7",
-        "en": "Malachi 2:6-7"
+        "en": "Malachi 2:6-7",
+        "he": "מלאכי ב:ו–ז"
        },
        "sefaria": "Malachi 2:6-7",
        "citation": "תּוֹרַ֤ת אֱמֶת֙ הָיְתָ֣ה בְּפִ֔יהוּ [...] בְּשָׁל֤וֹם וּבְמִישׁוֹר֙ הָלַ֣ךְ אִתִּ֔י [...] כִּֽי־שִׂפְתֵ֤י כֹהֵן֙ יִשְׁמְרוּ־דַ֔עַת וְתוֹרָ֖ה יְבַקְשׁ֣וּ מִפִּ֑יהוּ",
@@ -1430,7 +1438,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Malakhi 2:6",
-        "en": "Rashi on Malachi 2:6"
+        "en": "Rashi on Malachi 2:6",
+        "he": "רש״י על מלאכי ב:ו"
        },
        "sefaria": "Rashi on Malachi 2:6",
        "citation": "בְּשָׁלוֹם וּבְמִישׁוֹר הָלַךְ אִתִּי. אַהֲרֹן וְאֶלְעָזָר וּפִינְחָס",
@@ -1441,7 +1450,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Malakhi 2:7",
-        "en": "Rashi on Malachi 2:7"
+        "en": "Rashi on Malachi 2:7",
+        "he": "רש״י על מלאכי ב:ז"
        },
        "sefaria": "Rashi on Malachi 2:7",
        "citation": "שְׁלוּחוֹ שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא כְּמַלְאֲכֵי הַשָּׁרֵת",
@@ -1453,12 +1463,14 @@
     {
      "fr": "'Haggaï, Zekharia et Malakhi ont prophétisé au temps du second Temple, Malakhi étant peut-être le dernier d'entre eux, car il ne parle pas de la construction du Temple{a} ; selon la Guemara, à la mort de ces derniers prophètes, l'esprit saint s'est retiré d'Israël, qui se servait encore de la Bat Kol (la voix céleste){b}.",
      "en": "Chaggai, Zecharya and Malachi prophesied in the time of the Second Temple, Malachi perhaps being the last of them, since he does not speak of the building of the Temple{a}; according to the Gemara, when these last prophets died, the holy spirit departed from Israel, who still made use of the Bat Kol (the heavenly voice){b}.",
+     "he": "חגי, זכריה ומלאכי ניבאו בימי הבית השני, ומלאכי אולי האחרון שבהם, כי אינו מדבר על בניין הבית{a}; לפי הגמרא, משמתו נביאים אחרונים אלה נסתלקה רוח הקודש מישראל, ועדיין היו משתמשים בבת קול{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Malakhi 1:1",
-        "en": "Radak on Malachi 1:1"
+        "en": "Radak on Malachi 1:1",
+        "he": "רד״ק על מלאכי א:א"
        },
        "sefaria": "Radak on Malachi 1:1",
        "citation": "חגי זכריה ומלאכי הם שנבאו בבית שני [...] ואפשר שהיה האחרון שבהם וכן יראה כי לא נזכר בדבריו בנין הבית",
@@ -1469,7 +1481,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Yoma 9b",
-        "en": "Yoma 9b"
+        "en": "Yoma 9b",
+        "he": "יומא ט ע״ב"
        },
        "sefaria": "Yoma 9b:16",
        "citation": "מִשֶּׁמֵּתוּ נְבִיאִים הָאַחֲרוֹנִים חַגַּי זְכַרְיָה וּמַלְאָכִי נִסְתַּלְּקָה רוּחַ הַקֹּדֶשׁ מִיִּשְׂרָאֵל, וַעֲדַיִין הָיוּ מִשְׁתַּמְּשִׁין בְּבַת קוֹל",
@@ -1481,12 +1494,14 @@
     {
      "fr": "Qui était Malakhi ? Rabbi Yehochoua ben Kor'ha enseigne que Malakhi, c'est Ezra, et les Sages disent que Malakhi est son nom ; Rav Na'hman tient pour plus vraisemblable que ce soit Ezra{a}.",
      "en": "Who was Malachi? Rabbi Yehoshua ben Korcha teaches that Malachi is Ezra, and the Sages say that Malachi is his name; Rav Nachman considers it more likely that he is Ezra{a}.",
+     "he": "מי היה מלאכי? רבי יהושע בן קרחה אומר: מלאכי זה עזרא, וחכמים אומרים: מלאכי שמו; ורב נחמן סובר שמסתבר יותר שהוא עזרא{a}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Meguila 15a",
-        "en": "Megillah 15a"
+        "en": "Megillah 15a",
+        "he": "מגילה טו ע״א"
        },
        "sefaria": "Megillah 15a:5",
        "citation": "אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן קׇרְחָה: מַלְאָכִי זֶה עֶזְרָא, וַחֲכָמִים אוֹמְרִים: מַלְאָכִי שְׁמוֹ. אָמַר רַב נַחְמָן: מִסְתַּבְּרָא כְּמַאן דְּאָמַר מַלְאָכִי זֶה עֶזְרָא",
@@ -1498,12 +1513,14 @@
     {
      "fr": "Dans la Paracha, il est annoncé à Rivka que deux peuples se sépareront dès son sein{a}, et Yits'hak aime Essav tandis que Rivka aime Yaakov{b} ; la Haftara, donnée pour Toledot{c}, s'ouvre sur l'amour de Hachem pour Yaakov, et non pour Essav, son frère{d}.",
      "en": "In the Parasha, Rivka is told that two peoples will separate from her womb{a}, and Yitzchak loves Esav while Rivka loves Yaakov{b}; the Haftara, given for Toldot{c}, opens with Hashem's love for Yaakov, and not for Esav, his brother{d}.",
+     "he": "בפרשה נאמר לרבקה ששני לאומים ממעיה ייפרדו{a}, ויצחק אוהב את עשו ורבקה אוהבת את יעקב{b}; ההפטרה, שנקבעה לתולדות{c}, פותחת באהבת ה׳ ליעקב, ולא לעשו אחיו{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 25:23",
-        "en": "Bereshit 25:23"
+        "en": "Bereshit 25:23",
+        "he": "בראשית כה:כג"
        },
        "sefaria": "Genesis 25:23",
        "citation": "וּשְׁנֵ֣י לְאֻמִּ֔ים מִמֵּעַ֖יִךְ יִפָּרֵ֑דוּ",
@@ -1514,7 +1531,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 25:28",
-        "en": "Bereshit 25:28"
+        "en": "Bereshit 25:28",
+        "he": "בראשית כה:כח"
        },
        "sefaria": "Genesis 25:28",
        "citation": "וַיֶּאֱהַ֥ב יִצְחָ֛ק אֶת־עֵשָׂ֖ו כִּי־צַ֣יִד בְּפִ֑יו וְרִבְקָ֖ה אֹהֶ֥בֶת אֶֽת־יַעֲקֹֽב",
@@ -1525,7 +1543,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 7",
        "citation": "תולדות יצחק, משא דבר [...] בתחלת מלאכי",
@@ -1536,7 +1555,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Malakhi 1:2-3",
-        "en": "Malachi 1:2-3"
+        "en": "Malachi 1:2-3",
+        "he": "מלאכי א:ב–ג"
        },
        "sefaria": "Malachi 1:2-3",
        "citation": "וָאֹהַ֖ב אֶֽת־יַעֲקֹֽב [...] וְאֶת־עֵשָׂ֖ו שָׂנֵ֑אתִי",
@@ -1560,12 +1580,14 @@
     {
      "fr": "Les rites ne lisent pas le même passage de Hochéa : les Edot haMizra'h lisent de « Mon peuple hésite à revenir à Moi »{a}{b} à Hochéa 12:12 ; Ashkenaz et Sfard lisent de « Yaakov s'enfuit au champ d'Aram »{c} jusqu'à la fin du livre, puis des versets de Yoel, pour finir sur une parole de bien{d}.",
      "en": "The rites do not read the same passage of Hoshea: Edot HaMizrach read from \"My people hesitates to return to Me\"{a}{b} to Hoshea 12:12; Ashkenaz and Sfard read from \"Yaakov fled to the field of Aram\"{c} to the end of the book, then verses from Yoel, so as to end on a good word{d}.",
+     "he": "המנהגים אינם קוראים אותו קטע בהושע: עדות המזרח קוראים מ״ועמי תלואים למשובתי״{a}{b} עד הושע יב:יב; אשכנז וספרד קוראים מ״ויברח יעקב שדה ארם״{c} עד סוף הספר, ואחר כך פסוקים מיואל, כדי לסיים בדבר טוב{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 11:7",
-        "en": "Hoshea 11:7"
+        "en": "Hoshea 11:7",
+        "he": "הושע יא:ז"
        },
        "sefaria": "Hosea 11:7",
        "citation": "וְעַמִּ֥י תְלוּאִ֖ים לִמְשֽׁוּבָתִ֑י",
@@ -1576,7 +1598,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Aboudarham, Ordre des Parachiot et des Haftarot",
-        "en": "Abudarham, Order of the Parashiyot and Haftarot"
+        "en": "Abudarham, Order of the Parashiyot and Haftarot",
+        "he": "אבודרהם, סדר הפרשיות וההפטרות"
        },
        "sefaria": "Abudarham, Hebrew Calendar, Order of Parashiot and Haftarot 8",
        "citation": "ויצא יעקב, ועמי תלואים",
@@ -1587,7 +1610,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 12:13",
-        "en": "Hoshea 12:13"
+        "en": "Hoshea 12:13",
+        "he": "הושע יב:יג"
        },
        "sefaria": "Hosea 12:13",
        "citation": "וַיִּבְרַ֥ח יַעֲקֹ֖ב שְׂדֵ֣ה אֲרָ֑ם",
@@ -1598,7 +1622,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Michna Beroura 428:22",
-        "en": "Mishnah Berurah 428:22"
+        "en": "Mishnah Berurah 428:22",
+        "he": "משנה ברורה תכח:כב"
        },
        "sefaria": "Mishnah Berurah 428:22",
        "citation": "בויצא מפטירין מן ויברח עד סוף הושע ואח\"כ פסוקים מיואל [...] והוא מטעם שצריך לסיים בדבר טוב",
@@ -1610,12 +1635,14 @@
     {
      "fr": "Dans le passage des Edot haMizra'h, Hachem dit que Son peuple hésite à revenir à Lui : selon une explication, quand les prophètes leur enseignent à revenir, ils restent en suspens, revenir ou ne pas revenir{a} — ils hésitent à revenir{b} ; selon une autre, ils sont suspendus entre la détresse et le soulagement à cause de leur rébellion, car ce mot, « Mechouva », ne se trouve qu'en mauvaise part{c} ; et pourtant : « Comment te livrerais-Je, Efraïm ?… Mon cœur se retourne en Moi. »{d}",
      "en": "In the passage of Edot HaMizrach, Hashem says that His people hesitates to return to Him: according to one explanation, when the prophets teach them to return, they remain in suspense, whether to return or not to return{a} — they hesitate to return{b}; according to another, they are suspended between distress and relief because of their rebellion, for this word, \"Meshuvah\", is found only in a negative sense{c}; and yet: \"How can I give you up, Efraim?… My heart is turned within Me.\"{d}",
+     "he": "בקטע של עדות המזרח, ה׳ אומר שעמו תלוי בשובו אליו: לפי פירוש אחד, כשהנביאים מלמדים אותם לשוב, הם עומדים ותלויים, אם לשוב אם לא לשוב{a} — מסופקים לשוב{b}; לפי פירוש אחר, הם תלויים בין צרה לרווחה בגלל מרדם, כי המילה ״משובה״ אינה באה אלא לרעה{c}; ובכל זאת: ״איך אתנך אפרים... נהפך עלי לבי״{d}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Hochéa 11:7",
-        "en": "Rashi on Hoshea 11:7"
+        "en": "Rashi on Hoshea 11:7",
+        "he": "רש״י על הושע יא:ז"
        },
        "sefaria": "Rashi on Hosea 11:7",
        "citation": "כְּשֶׁהַנְּבִיאִים מְלַמְּדִים אוֹתָם לָשׁוּב אֵלַי, תְלוּאִים הֵם אִם לָשׁוּב אִם לֹא לָשׁוּב",
@@ -1626,7 +1653,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Metsoudat David sur Hochéa 11:7",
-        "en": "Metzudat David on Hoshea 11:7"
+        "en": "Metzudat David on Hoshea 11:7",
+        "he": "מצודת דוד על הושע יא:ז"
        },
        "sefaria": "Metzudat David on Hosea 11:7",
        "citation": "עמי תלויים ומסופקים לשוב אלי",
@@ -1637,7 +1665,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Hochéa 11:7",
-        "en": "Radak on Hoshea 11:7"
+        "en": "Radak on Hoshea 11:7",
+        "he": "רד״ק על הושע יא:ז"
        },
        "sefaria": "Radak on Hosea 11:7",
        "citation": "עמי תלואים בין הצרה והרוחה [...] בעבור המשובה והמרד שעושים לי [...] ולא מצאנו משובה כי אם לגנאי",
@@ -1648,7 +1677,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 11:8",
-        "en": "Hoshea 11:8"
+        "en": "Hoshea 11:8",
+        "he": "הושע יא:ח"
        },
        "sefaria": "Hosea 11:8",
        "citation": "אֵ֞יךְ אֶתֶּנְךָ֣ אֶפְרַ֗יִם [...] נֶהְפַּ֤ךְ עָלַי֙ לִבִּ֔י",
@@ -1660,12 +1690,14 @@
     {
      "fr": "Le prophète y rappelle aussi que Yaakov, dans le ventre de sa mère, a saisi le talon de son frère — signe qu'il serait son maître{a} —, et qu'il a lutté avec un ange et l'a emporté{b} ; le verset nomme ensuite Beit-El, le lieu que Yaakov appelle ainsi dans la Paracha{c}.",
      "en": "The prophet there also recalls that Yaakov, in his mother's womb, seized his brother's heel — a sign that he would be his master{a} — and that he strove with an angel and prevailed{b}; the verse then names Beit El, the place that Yaakov calls by that name in the Parasha{c}.",
+     "he": "הנביא מזכיר שם גם שיעקב, בבטן אמו, אחז בעקב אחיו — סימן שיהיה אדון לו{a} —, ושנאבק עם מלאך ויכול לו{b}; הפסוק מזכיר אחר כך את בית אל, המקום שיעקב קורא לו כך בפרשה{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Hochéa 12:4",
-        "en": "Rashi on Hoshea 12:4"
+        "en": "Rashi on Hoshea 12:4",
+        "he": "רש״י על הושע יב:ד"
        },
        "sefaria": "Rashi on Hosea 12:4",
        "citation": "אָחֲזוֹ בְּעַקֵבוֹ סִימָן שֶׁהוּא יִהְיֶה לוֹ גְּבִיר",
@@ -1676,7 +1708,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 12:4-5",
-        "en": "Hoshea 12:4-5"
+        "en": "Hoshea 12:4-5",
+        "he": "הושע יב:ד–ה"
        },
        "sefaria": "Hosea 12:4-5",
        "citation": "בַּבֶּ֖טֶן עָקַ֣ב אֶת־אָחִ֑יו [...] וָיָּ֤שַׂר אֶל־מַלְאָךְ֙ וַיֻּכָ֔ל [...] בֵּֽית־אֵל֙ יִמְצָאֶ֔נּוּ",
@@ -1687,7 +1720,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 28:19",
-        "en": "Bereshit 28:19"
+        "en": "Bereshit 28:19",
+        "he": "בראשית כח:יט"
        },
        "sefaria": "Genesis 28:19",
        "citation": "וַיִּקְרָ֛א אֶת־שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בֵּֽית־אֵ֑ל",
@@ -1699,12 +1733,14 @@
     {
      "fr": "Le passage de Sfard et d'Ashkenaz s'ouvre ainsi : « Yaakov s'enfuit au champ d'Aram, Israël servit pour une femme, et pour une femme il garda [les troupeaux] »{a} — comme dans la Paracha, où Yaakov sert sept ans pour Ra'hel{b}. Là-bas, il dut servir Lavan pour une femme, et Hachem dit : « C'est Moi qui étais avec lui et l'ai béni », et il en revint avec richesse et biens{c}.",
      "en": "The passage of Ashkenaz and Sfard opens thus: \"Yaakov fled to the field of Aram, Israel served for a wife, and for a wife he kept [the flocks]\"{a} — as in the Parasha, where Yaakov serves seven years for Rachel{b}. There he had to serve Lavan for a wife, and Hashem says: \"It is I who was with him and blessed him\", and he returned from there with wealth and possessions{c}.",
+     "he": "הקטע של ספרד ואשכנז פותח כך: ״ויברח יעקב שדה ארם ויעבד ישראל באשה ובאשה שמר״{a} — כמו בפרשה, שיעקב עובד שבע שנים ברחל{b}. שם היה עליו לעבוד את לבן בשביל אישה, וה׳ אומר: ״אני הייתי עמו וברכתיו״, ושב משם בעושר ובנכסים{c}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 12:13",
-        "en": "Hoshea 12:13"
+        "en": "Hoshea 12:13",
+        "he": "הושע יב:יג"
        },
        "sefaria": "Hosea 12:13",
        "citation": "וַיִּבְרַ֥ח יַעֲקֹ֖ב שְׂדֵ֣ה אֲרָ֑ם וַיַּעֲבֹ֤ד יִשְׂרָאֵל֙ בְּאִשָּׁ֔ה וּבְאִשָּׁ֖ה שָׁמָֽר",
@@ -1715,7 +1751,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Berèchit 29:20",
-        "en": "Bereshit 29:20"
+        "en": "Bereshit 29:20",
+        "he": "בראשית כט:כ"
        },
        "sefaria": "Genesis 29:20",
        "citation": "וַיַּעֲבֹ֧ד יַעֲקֹ֛ב בְּרָחֵ֖ל שֶׁ֣בַע שָׁנִ֑ים",
@@ -1726,7 +1763,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Radak sur Hochéa 12:13",
-        "en": "Radak on Hoshea 12:13"
+        "en": "Radak on Hoshea 12:13",
+        "he": "רד״ק על הושע יב:יג"
        },
        "sefaria": "Radak on Hosea 12:13",
        "citation": "הוצרך לעבוד את לבן בעבור אשה [...] ואני הוא שהייתי עמו וברכתיו ושב משם בעושר ובנכסים",
@@ -1738,12 +1776,14 @@
     {
      "fr": "La fin du livre, que lisent Ashkenaz et Sfard, appelle au retour : « Reviens, Israël… Prenez avec vous des paroles et revenez… et nous acquitterons [en] taureaux [l'offrande de] nos lèvres »{a} : les taureaux que nous devions offrir devant Toi, nous les acquitterons par les paroles de nos lèvres, qui apaisent{b}.",
      "en": "The end of the book, which Ashkenaz and Sfard read, calls for return: \"Return, Israel… Take words with you and return… and we will render [as] bulls [the offering of] our lips\"{a}: the bulls we should have offered before You, we will render through the words of our lips, which appease{b}.",
+     "he": "סוף הספר, שקוראים אשכנז וספרד, קורא לתשובה: ״שובה ישראל... קחו עמכם דברים ושובו... ונשלמה פרים שפתינו״{a}: הפרים שהיינו צריכים להקריב לפניך, נשלם אותם בדברי שפתינו המרצים{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 14:2-3",
-        "en": "Hoshea 14:2-3"
+        "en": "Hoshea 14:2-3",
+        "he": "הושע יד:ב–ג"
        },
        "sefaria": "Hosea 14:2-3",
        "citation": "שׁ֚וּבָה יִשְׂרָאֵ֔ל [...] קְח֤וּ עִמָּכֶם֙ דְּבָרִ֔ים [...] וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ",
@@ -1754,7 +1794,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Rachi sur Hochéa 14:3",
-        "en": "Rashi on Hoshea 14:3"
+        "en": "Rashi on Hoshea 14:3",
+        "he": "רש״י על הושע יד:ג"
        },
        "sefaria": "Rashi on Hosea 14:3",
        "citation": "וּנְשַׁלְּמָה פָרִים. שֶׁהָיָה לָנוּ לְהַקְרִיב לְפָנֶיךָ, נְשַׁלֵּם אוֹתָם בְּרִצּוּי דִּבְרֵי שְׂפָתֵינוּ",
@@ -1766,12 +1807,14 @@
     {
      "fr": "Hochéa, fils de Beéri, a prophétisé aux jours d'Ouziya, Yotam, A'haz et 'Hizkiya, rois de Yehouda, et aux jours de Yerov'am ben Yoach, roi d'Israël{a} ; selon la Guemara, quatre prophètes ont prophétisé à la même époque, Hochéa, Yecha'yahou, Amos et Mikha, et Hochéa, le plus grand d'entre eux, fut le premier des quatre{b}.",
      "en": "Hoshea, son of Beeri, prophesied in the days of Uziya, Yotam, Achaz and Chizkiya, kings of Yehuda, and in the days of Yerovam ben Yoash, king of Israel{a}; according to the Gemara, four prophets prophesied in the same period, Hoshea, Yeshayahu, Amos and Micha, and Hoshea, the greatest of them, was the first of the four{b}.",
+     "he": "הושע בן בארי ניבא בימי עוזיה, יותם, אחז ויחזקיה, מלכי יהודה, ובימי ירבעם בן יואש מלך ישראל{a}; לפי הגמרא, ארבעה נביאים ניבאו בפרק זמן אחד, הושע, ישעיהו, עמוס ומיכה, והגדול שבהם הושע, הראשון שבארבעה{b}.",
      "sources": [
       {
        "genre": "classique",
        "ref": {
         "fr": "Hochéa 1:1",
-        "en": "Hoshea 1:1"
+        "en": "Hoshea 1:1",
+        "he": "הושע א:א"
        },
        "sefaria": "Hosea 1:1",
        "citation": "אֶל־הוֹשֵׁ֙עַ֙ בֶּן־בְּאֵרִ֔י בִּימֵ֨י עֻזִּיָּ֥ה יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה וּבִימֵ֛י יָרָבְעָ֥ם בֶּן־יוֹאָ֖שׁ מֶ֥לֶךְ יִשְׂרָאֵֽל",
@@ -1782,7 +1825,8 @@
        "genre": "classique",
        "ref": {
         "fr": "Pessa'him 87a",
-        "en": "Pesachim 87a"
+        "en": "Pesachim 87a",
+        "he": "פסחים פז ע״א"
        },
        "sefaria": "Pesachim 87a:12",
        "citation": "בְּפֶרֶק אֶחָד נִתְנַבְּאוּ אַרְבָּעָה נְבִיאִים, וְגָדוֹל שֶׁבְּכוּלָּן הוֹשֵׁעַ [...] תְּחִלָּה לְאַרְבָּעָה נְבִיאִים שֶׁנִּתְנַבְּאוּ בְּאוֹתוֹ הַפֶּרֶק, וְאֵלּוּ הֵן: הוֹשֵׁעַ, יְשַׁעְיָה, עָמוֹס וּמִיכָה",
